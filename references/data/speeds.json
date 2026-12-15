@@ -1,0 +1,683 @@
+{
+  "schema": 1,
+  "game_version": "V1137 / Shapez 2 1.0-1.2",
+  "units": {
+    "items": "items/min",
+    "fluid": "L/min"
+  },
+  "baseline": {
+    "note": "All upgrade tiers are percentage multipliers; machine/belt throughput ratios are identical at every tier. Max-tier values are listed only as the common reference (belt 180/min, fluid lane 1800 L/min).",
+    "belt_max": 180,
+    "fluid_port_max": 1800,
+    "belts_per_layer": 4,
+    "belts_per_full_layer_max": 720,
+    "layers_full_3": 3,
+    "belts_full_3layers": 12,
+    "throughput_full_3layers_items": 2160,
+    "fluid_lanes_full_3layers": 12,
+    "throughput_full_3layers_fluid": 21600,
+    "ratio_invariant_across_upgrades": true
+  },
+  "upgrade_tiers": {
+    "item_5_tier": [
+      60,
+      90,
+      120,
+      150,
+      180
+    ],
+    "item_3_tier_painting": [
+      30,
+      37.5,
+      45
+    ],
+    "fluid_3_tier": [
+      1200,
+      1500,
+      1800
+    ],
+    "note": "Upgrades scale all machines by percentages, so ratios never change. Tiers are informational only; full-speed design uses the ratios, not a specific upgrade level."
+  },
+  "item_machines": [
+    {
+      "id": "conveyor_belt",
+      "titles": [
+        "Conveyor Belt",
+        "Splitters",
+        "Mergers",
+        "Belt Lifts",
+        "Space Belts"
+      ],
+      "internal_ids": [
+        "BeltDefaultForwardInternalVariant",
+        "BeltDefaultLeftInternalVariant",
+        "BeltDefaultLeftInternalVariantMirrored",
+        "Splitter1To2LInternalVariant",
+        "Splitter1To2LInternalVariantMirrored",
+        "Splitter1To3InternalVariant",
+        "SplitterTShapeInternalVariant",
+        "SplitterOverflowLInternalVariant",
+        "SplitterOverflowLInternalVariantMirrored",
+        "Merger2To1LInternalVariant",
+        "Merger2To1LInternalVariantMirrored",
+        "Merger3To1InternalVariant",
+        "MergerTShapeInternalVariant",
+        "Lift1UpForwardInternalVariant",
+        "Lift1DownForwardInternalVariant",
+        "Lift1UpLeftInternalVariant",
+        "Lift1UpLeftInternalVariantMirrored",
+        "Lift1DownLeftInternalVariant",
+        "Lift1DownLeftInternalVariantMirrored",
+        "Lift1UpBackwardInternalVariant",
+        "Lift1DownBackwardInternalVariant",
+        "Lift2UpForwardInternalVariant",
+        "Lift2DownForwardInternalVariant",
+        "Lift2UpLeftInternalVariant",
+        "Lift2UpLeftInternalVariantMirrored",
+        "Lift2DownLeftInternalVariant",
+        "Lift2DownLeftInternalVariantMirrored",
+        "Lift2UpBackwardInternalVariant",
+        "Lift2DownBackwardInternalVariant"
+      ],
+      "inouts": "1:1 (splitter 1:2, merger 2:1)",
+      "tiers": [
+        60,
+        90,
+        120,
+        150,
+        180
+      ],
+      "max": 180,
+      "machines_per_full_belt": 1,
+      "ratio": "1:1",
+      "notes": "Reference transport rate; splitters/mergers/lifts do not slow flow at 1:1."
+    },
+    {
+      "id": "belt_launcher_catcher",
+      "titles": [
+        "Belt Launcher and Catcher",
+        "Belt Launcher",
+        "Belt Catcher"
+      ],
+      "internal_ids": [
+        "BeltPortSenderInternalVariant",
+        "BeltPortReceiverInternalVariant"
+      ],
+      "inouts": "1:1",
+      "tiers": [
+        60,
+        90,
+        120,
+        150,
+        180
+      ],
+      "max": 180,
+      "machines_per_full_belt": 1,
+      "ratio": "1:1"
+    },
+    {
+      "id": "belt_reader",
+      "titles": [
+        "Belt Reader"
+      ],
+      "internal_ids": [
+        "BeltReaderDefaultInternalVariant",
+        "BeltReaderDefaultInternalVariantMirrored"
+      ],
+      "inouts": "1:1",
+      "tiers": [
+        60,
+        90,
+        120,
+        150,
+        180
+      ],
+      "max": 180,
+      "machines_per_full_belt": 1,
+      "ratio": "1:1"
+    },
+    {
+      "id": "belt_filter",
+      "titles": [
+        "Belt Filter"
+      ],
+      "internal_ids": [
+        "BeltFilterDefaultInternalVariant",
+        "BeltFilterDefaultInternalVariantMirrored"
+      ],
+      "inouts": "1:2",
+      "tiers": [
+        60,
+        90,
+        120,
+        150,
+        180
+      ],
+      "max": 180,
+      "machines_per_full_belt": 1,
+      "ratio": "1:1"
+    },
+    {
+      "id": "overflow_splitter",
+      "titles": [
+        "Overflow Splitter"
+      ],
+      "internal_ids": [
+        "SplitterOverflowLInternalVariant",
+        "SplitterOverflowLInternalVariantMirrored"
+      ],
+      "inouts": "1:2",
+      "tiers": [
+        60,
+        90,
+        120,
+        150,
+        180
+      ],
+      "max": 180,
+      "machines_per_full_belt": 1,
+      "ratio": "1:1"
+    },
+    {
+      "id": "item_producer",
+      "titles": [
+        "Item Producer (sandbox)"
+      ],
+      "internal_ids": [
+        "SandboxItemProducerDefaultInternalVariant"
+      ],
+      "inouts": "0:1",
+      "tiers": [
+        60,
+        90,
+        120,
+        150,
+        180
+      ],
+      "max": 180,
+      "machines_per_full_belt": 1,
+      "ratio": "1:1"
+    },
+    {
+      "id": "rotator",
+      "titles": [
+        "Rotator",
+        "Reverse Rotator",
+        "180° Rotator"
+      ],
+      "internal_ids": [
+        "RotatorOneQuadInternalVariant",
+        "RotatorOneQuadCCWInternalVariant",
+        "RotatorHalfInternalVariant"
+      ],
+      "inouts": "1:1",
+      "tiers": [
+        30,
+        45,
+        60,
+        75,
+        90
+      ],
+      "max": 90,
+      "machines_per_full_belt": 2,
+      "ratio": "1 belt : 2 rotators",
+      "per_layer_4_belts": 8,
+      "per_3_layers_full": 24
+    },
+    {
+      "id": "half_destroyer",
+      "titles": [
+        "Half Destroyer"
+      ],
+      "internal_ids": [
+        "CutterHalfInternalVariant"
+      ],
+      "inouts": "1:1",
+      "tiers": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "max": 60,
+      "machines_per_full_belt": 3,
+      "ratio": "1 belt : 3 half destroyers",
+      "per_layer_4_belts": 12,
+      "per_3_layers_full": 36
+    },
+    {
+      "id": "pin_pusher",
+      "titles": [
+        "Pin Pusher"
+      ],
+      "internal_ids": [
+        "PinPusherDefaultInternalVariant"
+      ],
+      "inouts": "1:1",
+      "tiers": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "max": 60,
+      "machines_per_full_belt": 3,
+      "ratio": "1 belt : 3 pin pushers",
+      "per_layer_4_belts": 12,
+      "per_3_layers_full": 36
+    },
+    {
+      "id": "mini_miner",
+      "titles": [
+        "Mini-Miner"
+      ],
+      "internal_ids": [
+        "ExtractorDefaultInternalVariant"
+      ],
+      "inouts": "0:1",
+      "tiers": [
+        15,
+        22.5,
+        30,
+        37.5,
+        45
+      ],
+      "max": 45,
+      "machines_per_full_belt": 4,
+      "ratio": "1 belt : 4 mini-miners",
+      "per_layer_4_belts": 16,
+      "per_3_layers_full": 48
+    },
+    {
+      "id": "cutter",
+      "titles": [
+        "Cutter"
+      ],
+      "internal_ids": [
+        "CutterDefaultInternalVariant",
+        "CutterDefaultInternalVariantMirrored"
+      ],
+      "inouts": "1:2",
+      "tiers": [
+        15,
+        22.5,
+        30,
+        37.5,
+        45
+      ],
+      "max": 45,
+      "machines_per_full_belt": 4,
+      "ratio": "1 belt : 4 cutters",
+      "notes": "4 cutters consume 1 full belt (180 shapes/min) and produce 2 full output belts (180 left-half + 180 right-half /min).",
+      "per_layer_4_belts": 16,
+      "per_3_layers_full": 48
+    },
+    {
+      "id": "swapper",
+      "titles": [
+        "Swapper"
+      ],
+      "internal_ids": [
+        "HalvesSwapperDefaultInternalVariant"
+      ],
+      "inouts": "2:2",
+      "tiers": [
+        15,
+        22.5,
+        30,
+        37.5,
+        45
+      ],
+      "max": 45,
+      "machines_per_full_belt": 4,
+      "ratio": "4 swappers per 2-lane pair (each lane at 45/min)",
+      "notes": "A swapper has 2 belt inputs and 2 belt outputs. To saturate 2 full lanes (180 each) requires 4 swappers.",
+      "per_layer_4_belts": 8,
+      "per_3_layers_full": 24
+    },
+    {
+      "id": "painter",
+      "titles": [
+        "Painter"
+      ],
+      "internal_ids": [
+        "PainterDefaultInternalVariant",
+        "PainterDefaultInternalVariantMirrored"
+      ],
+      "inouts": "1:1",
+      "tiers": [
+        30,
+        37.5,
+        45
+      ],
+      "max": 45,
+      "machines_per_full_belt": 4,
+      "ratio": "1 belt : 4 painters",
+      "fluid_in_tiers": [
+        300,
+        375,
+        450
+      ],
+      "fluid_in_max": 450,
+      "fluid_note": "4 painters consume 1800 L/min = 1 full fluid port lane per shape belt.",
+      "per_layer_4_belts": 16,
+      "per_3_layers_full": 48,
+      "fluid_ports_per_layer_4_belts": 4
+    },
+    {
+      "id": "stacker_straight",
+      "titles": [
+        "Stacker"
+      ],
+      "internal_ids": [
+        "StackerStraightInternalVariant"
+      ],
+      "inouts": "2:1",
+      "tiers": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "max": 30,
+      "machines_per_full_belt": 6,
+      "ratio": "1 output belt : 6 straight stackers (consumes 2 full input belts: bottom + top)",
+      "notes": "6 stackers output 180 stacked shapes/min and consume 180 bottom + 180 top shapes/min.",
+      "per_layer_4_output_belts": 24,
+      "per_layer_input_belts_for_4_outputs": 8,
+      "per_3_layers_full_outputs": 72
+    },
+    {
+      "id": "stacker_bent",
+      "titles": [
+        "Stacker (Bent)"
+      ],
+      "internal_ids": [
+        "StackerDefaultInternalVariant",
+        "StackerDefaultInternalVariantMirrored"
+      ],
+      "inouts": "2:1",
+      "tiers": [
+        15,
+        22.5,
+        30,
+        37.5,
+        45
+      ],
+      "max": 45,
+      "machines_per_full_belt": 4,
+      "ratio": "1 output belt : 4 bent stackers (consumes 2 full input belts: bottom + top)",
+      "per_layer_4_output_belts": 16,
+      "per_layer_input_belts_for_4_outputs": 8
+    },
+    {
+      "id": "crystal_generator",
+      "titles": [
+        "Crystal Generator"
+      ],
+      "internal_ids": [
+        "CrystalGeneratorDefaultInternalVariant",
+        "CrystalGeneratorDefaultInternalVariantMirrored"
+      ],
+      "inouts": "1:1",
+      "tiers": [
+        20,
+        25,
+        30
+      ],
+      "max": 30,
+      "machines_per_full_belt": 6,
+      "ratio": "1 belt : 6 crystal generators",
+      "fluid_in_tiers": [
+        400,
+        500,
+        600
+      ],
+      "fluid_in_max": 600,
+      "fluid_note": "6 generators consume 3600 L/min = 2 full fluid port lanes per shape belt (1800 L/min each).",
+      "per_layer_4_belts": 24,
+      "per_3_layers_full": 72,
+      "fluid_ports_per_layer_4_belts": 8
+    },
+    {
+      "id": "trash",
+      "titles": [
+        "Trash"
+      ],
+      "internal_ids": [
+        "TrashDefaultInternalVariant"
+      ],
+      "inouts": "1:0 (absorbs from all 4 sides)",
+      "tiers": null,
+      "max": null,
+      "machines_per_full_belt": null,
+      "ratio": "no throughput limit",
+      "notes": "Deletes any incoming shapes/fluids; no output."
+    },
+    {
+      "id": "simulated_machines",
+      "titles": [
+        "Simulated Rotator/Reverse Rotator/Half Destroyer/Stacker/Unstacker/Painter/Pin Pusher/Crystal Generator/Swapper",
+        "Shape Analyzer"
+      ],
+      "internal_ids": [
+        "VirtualRotatorDefaultInternalVariant",
+        "VirtualRotatorCCWInternalVariant",
+        "VirtualHalfCutterDefaultInternalVariant",
+        "VirtualStackerDefaultInternalVariant",
+        "VirtualStackerDefaultInternalVariantMirrored",
+        "VirtualUnstackerDefaultInternalVariant",
+        "VirtualUnstackerDefaultInternalVariantMirrored",
+        "VirtualPainterDefaultInternalVariant",
+        "VirtualPainterDefaultInternalVariantMirrored",
+        "VirtualPinPusherDefaultInternalVariant",
+        "VirtualCrystalGeneratorDefaultInternalVariant",
+        "VirtualCrystalGeneratorDefaultInternalVariantMirrored",
+        "VirtualHalvesSwapperDefaultInternalVariant",
+        "VirtualAnalyzerDefaultInternalVariant",
+        "VirtualAnalyzerDefaultInternalVariantMirrored"
+      ],
+      "inouts": "signal-based",
+      "tiers": null,
+      "max": null,
+      "machines_per_full_belt": null,
+      "ratio": "wire/signal machines; not belt throughput limited"
+    }
+  ],
+  "fluid_machines": [
+    {
+      "id": "fluid_launcher_catcher",
+      "titles": [
+        "Fluid Launcher and Catcher",
+        "Fluid Launcher",
+        "Fluid Catcher"
+      ],
+      "internal_ids": [
+        "FluidPortSenderInternalVariant",
+        "FluidPortReceiverInternalVariant"
+      ],
+      "inouts": "1:1",
+      "tiers": [
+        1200,
+        1500,
+        1800
+      ],
+      "max": 1800,
+      "machines_per_full_lane": 1,
+      "ratio": "1:1 (reference fluid lane = 1800 L/min)"
+    },
+    {
+      "id": "fluid_tank",
+      "titles": [
+        "Fluid Tank"
+      ],
+      "internal_ids": [
+        "FluidStorageDefaultInternalVariant",
+        "FluidStorageDefaultInternalVariantMirrored"
+      ],
+      "inouts": "1:1",
+      "tiers": [
+        1200,
+        1500,
+        1800
+      ],
+      "max": 1800,
+      "machines_per_full_lane": 1,
+      "ratio": "1:1"
+    },
+    {
+      "id": "pipe_gate",
+      "titles": [
+        "Pipe Gate"
+      ],
+      "internal_ids": [
+        "PipeGateDefaultInternalVariant",
+        "PipeGateDefaultInternalVariantMirrored"
+      ],
+      "inouts": "1:1",
+      "tiers": [
+        1200,
+        1500,
+        1800
+      ],
+      "max": 1800,
+      "machines_per_full_lane": 1,
+      "ratio": "1:1"
+    },
+    {
+      "id": "mini_pump",
+      "titles": [
+        "Mini Pump"
+      ],
+      "internal_ids": [
+        "PumpDefaultInternalVariant"
+      ],
+      "inouts": "0:1",
+      "tiers": [
+        300,
+        375,
+        450
+      ],
+      "max": 450,
+      "machines_per_full_lane": 4,
+      "ratio": "1 fluid lane (1800) : 4 mini pumps"
+    },
+    {
+      "id": "color_mixer",
+      "titles": [
+        "Color Mixer"
+      ],
+      "internal_ids": [
+        "MixerDefaultInternalVariant",
+        "MixerDefaultInternalVariantMirrored"
+      ],
+      "inouts": "2 fluid : 1 fluid",
+      "input_tiers_per_input": [
+        300,
+        375,
+        450
+      ],
+      "input_max_per_input": 450,
+      "output_tiers": [
+        600,
+        750,
+        900
+      ],
+      "max": 900,
+      "fluidratio": 2,
+      "ratio": "2 mixers per full output lane (2x900=1800); each mixer consumes 450 from each of its 2 input colors (900 total) and outputs 900",
+      "notes": "Total volume conserved: inputA 450 + inputB 450 -> output 900 L/min per mixer at max."
+    },
+    {
+      "id": "fluid_producer",
+      "titles": [
+        "Fluid Producer (sandbox)"
+      ],
+      "internal_ids": [
+        "SandboxFluidProducerDefaultInternalVariant"
+      ],
+      "inouts": "0:1",
+      "tiers": [
+        28800
+      ],
+      "max": 28800,
+      "machines_per_full_lane": "1/16",
+      "ratio": "1 producer supplies 16 full fluid lanes at max (24 / 19.2 / 16 launchers across tiers)"
+    },
+    {
+      "id": "pipe",
+      "titles": [
+        "Pipe"
+      ],
+      "internal_ids": [
+        "PipeForwardInternalVariant",
+        "PipeLeftInternalVariant",
+        "PipeLeftInternalVariantMirrored",
+        "PipeJunctionInternalVariant",
+        "PipeCrossInternalVariant",
+        "PipeUpForwardInternalVariant",
+        "PipeUpBackwardInternalVariant",
+        "PipeUpLeftInternalVariant",
+        "PipeUpLeftInternalVariantMirrored",
+        "Pipe2UpForwardInternalVariant",
+        "Pipe2UpBackwardInternalVariant",
+        "Pipe2UpLeftInternalVariant",
+        "Pipe2UpLeftInternalVariantMirrored",
+        "PipeLift",
+        "PipeLiftInverter",
+        "PipeUp"
+      ],
+      "inouts": "bidirectional, unlimited",
+      "tiers": null,
+      "max": null,
+      "ratio": "no throughput limit; splitters/mergers in all 4 directions"
+    }
+  ],
+  "full_speed_design_rules": [
+    "All '3-layer full' templates are designed at max speed upgrade values (belt 180/min, fluid lane 1800 L/min).",
+    "Standard 3-layer full interface = 4 full belts per layer x 3 layers = 12 input belts and 12 output belts (2160 items/min each direction) for 1-in-1-out machines.",
+    "For each 1 full input belt (180/min at max), required parallel machines: Rotator/Reverse/180 = 2; Half Destroyer = 3; Pin Pusher = 3; Cutter = 4; Swapper = 4 per 2-lane pair; Painter = 4; Mini-Miner = 4; Straight Stacker = 6 per output belt (2 input belts); Bent Stacker = 4 per output belt (2 input belts); Crystal Generator = 6.",
+    "Per 4-belt layer at max: Rotators 8; Pin Pushers 12; Half Destroyers 12; Cutters 16 (produces 8 output belts/layer); Swappers 8; Painters 16 (+4 fluid lanes/layer); Stackers straight 24 per 4 output belts (8 input belts/layer); Bent stackers 16 per 4 output belts; Crystal Generators 24 (+8 fluid lanes/layer).",
+    "Cutter 1:2 output: 4 cutters per input belt produce 2 full output belts (left+right halves).",
+    "Color Mixer: 2 mixers per full output fluid lane; each mixer consumes 450 L/min of each input color and outputs 900 L/min.",
+    "Never ship a template as 'full speed' unless machine counts and fluid supplies match these ratios at max tier; check with the formula: required machines = ceil(input_belts * 180 / machine_max_throughput)."
+  ],
+  "no_throughput_machines": {
+    "note": "No item/fluid throughput limit or purely signal/logic/decorative; no speed ratio needed.",
+    "titles": [
+      "Wire",
+      "Wire Bridge",
+      "Wireless Receiver",
+      "Wireless Sender",
+      "Global Signal Receiver",
+      "Global Signal Transmitter",
+      "Operator Signal Receiver",
+      "Signal Producer",
+      "Toggle Button",
+      "Display (1x1)",
+      "Display (2x2)",
+      "Display (3x3)",
+      "Label",
+      "AND Gate",
+      "OR Gate",
+      "NOT Gate",
+      "XOR Gate",
+      "Comparison Gate",
+      "Transistor Gate",
+      "Simulated Unstacker"
+    ]
+  },
+  "terminology": {
+    "one_belt_in_project_meaning": "4 full parallel belt lanes = one full 4-tile port group on one layer (NOT a single lane)",
+    "one_belt_throughput_reference": 720,
+    "single_lane_throughput_reference": 180,
+    "one_layer_meaning": "one full 4-belt group on one building layer (4 belts = 720 items/min)",
+    "one_in_one_out_meaning": "one full 4-belt group in and one full 4-belt group out",
+    "three_layers_meaning": "3 full 4-belt layers = 12 belts in + 12 belts out (2160 items/min each direction)",
+    "one_layer_stacker_meaning": "output 4 belts on L0; left input 4 belts on L0 (bottom), right input 4 belts on L1 (top); 24 straight stackers (ratio 6 per lane x4)",
+    "warning": "Ratios in item_machines/fluid_machines are per single lane (180/min or 1800 L/min). Multiply by 4 for one full 4-belt group (?????)."
+  }
+}

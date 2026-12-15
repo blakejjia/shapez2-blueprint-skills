@@ -93,8 +93,8 @@ class TestShapez2BlueprintRuntime(unittest.TestCase):
                                 {"type": "splitter", "at": [6, 8], "direction": "east"},
                             ],
                         },
-                        {"type": "label", "at": [4, 4], "text": "主输入"},
-                        {"type": "signal", "at": [5, 4], "signal": {"shape": "CuCuCuCu"}},
+                        {"type": "label", "at": [5, 4], "text": "主输入"},
+                        {"type": "signal", "at": [5, 5], "signal": {"shape": "CuCuCuCu"}},
                     ],
                 }
             ],

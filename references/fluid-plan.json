@@ -1,0 +1,18 @@
+﻿{
+ "platform":"Foundation_1x1",
+ "items":[
+  {"op":"place","id":"A","type":"input","at":[2,8,0]},
+  {"op":"place","id":"B","type":"input","at":[2,11,0]},
+  {"op":"place","id":"P","type":"painter","at":[10,8,0]},
+  {"op":"place","id":"Q","type":"PainterDefaultInternalVariantMirrored","at":[10,11,0]},
+  {"op":"place","id":"X","type":"output","at":[17,8,0]},
+  {"op":"place","id":"Y","type":"output","at":[17,11,0]},
+  {"op":"place","id":"red","type":"fluid_in","at":[2,9,0]},
+  {"op":"route","from":"A","to":"P"},
+  {"op":"route","from":"P","to":"X"},
+  {"op":"route","from":"B","to":"Q"},
+  {"op":"route","from":"Q","to":"Y"},
+  {"op":"pipe","from":"red","to":"P","in":2},
+  {"op":"repeat","count":2,"offset":[0,0,1],"stride":[0,0,1]}
+ ]
+}

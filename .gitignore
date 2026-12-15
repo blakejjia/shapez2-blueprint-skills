@@ -6,6 +6,10 @@ research/raw_pages/
 research/vortex/blueprints/
 research/vortex/scrape*.log
 
+# generated Shapez 2 blueprint outputs never belong in the skill folder
+*.spz2bp
+templates/
+
 # python caches
 __pycache__/
 *.pyc

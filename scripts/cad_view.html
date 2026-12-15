@@ -1,0 +1,78 @@
+﻿<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shapez 2 · 物流审图</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101829;color:#e5efff;font:15px system-ui}
+header,nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:14px 22px;border-bottom:1px solid #33435b}
+header b{letter-spacing:2px;color:#77efda}header span{margin-left:auto}
+main{display:grid;grid-template-columns:minmax(0,1fr) 330px}aside{padding:20px;background:#18243a;min-height:80vh}
+button,select{font:inherit;background:#263954;border:1px solid #425677;color:inherit;border-radius:6px;padding:6px 12px;cursor:pointer}
+button:hover,select:hover{border-color:#77efda}svg{display:block;width:100%;height:auto;max-height:81vh}
+g[data-id]{cursor:pointer}g:hover rect,.picked rect{stroke:white;stroke-width:3}.route rect{fill:#107e76}
+path{pointer-events:none}pre{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65;color:#a9d9fa}
+aside button{display:block;width:100%;text-align:left;margin:5px 0;font-family:monospace}small{color:#abc0db}
+@media(max-width:780px){main{display:block}aside{min-height:0}}
+</style>
+<header><b>SHAPEZ 2</b> 物流审图 <span id="summary"></span></header>
+<nav><select id="layer" aria-label="楼层"><option>L0</option><option>L1</option><option>L2</option></select>
+<select id="mode" aria-label="视图"><option>连接方向</option><option>产能</option><option>验收</option><option>布局</option><option>液体网络</option></select>
+<select id="direction" aria-label="追踪方向"><option>追踪下游</option><option>追踪上游</option></select><button id="clear">取消选择</button>
+<small id="legend"></small></nav>
+<main><section id="board"></section><aside>建筑详情<pre id="detail"></pre><h3 id="count"></h3><div id="issues"></div></aside></main>
+<script id="payload" type="application/json">PAYLOAD</script>
+<script>
+const $=id=>document.getElementById(id);
+const {views,entries,edges,report}=JSON.parse($('payload').textContent);
+let picked=null;
+$('summary').textContent='静态验收  '+report.status+'  ·  '+report.output+' / '+report.target+' 件/分钟';
+function select(id){
+ picked=id;
+ if(id!==null)$('layer').selectedIndex=entries[id].L||0;
+ draw();
+}
+function draw(){
+ const m=$('mode').selectedIndex;
+ $('board').innerHTML=views[$('layer').selectedIndex][m];
+ $('legend').textContent=['红色表示断点或异常','绿色满载 · 橙色部分负载 · 红色无流量 · 灰色未知','红色表示异常建筑','点击建筑查看连接','N 为管网编号，点击查看供液与消耗'][m];
+ const path=new Set(), todo=picked===null?[]:[picked], reverse=$('direction').selectedIndex;
+ while(todo.length){
+  const i=todo.pop();
+  if(path.has(i))continue;
+  path.add(i);
+  for(const [a,,b] of edges)if((reverse?b:a)===i)todo.push(reverse?a:b);
+ }
+ const nets=report.fluid.networks.filter(n=>n.members.some(([i])=>i===picked));
+ if(m===4){
+  path.clear();
+  for(const n of nets)for(const [i] of n.members)path.add(i);
+ }
+ for(const cell of document.querySelectorAll('g[data-id]')){
+  const id=Number(cell.dataset.id);
+  if(path.has(id))cell.classList.add('route');
+  if(id===picked)cell.classList.add('picked');
+  cell.onclick=()=>select(id);
+ }
+ const e=entries[picked];
+ $('detail').textContent=e?[
+ '#'+picked+'  '+e.T,
+ '位置  '+[e.X||0,e.Y||0,e.L||0].join(', ')+'  朝向 '+('东南西北'[e.R||0]),
+ '静态流量  '+(report.flows[picked]??'未知'),
+ '上游  '+edges.filter(v=>v[2]===picked).map(v=>v[0]).join(', '),
+ '下游  '+edges.filter(v=>v[0]===picked).map(v=>v[2]).join(', '),
+ '高亮建筑  '+path.size,
+ ...nets.map(n=>'N'+n.id+'  '+(n.color||'?')+'  L/min\n外部供给 '+n.external_used+' / '+n.external_capacity+'\n混色产出 '+n.mixed+'\n实际用量 '+n.used+'\n装机需求 '+n.installed_demand),
+ ...report.issues.filter(r=>r.id===picked).map(r=>JSON.stringify(r,null,2))
+ ].join('\n'):'点击建筑高亮物流路径。切换楼层可继续查看跨层连接。';
+}
+$('count').textContent='诊断  '+report.issues.length;
+for(const r of report.issues){
+ const btn=document.createElement('button');
+ btn.textContent=r.code+' '+(r.pos||JSON.stringify(r.detail||r));
+ btn.title=JSON.stringify(r);
+ if(r.id!=null)btn.onclick=()=>select(r.id);
+ $('issues').append(btn);
+}
+for(const k of ['mode','layer','direction'])$(k).onchange=draw;
+$('clear').onclick=()=>select(null);
+draw();
+</script></html>

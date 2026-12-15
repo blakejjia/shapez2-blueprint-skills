@@ -1,0 +1,9 @@
+﻿{
+ "platform":"Foundation_1x1",
+ "layers":[0,1,2],
+ "inputs":[{"side":"W","lanes":1}],
+ "outputs":[{"side":"E","lanes":1}],
+ "rate":180,
+ "operation":"cw",
+ "preserve_layer":true
+}

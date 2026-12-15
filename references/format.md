@@ -8,7 +8,7 @@ SHAPEZ2-<major>-<base64(gzip(UTF-8 JSON))>$
 
 - Always terminate with `$` (community sites like Shapez2Hub may omit `$`; `shapez2_bp.py` normalizes it automatically).
 - **Default output:** Major `4`, `"V": 1137` (Shapez 2 1.0/1.1/1.2).
-- **V1122 compatibility:** Major `3`, `"V": 1122`. Rejects V1137-only buildings (`Display2x2*`, `Display3x3*`, `VirtualRotatorCCWInternalVariant`), V1137-only train spacer islands, and fluid color `k`.
+- **V1122 (legacy only):** Major `3`, `"V": 1122`. Rejects V1137-only buildings (`Display2x2*`, `Display3x3*`, `VirtualRotatorCCWInternalVariant`), V1137-only train spacer islands, and fluid color `k`. Note: Shapez 2 Update 1.2 dropped compatibility with pre-1.0 blueprints (V1122); only use this for the 1.1 branch. Current game versions (1.0/1.1/1.2) use the default V1137 output.
 
 ## Coordinates & Rotation
 
@@ -21,6 +21,7 @@ SHAPEZ2-<major>-<base64(gzip(UTF-8 JSON))>$
 ## Extra Data (`C` on buildings, `S` on islands)
 
 All extra data is standard Base64 of raw little-endian bytes:
+- **Blueprint cover (`BP.Icon.Data`):** up to 4 slots of `null`, `"icon:<IconId>"`, or `"shape:<ShapeCode>"`; see `references/icons.md` and `references/data/icons.json` for the readable layer+function cover convention.
 - **Label (`LabelDefaultInternalVariant`):** `int16 LE length + UTF-8` (empty = `00 00`).
 - **Constant Signal (`ConstantSignalDefaultInternalVariant`):**
   - `00` empty, `01` null, `02` conflict

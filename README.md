@@ -1,182 +1,192 @@
-# Shapez 2 blueprint skills — research notes
+# Shapez 2 Blueprint Skill
 
-Goal: research Shapez 2 blueprints and build a reusable skill in this repo that
-can generate requested blueprints on demand (final shape: a `SKILL.md` plus
-self-contained scripts/references, using only the Python standard library).
+<p align="center">
+  <strong>Design. Build. Validate. Preview. Install.</strong><br />
+  A standalone skill that turns AI agents into a Shapez 2 factory blueprint assistant.
+</p>
 
-Status as of 2026-12-14: research corpus complete, format reverse-engineered,
-skill data catalog generated. The skill runtime itself (`SKILL.md`,
-`scripts/shapez2_bp.py`) is the next step.
+<p align="center">
+  <a href="#quick-start"><img src="https://img.shields.io/badge/Quick%20Start-2563EB?style=for-the-badge" alt="Quick Start" /></a>
+  <a href="#blueprint-library-folder-windows"><img src="https://img.shields.io/badge/Blueprint%20Library-Windows-0F766E?style=for-the-badge" alt="Blueprint Library" /></a>
+  <a href="references/3layer-templates.md"><img src="https://img.shields.io/badge/3--Layer%20Templates-7C3AED?style=for-the-badge" alt="3-Layer Templates" /></a>
+</p>
 
-## Corpus collected
+<p align="center">
+  <a href="#quick-start">Quick Start</a> ·
+  <a href="#what-you-can-do">Features</a> ·
+  <a href="#blueprint-library-folder-windows">Blueprint Library</a> ·
+  <a href="#documentation">Documentation</a> ·
+  <a href="#project-structure">Project Structure</a>
+</p>
 
-| Location | Contents | Size |
+**Shapez 2 Blueprint Skill** is a pure-Python (standard library only) runtime and knowledge pack for Shapez 2 blueprints. It decodes and encodes game blueprint strings and `.spz2bp` files (V1137 / Major 4 and V1122 / Major 3), validates layouts against real building footprints and platform build areas, previews layouts as SVG, generates blueprints from compact declarative recipes, and installs finished blueprints into the player's local game blueprint library using their existing folder organization and naming style.
+
+## What you can do
+
+| Your goal | What this skill provides |
+| --- | --- |
+| **Generate a valid blueprint from a spec** | Write a small Recipe JSON (lines, belt paths, repeats, labels, signals, configs) and run `shapez2_bp.py build` to produce a validated `.spz2bp` plus SVG preview. |
+| **Decode / inspect / re-encode anything** | Full codec for `SHAPEZ2-<major>-<base64(gzip(JSON))>$` envelopes and raw JSON inspection, with catalog lookups for 131 internal building variants and 137 islands. |
+| **Validate before importing in-game** | Checks unknown IDs, overlaps, rotation-aware footprints, rotated build areas, layer range, and V1122 compatibility; verifies belt port connectivity during template generation. |
+| **Design multi-layer factories** | Geometry helpers, nested platform rotation around `(9.5, 9.5)`, config encoders/decoders (labels, constant signals, item/fluid producers, buttons, comparison gates, rail colors, train lanes). |
+| **See the layout before pasting** | Pure-stdlib SVG preview renderer with per-layer filtering (`preview --layer N`). |
+| **Readable blueprint covers** | Root `Icon.Data` covers use slot 1 = layer count (e.g. `icon:Number3`), slot 2 = function/machine icon, slot 3 = direction modifier; see [`references/icons.md`](references/icons.md). |
+| **Use ready-made 3-layer basics** | One-command generator for rotation, vertical layer transitions, stacker, cutter, painter, pin pusher, swapper, color mixer and trash tiles (three vertical building layers `L=0/1/2`). |
+| **Manage the real game library** | Knows the portable Windows blueprint library path, matches the user's existing folders and names, writes generated blueprints there, and updates/inspects existing blueprints from the same place. |
+| **Ask an agent to do it** | `SKILL.md` contains the agent workflow, conventions, portability rules and honest verification levels (`CONNECTIVITY_CHECKED`, `GAME_VERIFIED`). |
+
+## Quick Start
+
+Requirements: **Python 3.10+** (only the standard library; no third-party packages required at runtime). The bundled `.venv` is only for research tooling and is optional.
+
+```bash
+# 1. Explore the building / platform catalog
+python scripts/shapez2_bp.py buildings --search splitter --json
+python scripts/shapez2_bp.py islands --search Foundation --json
+
+# 2. Build a blueprint from a Recipe JSON (output into a working folder, not the skill repo)
+python scripts/shapez2_bp.py build recipe.json -o out.spz2bp --preview out.svg --json
+
+# 3. Validate a blueprint file or code
+python scripts/shapez2_bp.py validate out.spz2bp --json
+
+# 4. Inspect / decode / encode / preview
+python scripts/shapez2_bp.py inspect out.spz2bp
+python scripts/shapez2_bp.py decode out.spz2bp -o raw.json
+python scripts/shapez2_bp.py preview out.spz2bp -o out.svg --layer 1
+
+# 5. Install the basic 3-layer template pack into the game library
+python scripts/build_3layer_templates.py --dry-run
+python scripts/build_3layer_templates.py
+
+# 6. Run the unit tests
+python -m unittest discover -s tests
+```
+
+### What gets generated
+
+- `.spz2bp` — the game's blueprint file, written to the blueprint library (or the path you pass with `-o` / `--out`).
+- `.svg` — optional layout preview, kept in your working directory or a `--preview-dir`.
+- **The skill folder itself stays clean of generated blueprints.**
+
+## Blueprint Library Folder (Windows)
+
+The game's default blueprint library on Windows is:
+
+```
+%USERPROFILE%\AppData\LocalLow\tobspr Games\shapez 2\blueprints
+```
+
+- **Portable by design:** never hardcode a username. Resolve it from `%USERPROFILE%` / `Path.home()` so it works on every Windows PC and user account.
+- **Default destination:** generated `.spz2bp` files are written here, into the folder matching the user's existing organization and naming style.
+- **Updates work from here too:** when the user asks to update, change, rename or inspect a blueprint, the skill reads and edits the files in this library folder while preserving unrelated files.
+- **Only `.spz2bp` files** are stored in the library by default, matching the user's existing library; previews and scratch outputs stay elsewhere.
+
+Typical library layout (the user's current folders are in Chinese):
+
+```
+blueprints/
+├─ 常规/                 # basic single-purpose tiles (0/1层/2层/3层...)
+│  ├─ 3层顺转.spz2bp
+│  ├─ 3层逆转.spz2bp
+│  ├─ 3层转180.spz2bp
+│  ├─ 3层堆叠.spz2bp
+│  ├─ 3层左右分开.spz2bp
+│  ├─ 3层染色.spz2bp
+│  ├─ 3层顶针.spz2bp
+│  ├─ 3层左右交换.spz2bp
+│  ├─ 3层混色.spz2bp
+│  ├─ 3层垃圾桶.spz2bp
+│  └─ 其他/
+│     ├─ 2层加包.spz2bp ...
+│     ├─ 层级转变 1_to_3.spz2bp
+│     ├─ 层级转变 3_to_1.spz2bp
+│     ├─ 层级转变 1_to_2.spz2bp (existing)
+│     ├─ 层级转变 2_to_3.spz2bp
+│     ├─ 层级转变 2_to_1.spz2bp (existing)
+│     └─ 层级转变 3_to_2.spz2bp
+├─ 复杂/
+├─ 火车/
+└─ 采矿/
+```
+
+Portable path snippet:
+
+```python
+from pathlib import Path
+import os
+
+library = (
+    Path(os.environ.get("USERPROFILE") or Path.home())
+    / "AppData" / "LocalLow" / "tobspr Games" / "shapez 2" / "blueprints"
+)
+```
+
+## 3-Layer Basic Template Pack
+
+The generator `scripts/build_3layer_templates.py` installs a basic 3-building-layer (`L=0/1/2`) template pack into the game library, matching the existing `常规` / `常规/其他` folders and Chinese naming style. Full interface maps and design notes are in [`references/3layer-templates.md`](references/3layer-templates.md).
+
+| # | Blueprint | What it does |
 | --- | --- | --- |
-| `research/catalog.json`, `research/strings/`, `research/blueprints/`, `research/page_text/` | 76 shapez2hub.com blueprints (31 × V1095, 45 × V1122; 74 Island, 2 Building root). Raw codes lack the trailing `$` used by the game. | ~5 MB |
-| `research/raw_pages/` | raw HTML from the Hub (not committed; scraper regenerates) | 31 MB |
-| `research/wiki/` | 153 shapez2.wiki.gg pages as wikitext + `_index.json` | 1 MB |
-| `research/vortex/catalog.json`, `research/vortex/strings/`, `research/vortex/analysis.json` | **all 481** Shapez Vortex blueprints (`https://shapez.soren.codes`), metadata + raw codes + decoded analysis. 397 Island, 84 Building; 1,258,348 leaf entries. | ~14 MB |
-| `research/vortex/blueprints/` | decoded root JSON per Vortex blueprint (not committed; `research/tools/process_vortex.py` regenerates) | 147 MB |
-| `research/local_blueprints/` | 33 blueprint-library `.spz2bp` files saved by the local game 1.1.0-rc2 (all major 4 / V1137); originals untouched, names anonymized with `_index.json` | 0.13 MB |
-| `research/gamedata_current/translations-en.json` | full English localization extracted from the installed game 1.1.0-rc2 `resources.assets` | 3.9 MB |
-| `research/building_catalog_dump.txt`, `research/docs/` | building/island dump and derived reference tables | small |
+| 01–03 | `常规/3层顺转`, `3层逆转`, `3层转180` | 3-layer rotation tiles (1×1, 4 lanes/floor, 12 in/out, 8 rotators/floor) |
+| 04–05 | `常规/其他/层级转变 1_to_3`, `3_to_1` | Direct layer jump L0↔L2 with Lift2 (4 lanes) |
+| 06a–07b | `常规/其他/层级转变 1_to_2`, `2_to_3`, `2_to_1`, `3_to_2` | Stepwise layer transitions with Lift1 (4 lanes); existing `1_to_2` / `2_to_1` are preserved |
+| 08 | `常规/1层堆叠` | 1-layer full-speed stacker (1×2): 1条=4 belts left (bottom L0) + 1条=4 belts right (top L1) → top 1条=4 belts (L0); 24 straight stackers (ratio 1:6) |
+| 08b | `常规/2层堆叠` | 2-layer full-speed stacker (2×4): 2条=8 belts left (bottom L0) + 2条=8 belts right (top L1) → top 2条=8 belts (L0); 48 straight stackers (ratio 1:6) |
+| 09 | `常规/3层左右分开` | 3-layer cutter: 2 cutters/floor, 2 in → 4 out per floor |
+| 10 | `常规/3层染色` | 3-layer painter: shape belt + fluid pipe per floor |
+| 11 | `常规/3层顶针` | 3-layer pin pusher (full-throughput 4 lanes/floor) |
+| 12 | `常规/3层左右交换` | 3-layer swapper (2 swappers/floor, 4 in/4 out) |
+| 13 | `常规/3层混色` | 3-layer color mixer (2 fluid inputs → 1 output per floor) |
+| 14 | `常规/3层垃圾桶` | 3-layer trash (4 lanes/floor destroyed) |
 
-Tools (`research/tools/`):
+> Full-speed rule: interfaces follow 4 full belts per layer × 3 layers (12 in / 12 out for 1-in-1-out machines) and machine counts follow [`references/speeds.md`](references/speeds.md) (e.g. 1 belt : 2 rotators, 1 belt : 4 cutters, 1 output belt : 6 straight stackers). 01–03, 11 and 14 are already full-speed; the remaining templates are being redesigned one by one.
 
-* `scrape_hub.py` — shapez2hub.com scraper.
-* `fetch_wiki.py` — wiki.gg wikitext fetcher.
-* `scrape_vortex.py` — resumable Shapez Vortex scraper using the SvelteKit
-  `__data.json` devalue feeds (`/blueprint/search/__data.json?page=N` and
-  `/blueprint/<id>/__data.json`). Tags are returned as IDs (strings) or
-  `{name}` objects; both are handled.
-* `process_vortex.py` — parses every Vortex code with gzip/base64/json and runs
-  `shapez2.blueprints.decodeBlueprint(..., migrate=False)` leniently, writing
-  `research/vortex/analysis.json`.
-* `build_catalog.py` — generates the skill's `references/data/*.json` and
-  `references/buildings.md` / `references/islands.md` from game-derived data.
+## Documentation
 
-## Key findings
+| Document | Contents |
+| --- | --- |
+| [`SKILL.md`](SKILL.md) | Agent-facing instructions, workflow, portable library path rules, verification policy |
+| [`references/format.md`](references/format.md) | Envelope, coordinates, rotations, nested platform frame, config byte formats, version notes |
+| [`references/recipes.md`](references/recipes.md) | CLI commands, Recipe JSON schema, common building aliases |
+| [`references/buildings.md`](references/buildings.md) | 131 internal building variants: footprints, tiles, belt ports |
+| [`references/islands.md`](references/islands.md) | 137 islands: footprints, build areas, groups |
+| [`references/speeds.md`](references/speeds.md) | All machine speeds, belt/fluid throughput ratios, mandatory full-speed rules |
+| [`references/icons.md`](references/icons.md) | Blueprint cover/Icon schema, layer+function cover convention, icon ID list |
+| [`references/agent-tools-and-formulas.md`](references/agent-tools-and-formulas.md) | Agent-friendly inspection workflow, `bp_agent.py` usage, feasibility/throughput/area formulas and suggestions |
+| [`references/3layer-templates.md`](references/3layer-templates.md) | 3-layer template list, port/layer maps, design notes, regeneration rules |
+| [`references/data/`](references/data/) | Machine-readable catalog JSON + single-floor base patterns |
 
-### Format
+## Project Structure
 
-* Envelope: `SHAPEZ2-<major>-<base64(gzip(JSON))>$` (standard Base64, `$`
-  mandatory; Hub omits `$`).
-* Latest format emitted by the current game (1.1.0-rc2 / 1.2.0): **major 4**,
-  `"V": 1137`, root `BinaryVersion: 1137`. `shapez2` 2.1.1 emits major 3 /
-  `V: 1122` and still decodes V1137 unchanged. All versions share the same
-  payload schema; V1137 simply adds the new content IDs below.
-* Root JSON: `{"V": int, "BP": {...}}`; `BP` keys `$type` ("Island"|"Building"),
-  `Icon: {"Data": [...]}` (optional; 4 slots normally, nulls allowed),
-  `Entries`, optional `BinaryVersion` (always present in V1137 game output).
-  Exactly one level of nesting: island entry `B` is a Building BP whose entries
-  never contain `B`.
-* Entry keys: building `X,Y,L,R,T,C`; island `X,Y,Z,R,T,S,B`. Defaults omitted:
-  `X=Y=L=Z=R=0`, absent `C`/`S`/`B`/`Icon`.
-* Coordinates: X east (+), Y south (+), Z/L up (+). `R` is 0–3 clockwise;
-  forward (`R=0`) = East (+X), 1 = South (+Y), 2 = West (−X), 3 = North (−Y).
-* Multi-tile buildings: internal variant tiles are offsets rotated around the
-  building origin by `R`, then added to `X/Y/L`.
-* Islands: 20×20 chunk = `ISLAND_SIZE=20`. Build areas are rotated around
-  `(9.5, 9.5)` by island `R`. Nested building coordinates are stored in that
-  rotated frame. Helper transform for placing a building given in unrotated
-  platform-local coords `(x,y,local_r)` on island rotation `R`:
-  `stored_xy = rotateCW((x,y), R, center=(9.5,9.5))`,
-  `stored_R = (local_r + R) % 4`.
-  Validation in `shapez2` rotates the build area by `R` around `(9.5,9.5)` and
-  checks each nested tile (with `0 <= z < 20`).
-* `shapez2` 2.1.1 bug: `IslandBlueprint.encode()` writes `"Icons"` instead of
-  `"Icon"`; write the JSON dict directly instead.
-* Config (`C`, Base64 raw bytes) schemas (all verified in the corpus):
-  * `LabelDefaultInternalVariant`: int16 LE length + UTF-8 (empty = `00 00`);
-  * `ConstantSignalDefaultInternalVariant`: type byte — 0 empty, 1 null,
-    2 conflict, 3 int32 LE, 4 false(0), 5 true(1), 6 `01 01`+len16+shape code,
-    7 `01`+color char;
-  * `SandboxItemProducerDefaultInternalVariant`: `00` or `01 01`+len16+shape;
-  * `SandboxFluidProducerDefaultInternalVariant`: `00` or `01`+color char;
-  * `ButtonDefaultInternalVariant`: `00`/`01`;
-  * `LogicGateCompareInternalVariant(+Mirrored)`: 1 `=`, 2 `>=`, 3 `>`, 4 `<`,
-    5 `<=`, 6 `!=`;
-  * `ControlledSignalReceiverInternalVariant(+Mirrored)`: `00 00 00 02`;
-  * `WireGlobalTransmitterReceiverInternalVariant`: channel byte (0/1) +
-    `00 00 02`; `ControlledSignalTransmitterInternalVariant` sender has no C;
-  * Rail islands (`S`): count byte + 4-byte LE colour bitmask per connection
-    (y=64,m=32,c=16,w=8,r=4,g=2,b=1);
-  * `Layout_TrainUnloader_*` / `Layout_TrainTransfer_*` (`S`): int32 LE count +
-    int32 LE disabled lane indices (`00000000` = none);
-  * port launchers/catchers carried 5-byte channel data only in legacy V1095;
-    current format omits `C` for ports.
-* Shape codes: layers separated by `:`; each layer has quadrants as 2-char pairs
-  (part + color), e.g. `CuCuCuCu` (uncolored circle), `RuRuRuRu`. Quad part
-  codes `C,R,S,W,P,c`; colors `u,r,g,b,c,m,y,w` (+ `k` observed in 1.1).
-* New color code `k` appears in V1137 fluid signal payloads; `shapez2` 2.1.1
-  rejects it.
+```text
+shapez2-skills/
+├─ SKILL.md                          # Agent-facing skill entry point
+├─ README.md                         # This project README
+├─ scripts/
+│  ├─ shapez2_bp.py                  # Standalone stdlib runtime + CLI
+│  └─ build_3layer_templates.py      # Installs 3-layer basics into game library
+├─ references/
+│  ├─ format.md, recipes.md          # Format + CLI/recipe references
+│  ├─ buildings.md, islands.md       # Human-readable catalogs
+│  ├─ 3layer-templates.md            # Template pack documentation
+│  └─ data/                          # buildings.json, islands.json, 3layer_patterns.json
+├─ tests/
+│  └─ test_shapez2_bp.py             # Unit tests (codec, geometry, configs, validation, preview)
+└─ research/                         # Reverse-engineering corpus and tooling (not generated outputs)
+   ├─ blueprints/, vortex/, wiki/, docs/, tools/ ...
+```
 
-### Content differences in current (1.1/1.2) game
+Generated `.spz2bp` files are intentionally **not** stored in this repository. They belong in the game's blueprint library (see above).
 
-* Not in `shapez2` 2.1.1 gameFiles (which are V1122):
-  * buildings: `Display2x2InternalVariant(+Mirrored)`,
-    `Display3x3InternalVariant(+Mirrored)`, `VirtualRotatorCCWInternalVariant`
-    (variants `Display2x2Variant`, `Display3x3Variant`,
-    `VirtualRotatorCCWVariant`; `DisplayDefaultVariant` is "Display (1x1)").
-  * islands: `Layout_TrainSpacerStraightShape` (seen in V1137 corpus),
-    `Layout_TrainSpacerStraightFluid`, `Layout_TrainSpacerBentShape`,
-    `Layout_TrainSpacerBentFluid` (from 1.1 translations).
-* Footprints inferred from the V1137 corpus (zero overlaps / all inside build
-  areas across every occurrence):
-  * `VirtualRotatorCCWInternalVariant`: `(0,0,0)`.
-  * 2x2 display: normal `(0,0),(1,0),(0,-1),(1,-1)`; mirrored
-    `(0,0),(1,0),(0,1),(1,1)` (z=0).
-  * 3x3 display: normal `x=0..2, y=-2..0`; mirrored `x=0..2, y=0..2` (z=0).
-  * train spacers: assumed 1×1, no build area (same as rail nodes).
-* `research/gamedata_current/translations-en.json` (game 1.1.0-rc2) lists 68
-  building variants and 94 island-layout names; `shapez2` 2.1.1 has 64 / 133
-  islands (all variants it lacks are the 4 above; it has extra flipped/space
-  rail variants absent from translations).
-* Game data in `shapez 2_Data/resources.assets` (1.1.0-rc2, Unity Mono): toolbar
-  placement JSONs and localization files are plain JSON blobs; building
-  definitions are binary MonoBehaviours. The in-game `debug.export-game-data`
-  Debug Console command exports a full `basedata-vXXXX/buildings.json` if ever
-  needed.
+## Verification & Compatibility
 
-### Skill catalog (already generated)
+- **Runtime tests:** `python -m unittest discover -s tests` — 10/10 passing.
+- **Corpus checks:** all 33 game-saved local V1137 blueprints round-trip exactly; all 74 latest V1137 Shapez 2 Vortex blueprints round-trip and validate; all 107 local + Vortex V1137 blueprints validate with zero errors.
+- **Template pack:** all 16 generated templates pass structural validation (overlaps, rotated build area, layer range) with zero warnings, and belt port connectivity is checked separately.
+- **Verification levels:** generated files are `CONNECTIVITY_CHECKED` (structure/ports verified by tooling), not `GAME_VERIFIED` until imported and tested in-game.
+- **Game versions:** default output is V1137 / Major 4 (Shapez 2 1.0/1.1/1.2). V1122 / Major 3 is legacy only (Shapez 2 1.1 branch / pre-1.0; Update 1.2 dropped pre-1.0 compatibility).
 
-`research/tools/build_catalog.py` produced:
+## Research Corpus
 
-* `references/data/buildings.json` — 67 variants, 131 internal variants (tiles,
-  size, belt input/output ports from the Shapez Vortex repo data, config notes,
-  category); 4 variants patched for 1.1.
-* `references/data/islands.json` — 137 islands (tiles, unit cost, build area
-  rects, group, notes); 4 train spacers patched for 1.1.
-* `references/buildings.md`, `references/islands.md` — human-readable tables.
-
-### Corpus patterns (summary)
-
-* Vortex version distribution: 1032×1, 1033×13, 1036×7, 1038×6, 1045×8,
-  1089×1, 1095×166, 1105×58, 1122×147, 1137×74. 397 Island / 84 Building.
-* `shapez2` 2.1.1 strict `migrate=False` decodes 420/481 Vortex codes; the 61
-  failures are legacy IDs (`Layout_Normal_*`, `BeltDefaultRight*`, ... need
-  `migrate=True`), V1137 new IDs, and color `k`. All 33 local V1137 files decode
-  strict.
-* Most common leaf building IDs across Vortex: `BeltDefaultForwardInternalVariant`
-  (283,889), `PipeForwardInternalVariant` (148,677),
-  `WireDefaultForwardInternalVariant` (104,387), `PipeJunctionInternalVariant`
-  (62,679), `BeltPortReceiverInternalVariant` (50,491),
-  `BeltDefaultLeftInternalVariant` (48,535), `BeltPortSenderInternalVariant`
-  (48,428), `BeltDefaultLeftInternalVariantMirrored` (48,211).
-* Nested platform convention: every island entry with `B` in Vortex has
-  non-empty entries; 1,424 platform entries contain machines.
-* Root key sets in Vortex: `$type,Entries` (35, Icon omitted),
-  `$type,Entries,Icon` (325), `$type,BinaryVersion,Entries,Icon` (121).
-* Hub blueprints demonstrate large modular factory tiles (FSB/USB platform
-  series, planners, MAM modules) built as multi-chunk foundations with 2-3
-  layers of nested machinery, labels, and config'd constant signals/comparison
-  gates.
-
-## Skill plan (next steps)
-
-1. Write `scripts/shapez2_bp.py` (stdlib only): encode/decode envelope, catalog
-   loader, geometry helpers (`rotate_cw`, `rotate_rect_cw`), config encoders
-   (label, signal, item/fluid producer, button, comparison, receivers, rail
-   colors, disabled train lanes), `BuildingBuilder` / `IslandBuilder` /
-   `Platform.place` (local→stored rotation transform), full validation (T IDs,
-   overlaps, rotated build areas, z range, config schemas), recipe JSON →
-   blueprint, CLI (`decode`, `encode`, `validate`, `inspect`, `build`,
-   `buildings`, `islands`).
-2. Write `SKILL.md` (when/how to use, workflow, examples, gotchas) and
-   `references/format.md`, `references/recipes.md`.
-3. Test: round-trip Hub/Vortex/local codes; validate generated blueprints with
-   `shapez2` lib where IDs are known (note: new 1.1 IDs fail lib catalog lookup
-   by design); test splitter/merger tiles, platform + nested factory, labels,
-   configs, rotated islands, legacy V1122 emission option.
-4. Optional: get authoritative 1.1/1.2 building definitions (game debug export
-   or binary extraction) to replace the 4 inferred entries.
-
-## Notes
-
-* Use `.venv\\Scripts\\python.exe` for research scripts (`shapez2` 2.1.1 is
-  installed there); the final skill must not depend on it.
-* Console encoding is GBK; set `$env:PYTHONIOENCODING='utf-8'` and use
-  PowerShell here-strings (`@'...'@ | .\\.venv\\Scripts\\python.exe -`).
-* `research/vortex/repo_buildings.json` / `repo_identifiers.json` are small
-  files copied from the Shapez Vortex GitHub repo (`DontMash/shapez-vortex`)
-  for port metadata; that repo's data is older (game 1095) but ports match.
+The `research/` folder holds the reverse-engineering material used to build the runtime references: 76 shapez2hub blueprints, all 481 Shapez Vortex blueprints, 153 wiki pages, game localization/dumps, scraper tools and analysis notes. It is reference data only; the skill runtime depends solely on `scripts/` and `references/`.

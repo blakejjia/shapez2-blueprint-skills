@@ -1,0 +1,15 @@
+﻿{
+ "platform":"Foundation_1x1",
+ "layers":[0,1,2],
+ "inputs":[{"side":"W","lanes":2}],
+ "outputs":[{"side":"E","lanes":2}],
+ "rate":45,
+ "operation":"paint",
+ "color":"r",
+ "preserve_layer":true,
+ "fluids":[
+  {"at":[2,9,0],"color":"r","rate":900},
+  {"at":[2,9,1],"color":"r","rate":900},
+  {"at":[2,9,2],"color":"r","rate":900}
+ ]
+}

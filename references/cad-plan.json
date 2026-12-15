@@ -1,0 +1,18 @@
+﻿{
+ "platform":"Foundation_1x1",
+ "items":[
+  {"op":"place","id":"in","type":"input","at":[2,8,0]},
+  {"op":"place","id":"split","type":"split","at":[6,8,0]},
+  {"op":"place","id":"a","type":"cw","at":[9,8,0]},
+  {"op":"place","id":"b","type":"cw","at":[9,7,0]},
+  {"op":"place","id":"merge","type":"merge","at":[12,8,0]},
+  {"op":"place","id":"out","type":"output","at":[17,8,0]},
+  {"op":"route","from":"in","to":"split"},
+  {"op":"route","from":"split","to":"a"},
+  {"op":"route","from":"split","out":1,"to":"b"},
+  {"op":"route","from":"a","to":"merge"},
+  {"op":"route","from":"b","to":"merge","in":1},
+  {"op":"route","from":"merge","to":"out"},
+  {"op":"repeat","offset":[0,0,1],"stride":[0,0,1],"count":2}
+ ]
+}

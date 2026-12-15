@@ -81,7 +81,6 @@ BUILDING_ALIASES: dict[str, str] = {
     "cutter": "CutterDefaultInternalVariant",
     "cutter_mirrored": "CutterDefaultInternalVariantMirrored",
     "half_cutter": "CutterHalfInternalVariant",
-    "half_cutter_mirrored": "CutterHalfInternalVariantMirrored",
     "stacker": "StackerStraightInternalVariant",
     "stacker_bent": "StackerDefaultInternalVariant",
     "painter": "PainterDefaultInternalVariant",
