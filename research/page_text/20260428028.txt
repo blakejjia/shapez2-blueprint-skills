@@ -1,0 +1,70 @@
+FSB Mgmt — Turn Crossing Mixed (FSB Management — Turn Crossing) | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints FSB Mgmt — Turn Crossing Mixed (FSB Management — Turn Crossing) Blueprint
+ FSB Mgmt — Turn Crossing Mixed (FSB Management — Turn Crossing)
+ NyxShaper Uploaded Mar 30, 2026 1.0 384 downloads 
+ Like blueprint Likes
+ 96
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ Screenshot Full size 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-1-H4sIAEYMw2YA/7ScbU/bSBSF/4u1H/OBOfY440h8wLDVUrEI0S7LskKVSQx45TrIcbZiq/z3TTa8OE7inbln2kqVqva5nnjuPXgeGb4HV8FIHSR6EKQXweh78FPz/JQHo+B0VmbVJBgEp+NptfqHk6zJgtGfQbH8++iizJr7af11FgyqeVmu/whmj9lTPrqcr38Ht4tB8HPV1EU+W4Lfg8vllQbB52Xxs+x5Om++nC8rZOUXtbxK2r52Oi/KSVE9eL36dTAyg+CP5RqGg9VSwvVS0rxsLqZ1c5mP8+LvvD6tmryusvIqq4usapZLOF7+r18ejla/DoPFoF0p7lY6ye+zedmc5fdNt9ALOWyT2CI/TOtvWT3ZA8cMrBk4YuCwH95xt34t6npa55NOBb3nfltdPmLgkIHBwMq9x9Amsdnnn/Jqsq/Ljztdnnibl6R/XvpvRNK/+T03wrRJ164dMnDMwJqBo37YYtgiZl4iZl4iZl6i/nmxgg/ceyxsk66bhT2w66SuKnga1ddSsll9pTVFR+7bkLRJ120wDDxk4JiBdT9sMeqamVbNTKtmplX3T6sNnLi3WNQCZY9ACRESCZ0Ryl9GKCojFPMF5pUO3TfwNV5C0TYkDGwYeMjAcT9sERIxM+cxM+cxM+dx75zbsMa9xXQLlD25GSJfDJEvhs2X99P12X8HfX9n7F31XE7ab7z8vC0uofkSEV8itCnhdA7v2RPb0zhbIuRLgC+hpP2Jbd7LWd3P9CU202d7bpfdILPNy8/wbAZoPgM0nwGaHeCIn76In76In77IZvpsz/yy/gy3efn530cGtCyAnxBouQDxXW4ZAbpGJN2qZJuXOwI2jSI+jSI+jSI2SjSfA5rPAc3ngLbJAUunIGvPaAsX+wUyihJPSaR8J5HykETKQxIp/gtoy2DI2qXlMcTbnfAlDF9iyJeIbUo4WQ7xxsZ8FsV8FsUWWWRpP2TtqbdwsQkh89DQeWj85OGGG4FnNwLSjYB3I+DdCHg3At6NwJMbAe9GwLsR8G4EvBsB6Ubg1Y3AsxsB70ZAuhHwbgS8GwHvRsC7EXhyI+DdCHg3At6NgHcjIN0IeDcCv24Evt0IPLgReHAjIN0IeDcC3o2AdyPg3Qg8uRHwbgS8GwHvRkC7EXBuBLQbAe1G4NeNwLcbgQc3Ag9uBB7cCFg3At6NgHcj4N0IeDcCT24EvBsB70ZAuxHQbgScGwHtRkC7EdBuxFseCl8ZfX9qX39nyV1evoC7L3/ykJ5n14/lzXF6Mv6a/DNGOb/5dnjYLahtC6ZH6W+T64/ztwLD7fdpPpTzYiJI9nW3bbyxd1E85f9zS9ZULKK0iIpEVNil+nJdtxBYXygSUaGIgohad/9GlLx1i9MYDbdfE5W23YHfNW2+3y5cVOJ5TcrDmozfNe2QzXRwdBW+S3yIWU2wEcGGu1mrWOneeZdwEbAhwb5FRvfDksHhq/kOfsT6dr0kw0aJ1/Upb+szP2J9O57WfIQLiHABES4gwgVEuEAaLiDCBURAwG9AwHdAwHNAwHNAwHNAwHNA8OszredWZdXYye7H94/zatwU06pfzThjSoa9ndTdgMQVWH0sR0I53GuzlQOOe7QrtKx3SgIrBsYmLHiagmOumy5l3ScS7D2l3HvGsQNUvPfBZA/Z9X6q+zqS5BYpwcg6YWbrUdp9QhQzIYqZEMVMiHJ8nFjdYUtNdpQW+af0r7vwvMl+v3m+w/hw00xvWKnPdTZ73FNwgzIiKhFRm984aIEZ0Qczog9mRB8sEV0rEX2ulx63x24HQVpUWf18ldezYvWDe1Y/WWixuF0s/hVAgAEACq2NeGhIAAA= 
+ Blueprint details
+ Details
+ Tags
+ Logistics 2 layers Platform footprint Space unlocked FSB (full space belt) 
+ Catalog footprint Platform 
+ Height tier 2 layers 
+ Stage gate Space unlocked 
+ Throughput FSB (full space belt) 
+ Legacy milestone Endgame · island (seed) : Platform 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Layout_Normal_1 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ FSB Mgmt — Straight Crossing Mixed (FSB Management — Straight Crossing) 1.0 
+ FSB Mgmt Crossing 
+ makoV 408 102 
+ FSB Mgmt — Turn Crossing Belt (FSB Management — Turn Crossing) 1.0 
+ FSB Belt Mgmt 
+ beltWalker 392 98 
+ FSB Mgmt — Turn Crossing Pipe (FSB Management — Turn Crossing) 1.0 
+ FSB Pipe Mgmt 
+ QuadStack 376 94 
+ FSB Mgmt — Straight Crossing Belt (FSB Management — Straight Crossing) 1.0 
+ FSB Belt Mgmt 
+ SamEllis 416 104 
+ FSB Mgmt — Straight Crossing Pipe (FSB Management — Straight Crossing) 1.0 
+ FSB Pipe Mgmt 
+ RotorCore 400 100 
+ FSB Platforms — Color Mixer 1.0 
+ FSB Platform Mixer 
+ beltWalker 584 146 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

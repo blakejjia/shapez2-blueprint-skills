@@ -1,0 +1,22 @@
+Guide | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Guides
+ In-depth articles for factory builders. Quick answers live in the FAQ ; copy-paste strings and BOM are on the blueprint catalog . Share your own builds via submit .
+ Shapez 2: ShapeCode & Device Mechanics
+ ShapeCode alphabet, layers, ambiguous characters, and deterministic device logic for rotators, cutters, stackers, painters, and more.
+ Author Shapez2 Hub 
+ Published June 10, 2026 
+ Read guide → 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

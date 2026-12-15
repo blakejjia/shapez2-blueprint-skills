@@ -1,0 +1,77 @@
+180° rotator (1×1) — exit forward [unrestricted] | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints 180° rotator (1×1) — exit forward [unrestricted] Blueprint
+ 180° rotator (1×1) — exit forward [unrestricted]
+ RotorCore Uploaded Dec 30, 2025 1.0 237 downloads 
+ Like blueprint Likes
+ 47
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ No screenshot uploaded
+ No image 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-3-H4sIAAX3DGkA/6ya3WrbQBCF32XppS88R4lW0aVJQwMOBCeElmKKiOVUoEphLbcNwe9euXYc/0iO5qwJBEL2eHf2jGYyn/JqHkwsAvTM4NbEr+ZT9fKcmthcz/KkmJieuX4si+UvLpMqMfF3k9U/x7d5Uk1L92tmesU8z1ffzOxn8pzGo/nqy4wXPfO5qFyWzmrhqxnVO/XMff3hV+W8mCRVVhY/5K/Umwy2tx7Ms3ySFU8n3fyriesYv5k4Wh1hkObVbemqUfqYZr9Td11UqSuS/CFxWVJUZtHb0lwQGukzIiFEdUTDzdVq4yKVy+hYqRDSYN+Hy3SazPPqqnR/Ejc5qtp2opPsbHuzu+c8q+plcl9ieFRQ+zD6v+feZsN0Wu0JbzLnSpdO3j4g3E9NrXR92JvUPaUO96UcP+rblRwLbn+js417ox332o+6e0RhNP2P4mq+jpC5yVWAVmt76Gu77erd+k4CzT2uXQPtd0D7Da13gSJPWrTQnzbo/uztSixvvN02npFG+jgtVUItV0LtTgpoDrguMAGfBAddTdkrCPHZ4caqvrGSeXePYceUaO0h7x+g6STdgm7vJ5voya4y5JT9bvG2dhj2tjd9hkmW8DTJYnVev3ce7V2/9x+vLAk8swSc14E6x9r7Enf+QPtsH/Qov3Sxh+lC9isufutR0q1PSbcNiaPtY35XL7ZpYL1Li0nrmCS2aV7tItkfVztpRKOB/mjQXwCIaEBEEzLzuoQMGpCQgBASErRDbDtQ6Jh3nLAZJ3TNQa0S7GHBXg/oKEFHGfK0RUIe8khIoyUJaZ4VqYtLpK4tkb60RPrKEpHJGZG5GbGpGdGZKVTtFKp2ClM7hamd4vG8icfzJvzzJvTzdr6DokZllVSl+5Lk0+ProVwvyvV93foL3fJIt9zqlofKWHeGMY0DhEooVZ9RXTCiiBFZRhTqRDuDM4jBeaPUDk7nDTt/fN7tv3BAv1EC/0YJ/BslcG+UGo1RsEJ4sEJwrBCnYYXwZYWgWCE8WSE8WSFoVggfVghfVgiOFeI0rFDrNVivwwY9SezgTezgR+zAEjuchtjBl9jBj9jBh9jBh9iBJnY4BbE7bEfd+QlofgKan4DlJ2D5CWh+ApqfgOYn8OAn4PkJeH4Cjp8obykiHY1YQyPaT/HwUzz8FN5Pof08b6iFymkP1LQHZtoDM+2BmfbATHsdROOeGWRF4l4eUjfLlv+0uPynysVivFj8E0CAAQA6EHZLYykAAA== 
+ Blueprint details
+ Details
+ Tags
+ Logistics 3 layers 1×1 footprint Space unlocked USB (unstacked) 
+ Catalog footprint 1×1 
+ Height tier 3 layers 
+ Stage gate Space unlocked 
+ Throughput USB (unstacked) 
+ Legacy milestone Endgame · island (seed) : 1x1 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Foundation_1x1 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ No screenshot uploaded
+ Clockwise 90° rotator (1×1) — exit forward [unrestricted] 1.0 
+ Exit Forward Unrestricted 
+ NyxShaper 419 98 
+ No screenshot uploaded
+ Counter-clockwise 90° rotator (1×1) — exit forward [unrestricted] 1.0 
+ Exit Forward Unrestricted 
+ SamEllis 375 95 
+ No screenshot uploaded
+ Overflow tile (1×1) — scrap route, exit forward [unrestricted] 1.0 
+ Scrap Route Exit 
+ NyxShaper 383 83 
+ No screenshot uploaded
+ Clockwise 90° rotator (1×1) — exit left [unrestricted] 1.0 
+ Exit Left Unrestricted 
+ beltWalker 408 104 
+ No screenshot uploaded
+ Counter-clockwise 90° rotator (1×1) — exit left [unrestricted] 1.0 
+ Exit Left Unrestricted 
+ DrPipe 364 92 
+ No screenshot uploaded
+ Overflow tile (1×1) — scrap route, exit left [unrestricted] 1.0 
+ Scrap Route Exit 
+ beltWalker 372 80 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

@@ -1,0 +1,77 @@
+Swapper tile (1×2) — same-side in and out [unrestricted] | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints Swapper tile (1×2) — same-side in and out [unrestricted] Blueprint
+ Swapper tile (1×2) — same-side in and out [unrestricted]
+ QuadStack Uploaded Feb 13, 2026 1.0 270 downloads 
+ Like blueprint Likes
+ 56
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ No screenshot uploaded
+ No image 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-3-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 
+ Blueprint details
+ Details
+ Tags
+ Logistics 3 layers 1x2 footprint Space unlocked USB (unstacked) 
+ Catalog footprint 1x2 
+ Height tier 3 layers 
+ Stage gate Space unlocked 
+ Throughput USB (unstacked) 
+ Legacy milestone Endgame · island (seed) : 1x2 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Foundation_1x2 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ No screenshot uploaded
+ Swapper tile (1×2) — scrap reclaim, same-side in/out [unrestricted] 1.0 
+ Swap Scrap Reclaim 
+ PaperMill 281 59 
+ No screenshot uploaded
+ Stacker module (1×2) — same-side in, exit forward-left [3-layer only] 1.0 
+ Same-side In Exit 
+ NyxShaper 135 23 
+ No screenshot uploaded
+ Stacker module (1×2) — same-side in, exit forward-right [3-layer only] 1.0 
+ Same-side In Exit 
+ beltWalker 124 20 
+ No screenshot uploaded
+ Stacker module (1×2) — same-side in, exit forward-left [2-layer only] 1.0 
+ Same-side In Exit 
+ makoV 102 14 
+ No screenshot uploaded
+ Stacker module (1×2) — same-side in, exit forward-right [2-layer only] 1.0 
+ Same-side In Exit 
+ SamEllis 91 11 
+ No screenshot uploaded
+ Cutter tile (1×2) — scrap reclaim, same-side out [unrestricted] 1.0 
+ Cutter Scrap Reclaim 
+ RotorCore 273 62 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

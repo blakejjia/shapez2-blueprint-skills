@@ -1,0 +1,77 @@
+Half-shredder tile (1×1) — exit forward [unrestricted] | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints Half-shredder tile (1×1) — exit forward [unrestricted] Blueprint
+ Half-shredder tile (1×1) — exit forward [unrestricted]
+ NyxShaper Uploaded Nov 22, 2025 1.0 295 downloads 
+ Like blueprint Likes
+ 68
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ No screenshot uploaded
+ No image 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-3-H4sIAGYADWkA/6ybUWvbMBSF/4vYox+iI1tp8phtZYUWSlfKxijDLG5n8OziONtKyX9fsoSRJrFnnyMKpaUc3aOrK7n3k/Ni7szUWiAys2szfTFvmuenzEzNxaJIy7mJzMW3qtz84V3apGb6xeTr36fXRdo8VPWPhYnKZVFsv5nF9/Qpm94st1/mfhWZ92VT59liLXwxN+tIkbldD35eLct52uRV+dX+tusgs/3Qs2VezPPyMWjwT+vgcWQ+m+kk2jjB1snbZdNk9Ye0eLgo1z+UaXGX1nlaNmYV7YvOGNF4mCg5tvfxqcg3Mntb4fJAd5XXdVVn8wP91qn7v/5AN97XzbKieZc9pMuiucwemu5peiY3CSOKmYR6MaEJmdCYSOj4uNg2yuuqbm6yb1n+M6u7pRNeakeC1mray79Hg+JcG2GiDnDGD+BPr3l7tRzVqe/cwOdV/Sut593hPVGs/nTF9Qsbn6i5vsfA62rrrQJzerx2OGD770xa+tzZ+bVUSeym7KhExZQqodLr2PTGanoTIb2+5dTrvWtaF7fXbt1lTfI+4vatO7HYAw24/QXcHTlXWf2Y1bit7GVP+avCaZcfyqAbt5rxEWV8TJSa23uy2IHxJv1ctkwypt0mlFtPusWxuqdb7K3K4F2M44UZWIpQnr2QTgCc2H+U+91edKQBSzcsJ/7bG9AHstIxI03aDHOd4b9RqP7wUD20S2Qzl/DSmE+6D5L0REp6TCfdd7UlTG/R4aNvhyFNZdI5ld7dBltIp7rUIZ0HW4WnPA/sQv7JtV7kcBi6I6HTGAvaRFgCpy1BHGYJEnkJfCdvGdS7dDjp3cGEmc1IORdca3HQPc3hIUd1NoduBvU3YaZiQ0xlJExlTJepO3r2Ed1Pf9/tPZDkPxH8e8k/2sYY2hvxpwTalpDtk/gzAgHOGbTubLpz4v8fQ+sG77e+6ED+H7Ny3oq60XHP0EM4IXVnrNGOi4me8xTkE0l9Rqo3c+YWV7gI8mxMJ1w+WbYYhdsyz8Z0wg2dJTcPf6HoyYiOv8K05E7nL1w9GdHxV7xW2trqRaWXojv1mtRKp6J6zeul6E69ZLbaE0W+JvdafCdf01vtiSy/aeC1+C7Umw7bESC/KwH1XQmo70pQA8RtDobxe/D8Hjy/RxB+D4nfQ+T34Pk9eH4Pnt8jCL+HxO8h8nsE4vfQ+T1Efo8A/B4Cv4fA7yHwe2j8HmH4PULxewj8HgK/h8DvofF7hOH3CMXvofJ7BOD3CMXvEYDfIxS/Rwh+D4XfIxS/Rwh+D4HfQ+T3EPg9AvB7iPweAr9HAH4Pkd9D5/cIxO8RgN8jAL9HKH6PAPweCr9va8P6021IdBsS3QZLt1m52r56KbpTm2crZV5t/r0U3anowWpVK8MTr8V3Mryx2q6X+ZPX4js+/n1kZnmZ1s93Wb3INx8o3HzgcbW6X63+CCDAANGKi5n/OAAA 
+ Blueprint details
+ Details
+ Tags
+ Processing 3 layers 1×1 footprint Space unlocked USB (unstacked) 
+ Catalog footprint 1×1 
+ Height tier 3 layers 
+ Stage gate Space unlocked 
+ Throughput USB (unstacked) 
+ Legacy milestone Endgame · island (seed) : 1x1 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Foundation_1x1 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ No screenshot uploaded
+ Pin pusher tile (1×1) — exit forward [unrestricted] 1.0 
+ Exit Forward Unrestricted 
+ RotorCore 397 101 
+ No screenshot uploaded
+ Pin pusher tile (1×1) — exit left [unrestricted] 1.0 
+ Exit Left Unrestricted 
+ makoV 386 98 
+ No screenshot uploaded
+ Half-shredder tile (1×1) — exit left [unrestricted] 1.0 
+ Exit Left Unrestricted 
+ beltWalker 284 65 
+ No screenshot uploaded
+ Cutter tile (1×1) — forward/right in, left out [unrestricted] 1.0 
+ Cutter Forward Right 
+ makoV 262 68 
+ No screenshot uploaded
+ Clockwise 90° rotator (1×1) — exit forward [unrestricted] 1.0 
+ Exit Forward Unrestricted 
+ NyxShaper 419 98 
+ No screenshot uploaded
+ Counter-clockwise 90° rotator (1×1) — exit forward [unrestricted] 1.0 
+ Exit Forward Unrestricted 
+ SamEllis 375 95 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

@@ -1,0 +1,77 @@
+FSB Layouts — Shape Miner | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints FSB Layouts — Shape Miner Blueprint
+ FSB Layouts — Shape Miner
+ PaperMill Uploaded Jan 5, 2026 1.0 368 downloads 
+ Like blueprint Likes
+ 92
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ Screenshot Full size 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-1-H4sIAATGvmYA/+yZ3W7aMBSA38XaZVZhUyCJ1Ato6VQNKkpbtGmqJhcMi5Y6yJitqOLd50DSkhSy+Bj2a5BAKP6Oj49/4CNPaIB8XPFqDmr1kP+E3sjFlCEfXcxCykfIQRfDiMcXzqikyP+EAvXZf8c4E8GwQxdM3PIwGn5VLVdXLucP90xU048hXURzedRZvX2+/kKnrBsoNr1+Pw/CUcAnR10mJkyQmwgPqAgol+hu6aA2lyJgM9XvE/qA/LfYQR/VG3FQX6XtoBuV6avY7UfJ+CxQaS+dDIb1MUA3xZQaeGuzzq2kALsq3QupHEfiYYYcPg/D9QuaxfH8/nz93Faq2jqXJA2Vq6BDGYkzNqbzUF5wyQSnYVrrZAQJRCBQFQIdAyAXwDQATB3AeFpMPPx1R2rBEAjagKMuHPXgKMYGLDFgqwbsMYCtb66hFgtl0rzDxnmkGwgRCTbKoo3NY+TldOyUgl0TGBMjumpEH/+MS9s3Mu03Knweie9UjHZg3hqrbyZZGo7Hlt+wxXObI0tOao4qOyF5rArDMstdewIxfMl7enPvac6eC6K8HVSJUa07xDXQWnNNFqq7a3OUyDpeba+WQfktgovpoj2CTeqV0sCdTV5/s+l2DYQrhXBRvSp7OMuyX8hah5kLOl482OmSnNuV/Fh7kZDXjI+YyHfroFPV5n1z9TjJxalti9NnQxZ82xVJBTnJl944nTSQYT7Jfm/optOdbK2OcZx0WOaBsHGgO2VcAadiMWBipWsr311mpW2rUU7pkMV9XUYjloQ9b7Zbz4XXVVFdB9UJbK3TWqe1Tmud1jr/ROu04mjF8ReL43/lfn+jvVn/+uf8K2PinWAs8e201GZV51In9xveQN/00/D2msbWPyZK5bHhjXtJBIMTwXtKpMA+n7WTlNDO7mnzqtlqXrVfBge6Fwq7FYohnVgltUpqldQqqVVSq6RWSa2SWiW1SmqV9HcrKdFSUnIoJSVaSkoOpqRET0nJwZSU6CkpOdQNUcD90Em86u6Wyx8CDAAfHnHKTSwAAA== 
+ Blueprint details
+ Details
+ Tags
+ Space platform 3 layers 2×2 footprint Space unlocked FSB (full space belt) 
+ Catalog footprint 2×2 
+ Height tier 3 layers 
+ Stage gate Space unlocked 
+ Throughput FSB (full space belt) 
+ Legacy milestone Endgame · island (seed) : Platform 
+ Parsed from code
+ Structures 15 15 instances 
+ Types 3 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 3×5 cells(X×Y) 
+ BOM rows 3 in bill 
+ Bill of materials
+ Building Count 
+ Layout_ShapeMinerExtension × 9 
+ Layout_ShapeMiner × 3 
+ Layout_SpaceBeltNode × 3 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ FSB Layouts — Fluid Miner 1.0 
+ FSB Layout Miner 
+ DrPipe 360 90 
+ No screenshot uploaded
+ Vortex hub [unrestricted] 1.0 
+ Vortex Hub Unrestricted 
+ QuadStack 394 86 
+ No screenshot uploaded
+ Vortex hub — throughput benchmark [unrestricted] 1.0 
+ Throughput Benchmark Unrestricted 
+ PaperMill 353 89 
+ No screenshot uploaded
+ Shape miner tile [unrestricted] 1.0 
+ Miner Shape Tile 
+ DrPipe 328 77 
+ No screenshot uploaded
+ Hub / recycler tile (1×1) — throughput benchmark [unrestricted] 1.0 
+ Throughput Benchmark Unrestricted 
+ PaperMill 317 74 
+ No screenshot uploaded
+ Hub / recycler tile (1×1) [unrestricted] 1.0 
+ Hub Recycler Tile 
+ QuadStack 306 71 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

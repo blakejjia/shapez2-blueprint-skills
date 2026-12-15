@@ -1,0 +1,77 @@
+Diagonal cutter (1×2) — scrap reclaim, same-side out [special] | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints Diagonal cutter (1×2) — scrap reclaim, same-side out [special] Blueprint
+ Diagonal cutter (1×2) — scrap reclaim, same-side out [special]
+ PaperMill Uploaded Jan 16, 2026 1.0 193 downloads 
+ Like blueprint Likes
+ 44
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ No screenshot uploaded
+ No image 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-3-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 
+ Blueprint details
+ Details
+ Tags
+ Processing 3 layers 1x2 footprint Space unlocked USB (unstacked) 
+ Catalog footprint 1x2 
+ Height tier 3 layers 
+ Stage gate Space unlocked 
+ Throughput USB (unstacked) 
+ Legacy milestone Endgame · island (seed) : 1x2 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Foundation_1x2 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ No screenshot uploaded
+ Single-quadrant cutter (1×2) — scrap reclaim, same-side out [special] 1.0 
+ Cutter Scrap Reclaim 
+ RotorCore 201 32 
+ No screenshot uploaded
+ Quad-output cutter (1×4) — scrap reclaim, same-side out [special] 1.0 
+ Cutter Scrap Reclaim 
+ NyxShaper 171 38 
+ No screenshot uploaded
+ Cutter tile (1×2) — scrap reclaim, same-side out [unrestricted] 1.0 
+ Cutter Scrap Reclaim 
+ RotorCore 273 62 
+ No screenshot uploaded
+ Diagonal cutter tile (1×2) — same-side out [special] 1.0 
+ Diagonal Cutter Same-side 
+ QuadStack 182 41 
+ No screenshot uploaded
+ Single-quadrant cutter (1×2) — same-side out, below full throughput [special] 1.0 
+ Cutter Same-side Out 
+ makoV 190 29 
+ No screenshot uploaded
+ Quad-output cutter tile (1×4) — same-side out [special] 1.0 
+ Cutter Same-side Out 
+ beltWalker 212 35 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

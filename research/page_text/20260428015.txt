@@ -1,0 +1,70 @@
+Pipe 1-2 Split Corner (FSB Management — Pipe Splitters) | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints Pipe 1-2 Split Corner (FSB Management — Pipe Splitters) Blueprint
+ Pipe 1-2 Split Corner (FSB Management — Pipe Splitters)
+ DrPipe Uploaded Dec 3, 2025 1.0 488 downloads 
+ Like blueprint Likes
+ 122
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ Screenshot Full size 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-1-H4sIAFR/wGYA/6yYbW+iQBDHv8vmXpKG5UGBpC+KVutFja3W693FNIusdi8rmAXaGON3P/CpiNLKgCYawv7+M7szszuwRmNkYdnUJWQPkLVGP8LVkiILdQJOPBdJqDP1veRGk4QEWX8Ri68tTlZ+FN50t3+vwyWZ0gFb0r7v0hjZDulHC4cKfLh0IsZd5s1velTMqRgN38iSjolgxAtPEQVNNhK690LBaBBbXKNR7M/eVN8XC8JfE1k77a69l89zeMBJOIvZAElexPnuBwWJE9ZTtPue2X1BliGh38hSJPQUL5O09aTFI+YOfBE+0Sll71R0vJAKj/DP2TTiYQ/zu+RzizZSSgnXL0oNqefmCTUyQmZlLu2UtLRSEsWWLz6IcLMaJ5AOgWoQqA6BDAhkQiAsgygMohQQpYIoUFpgUF5UUBRJGCqqir1UFU7h6pzCVTl13NG6W52K9jXtXO/76BuHrQSK1uBoHY4al9EunYUZrseE8AV1D3z9jFeuNV2DozocNStOls8yrUoQVy1YP27Q8LqvH4+GshpmeQmjhISSPq2U8kJyRUJmRTpGaR01fVruhUaCBG9NOiMRD7+sSVwriGkwTC2F6QWxWilrKmxJdFgAdJi1ouHGQHMYGHAMzC9cK8fpQE4DckWTBQMrAQOz7BAHDWZPlfbPvg7lOcBuV2o+2o/kxeadVv/DaXPZbY9XGS3taq07e+Asnudu25iPH9z3zn3vNqOlF9BidGj/c9R+SH79WTnKNPP0mYTi0Is0hB8EeSsipyOXart+Rt40ZL6Xx+EzM1c0asaFNMlBTxH1iq7wdAHUQvPf6atFp68Wm0K3yAqbp1Qx9+QyML7s7xczVE+au+sGy9kk+MYt9bxDuZoyCma3lu7wkvHPy7yGfiIhm3lErMZUBCx5RZa89ttsJpvNfwEGAP5QisoFFAAA 
+ Blueprint details
+ Details
+ Tags
+ Fluid & dyeing 2 layers 1×1 footprint Fluid unlocked USB (unstacked) 
+ Catalog footprint 1×1 
+ Height tier 2 layers 
+ Stage gate Fluid unlocked 
+ Throughput USB (unstacked) 
+ Legacy milestone Endgame · island (seed) : Platform 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Layout_Normal_1 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ Pipe 1-2 Split T (FSB Management — Pipe Splitters) 1.0 
+ Pipe Split 
+ SamEllis 480 120 
+ Pipe 1-3 Split (FSB Management — Pipe Splitters) 1.0 
+ Pipe Split 
+ makoV 472 118 
+ Pipe 2-1 Merge Corner (FSB Management — Mergers) 1.0 
+ Pipe Merge Corner 
+ QuadStack 440 110 
+ Pipe 2-1 Merge T (FSB Management — Mergers) 1.0 
+ Pipe Merge 
+ PaperMill 432 108 
+ Pipe 3-1 Merge (FSB Management — Mergers) 1.0 
+ Pipe Merge 
+ DrPipe 424 106 
+ Belt 1-2 Split Corner (FSB Management — Belt Splitters) 1.0 
+ Belt Split Corner 
+ NyxShaper 512 128 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

@@ -1,0 +1,70 @@
+FSB Mgmt — Straight Crossing Mixed (FSB Management — Straight Crossing) | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints FSB Mgmt — Straight Crossing Mixed (FSB Management — Straight Crossing) Blueprint
+ FSB Mgmt — Straight Crossing Mixed (FSB Management — Straight Crossing)
+ makoV Uploaded Feb 13, 2026 1.0 408 downloads 
+ Like blueprint Likes
+ 102
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ Screenshot Full size 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-1-H4sIAEqOwGYA/6yc607jSBCF36W1P60RXXYuHWl/YNjRMMsiBAhmWaGRiRvwymMjx5kRi/Lu6xCHxIlt7DoFEheRUz59qC73xyWv6lpN9IEZOMo/V5NX9Vv+8mzVRJ3M4iAJlaNOpmmy/MJxkAdq8o+Kis8ncfCSzvNPp2/vvp+l2Y8g/q6LR9d89fI5mFrfxvlZGtqWh5xHz3b7IffzKA6j5PHTTZRZP4vCR3sdZFGQ5Opu4ag/kjyL7Kyw9KquCsP7Xvzt9fhltaYVncdB/lBoZ8pJ5nG8eqNmT8GznVzMV6971/1WZEeO+ltNxo66UJPi46WV5WLP0yy/tElos5Mkt1kSxGvzjjoqHvPn4dvL72rhvNUZNZe5sFMb/WwqVNR4L1KaMTJmjIgZfSDjpr5OfztayI4G7bC/4V8eq370sL7SsX0I5nH+Oc1+BVm4W2stHiBiDxG7iJjdoQ3pGSQ9g6RnkPQMkh5nRzXEt1+qT35ctQepXUjNnwJNEWooQg1FqKEIeWpkbCFTCxlayMxiHhSOdtoFmVfIuEKmFTKsmEea+tiYux0aU9CUgoYU9wDWkJ1GstNIdhrJTiPZaTS7DR+cFp+IUUJTMQ4ryBkzgsaWbSvnrK0aiyEErWkRa2BrNFNFXb2ebMEv4eElXLwE2N3NzIFma/BsDZ6twbPl788WIkHTxWp4AjVcgRrolGnhFThgLRCwFggYqYEPSnxO4mMSn5LQQaeRcsBQDRyqgUM1cKhGMlRomggMRoG5KDAWsUNmMyGhyWo8WY0nq/FktUyyFX4iSX4iQX4iSX4iSX4iUX4iSX4iUX4iQX4iYX4inJ8I5yfC+YlwfiJhfiKcnwjnJ8L5iQT4iaT5iQT4iQT4iQT4iQT4iaT5iQT4iQT4iQT4iWB+IpifCOYngvmJYH4iSX4imJ8I5ieC+YlgfiJRfiKcnwjnJ8L5iXB+IlF+IpyfCOcnwvmJcH6Ckx2vqo3e6rirOp/jeRT2v3GtSlFtpT6WjJwlI2Rp2cdSnspaAqa0oCktZGrTT+90L9RVjfV4vSVkz4ja2+ozIX+bbpMxqMUNalGDlf4j4f4j2f4j4f4j4f4j6f4j4f4j6f4TMLi6Pbvbha6yYPZU3tubQGkl83iyQV+ZyzPp8WQusrYh72oD3tp6mxywIimPgcSTMa/Wd20ez+SAJ/OgtQ14V/N4a+trcsiLZLzurdP3I/7yn2C+zpNpHqVJq8rbmmd6o21Hi/F663ClQ750xJeO+VLDl1bYtq9WA1oCtC6gBVpKs3rKVPt/s3c67ILy3MEU6/qdd2of2veqHvbcrGZHVo2n2xq5at1guWaVf0VZlmY2rF1t5Xe4H8RUtawhy3r3u9pyXbMjXEuOsnQ2a9cM6i/WpXXLLcPTuoCWAK0GtAd8reFLx3zpiC8d8qVAS7E6avsgsbfnPtw1bp9NU5m7Gpm73SxuJB+uaneImf2je+fjldth5u1ebxPNRd84vX43zlI1YKmGLNWIpRqzVIalKv/PpbdM82TEk7k8Ga9BdN8O2dx/O995t+741R3T4dY77Hk+GDdcqs2e957E6lkC7m3cQGXlD3wO/avwy9en4CZMw+0/ENogZbdCx4/+WfDtKb498o+nP8x/U4rnt7/2Cw47Fzz0I3vp/3vvnuXBze3LPU2LYneO8qMkyF6ubTaLls9ssHw6h8XibrH4XwABBgC8WLIk3UEAAA== 
+ Blueprint details
+ Details
+ Tags
+ Logistics 2 layers Platform footprint Space unlocked FSB (full space belt) 
+ Catalog footprint Platform 
+ Height tier 2 layers 
+ Stage gate Space unlocked 
+ Throughput FSB (full space belt) 
+ Legacy milestone Endgame · island (seed) : Platform 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Layout_Normal_1 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ FSB Mgmt — Turn Crossing Mixed (FSB Management — Turn Crossing) 1.0 
+ FSB Mgmt Crossing 
+ NyxShaper 384 96 
+ FSB Mgmt — Straight Crossing Belt (FSB Management — Straight Crossing) 1.0 
+ FSB Belt Mgmt 
+ SamEllis 416 104 
+ FSB Mgmt — Straight Crossing Pipe (FSB Management — Straight Crossing) 1.0 
+ FSB Pipe Mgmt 
+ RotorCore 400 100 
+ FSB Mgmt — Turn Crossing Belt (FSB Management — Turn Crossing) 1.0 
+ FSB Belt Mgmt 
+ beltWalker 392 98 
+ FSB Mgmt — Turn Crossing Pipe (FSB Management — Turn Crossing) 1.0 
+ FSB Pipe Mgmt 
+ QuadStack 376 94 
+ FSB Platforms — Color Mixer 1.0 
+ FSB Platform Mixer 
+ beltWalker 584 146 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

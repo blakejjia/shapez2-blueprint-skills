@@ -1,0 +1,22 @@
+指南 | Shapez2Hub 
+ Shapez2 工坊 首页 指南 常见问题 蓝图库 系列 排行榜 投稿 English Français Deutsch Español Português 中文 日本語 
+ 指南
+ 面向工厂建造者的深度文章。快速答疑见 常见问题 ；可复制字符串与 BOM 在 蓝图目录 。欢迎通过 投稿 分享作品。
+ Shapez 2: ShapeCode & Device Mechanics
+ ShapeCode alphabet, layers, ambiguous characters, and deterministic device logic for rotators, cutters, stackers, painters, and more.
+ 作者 Shapez2 Hub 
+ 发布 2026年6月10日 
+ 阅读指南 → 
+ Shapez2 Hub 面向 Shapez 2 工厂蓝图的社区目录：浏览共享布局、复制字符串并发布自己的设计。为希望集中发现与收藏布局的玩家而设。
+ 探索
+ 首页 
+ 蓝图库 
+ 排行榜 
+ 投稿 
+ 项目
+ 关于 
+ 常见问题 
+ 隐私 
+ 条款 
+ © 2026 Shapez2 Hub。社区内容由用户贡献。本站为独立爱好者项目，与 Shapez 2 发行方无关联或背书关系。
+ 为工厂建造社区而做。

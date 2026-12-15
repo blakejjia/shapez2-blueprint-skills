@@ -1,0 +1,1 @@
+#REDIRECT [[Logic_Gates#OR_Gate]]

@@ -1,0 +1,70 @@
+USB Platforms — Cut into Diagonal Corners | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints USB Platforms — Cut into Diagonal Corners Blueprint
+ USB Platforms — Cut into Diagonal Corners
+ RotorCore Uploaded Jan 11, 2026 1.0 528 downloads 
+ Like blueprint Likes
+ 132
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ Screenshot Full size 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-1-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 
+ Blueprint details
+ Details
+ Tags
+ Processing 2 layers Platform footprint Space unlocked USB (unstacked) 
+ Catalog footprint Platform 
+ Height tier 2 layers 
+ Stage gate Space unlocked 
+ Throughput USB (unstacked) 
+ Legacy milestone Endgame · island (seed) : Platform 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Layout_Normal_4_2x2 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ USB Platforms — Swap Diagonal Corners (Cut) 1.0 
+ USB Platform Diagonal 
+ beltWalker 520 130 
+ FSB Platforms — Swap Diagonal Corners 1.0 
+ FSB Platform Diagonal 
+ PaperMill 560 140 
+ USB Platforms — Crystal Generator 1.0 
+ USB Platform Crystal 
+ makoV 536 134 
+ USB Platforms — Stacker 1.0 
+ USB Platform Stacker 
+ DrPipe 552 138 
+ FSB Platforms — Stacker 1.0 
+ FSB Platform Stacker 
+ makoV 600 151 
+ FSB Platforms — Trash 1.0 
+ FSB Platform Trash 
+ NyxShaper 576 144 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

@@ -1,0 +1,76 @@
+Pure shape miner tile [special] | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints Pure shape miner tile [special] Blueprint
+ Pure shape miner tile [special]
+ DrPipe Uploaded Dec 26, 2025 1.0 204 downloads 
+ Like blueprint Likes
+ 47
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ No screenshot uploaded
+ No image 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-3-H4sIABO3uGkA/6xcbW/bNhD+L8Q++oNIUSTlj246LICDpombbRiCQYjlVqgmGbKcLAj832vHjk2JkkjeCQUKBMlzvBfe3XNnJm/kgUwpZWxCZrdk+kZ+q1/XKZmS602eFEsyIddPZXH4xlVSJ2T6D8n2X09v86ReldV/GzIptnl+/I9sfiTrdHq3Pf4jj7sJ+VzUVZZu9sA3ckem4YQs9sLnyWu5rf+9P/z8TVak1f6cmX76bJvly6z4Pur5f+0t5RPyN5lGRzU+/19XyVNdVlfpKtnm9XVRp1WR5A9JlSVFTXYTHSQgIAkBKQiIBiAUBaEYCBV6oaIzaH9xGATK4FAKhwZgqAIjJRgpwMgIgKRR467O0rw+Aebpqg26yaqqrNJlG3yMzeni3qTV97Rii5LOHeEMBw9xcK7DNft/L6uXpFpa/Bb1oF28x3URzFeBUFf/lMh3ZZ3sQ/6lSL9uk14k60B6n8v8z6VYjQFnBmPYGujoP5L8Od3cvyTrdWpLLmrV+9OnPy2qw8AUqTnT6h8AHnZc7ft1ntX7H6eLklmTk2EFhHpxgIcOrQCF3TyKVJ91nO6DD1DaB8OVzaE48o7WPSyhhXTsSS0UA6FCEArWeLh332mxocjzQNGADaXAB0J6I5Q3Iu4zZsABWsucv/sO3jjbeEj7hOlAx7EBfH4wng8CUwasuQ5b4tRiwSLoKLac2y1GyKXljSCFYgJMR9GE9WoC62RweyJ9SQGakQRqSJEotEKhYx09z1Y1/bZ2no3OLsdOSGdB0DmpQwaQkKLE0FHEcHPe9yFHAsJXJASkICD/G8eBF86kRnN/RiY6wH40yQ+nseuBrHBILwVUIB721hADi8xuqQm4Lav6Pi2WaWXB8378XfqUZs+9EjhOAY49X0B3IALH+yRunlRQteUYTEBA1z8K57QY5zSBo9oCM4LHY/hdITZQAk+7JG6HpdDkXuGWKHKM0UCNQYJjnCfj8QxRWDRCA4nZBUv83BuPcD6DFjGOT0SGK6OgMhKjkzgeoYxiqpjSOK2n6hIOPc0rMWKngVMZV3Nj9EYGI4FhJcRmrTvNMbPk6af1vsU6sz5OTYv3pxnDE0GHwvaR6+hv1r7aViYcA3EnXQFACgSeLexKYXc7QeiLtTA4RcF1yxnKcoaznOEsB58e91TsgRE1NoHuK7MjOERzhBCB5d0u8zsdKYEDVgMB2ncXEXAwxnsNExheC8Rq5yQn0lSByWFNOR+djF2VL4Wll51SGPi8JfBdcfa4gGM+wYjMUGoLsnAY3HGV3knAwXXWAtTwuFsGyb6QuwZMIWxWEJO7yydH0OwIFmfRb/OX57Ra5eWL43uPGPOJKIAwXo71Y4yhEWvqmd3hYLCGKj3TkAwWMI6oCxTTJUKHEm+3PRysy04eCNGlPTRSlrmXONYH9sn3hjcowJvUwINcIbDJIHxzoVsD72vVLYbrvcMhmPIDBSi43CdeCpF5sukhgKohtKXyNvuxtXAJu9bdn8+F/lxaIFqRgHYiYewgmO8CQ2IKosQ/WBGmiHO43ciu9DQ8dn9Y0oTAXKU0rPdwq7S3A143QzXj4+gaBWVmhqPm7ccEHvoy9ACi8BOt7LmX39buTRYQtxPSN3AXGLjMA5SVhqfcs1AiFG5UHwZ4jtp1Qd3pmzJJC4QydPitX5XOV4tGolh3dKIP7V6SoiEF3H0QOax+nMXEvmzU/G219tsStwzQj0dYQbk5UcKe7YEtaQy13nSA9/nB/mGItF1oy+se2a23fV3N+oFOD4pQrlKYhSXva9O+Ijh0po7wGrCmCFjHAk/0kW3vZmM6l1+iRm+xuMF9QpA1GAl8pN11BN2k0mhom/m+EHB6Ad2YdBdVsvkx/ECFI1AIZUPz9p/HHo/s9/u4Rw8yxdeN7qHNSYCvv2GxFX1lwlHZyJhQEVQH4/YI7PXHCZllRVK9PqTVJjv8EYnD37nY7R53u18CDACOjCgL9kIAAA== 
+ Blueprint details
+ Details
+ Tags
+ MAM components 3 layers 1×1 footprint Space unlocked USB (unstacked) 
+ Catalog footprint 1×1 
+ Height tier 3 layers 
+ Stage gate Space unlocked 
+ Throughput USB (unstacked) 
+ Legacy milestone Endgame · island (seed) : 1x1 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Layout_ShapeMiner × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ No screenshot uploaded
+ Shape miner tile [unrestricted] 1.0 
+ Miner Shape Tile 
+ DrPipe 328 77 
+ No screenshot uploaded
+ Fluid miner tile [unrestricted] 1.0 
+ Miner Fluid Tile 
+ SamEllis 339 80 
+ FSB Layouts — Shape Miner 1.0 
+ FSB Layout Miner 
+ PaperMill 368 92 
+ No screenshot uploaded
+ Hub / recycler tile (1×1) [unrestricted] 1.0 
+ Hub Recycler Tile 
+ QuadStack 306 71 
+ No screenshot uploaded
+ Fluid tank tile (1×1) [unrestricted] 1.0 
+ Fluid Tank Tile 
+ DrPipe 292 62 
+ No screenshot uploaded
+ Painter tile (1×1) — dye forward, shape from side [unrestricted] 1.0 
+ Painter Dye Forward 
+ NyxShaper 259 53 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

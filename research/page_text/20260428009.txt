@@ -1,0 +1,70 @@
+USB Platforms — Crystal Generator | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints USB Platforms — Crystal Generator Blueprint
+ USB Platforms — Crystal Generator
+ makoV Uploaded Feb 1, 2026 1.0 536 downloads 
+ Like blueprint Likes
+ 134
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ Screenshot Full size 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-1-H4sIAPvwv2YA/6xcf0/bSBD9Lqv7M6qw94e9kfIHKVBxChUFjmvvhCqTGM4n10aO0yqH8t0vIQ7YsWN23yxIIETevMnuzHrejJ1ndsuG3pGWAza+ZMNn9lu5fIrZkJ3P0yibsQE7n+bZ5h8nURmx4d8sWf89TKNlvig/TF5+ff+cFz+i9LvHBtkiTbc/tq+7XyTpLMkeP3wslvMySj/FWVxEZV6cxA/RIi1voyKJspLdrQbsNCuLJJ6vOZ7ZFRv6A3az9qNFwcZ1N8cVwSFHL9OofFhj5w3f5v9ET/HwarH9brF/fWH/tl4Yb+vEOE7Ly7wor+JpnPyMi/OsjIssSnfuD9jH9auOj0cjthrU8UcoXrziJ69LcZk8xWd58SsqZvsGmij/BbX2/erl5wZ7YP0P2FGO7ISO7GzWwY0h35UhV0st6xtdC7cK1b/fAQWsKeBNZhDQnIIWHeDrpzQp16/2bnJ/soe7SIoiL+LZHt5rb52xC4rogqK7EBJdCOku7NIS9mFngOSET3XCd+CEg5jibRP87eD/46kfLUnogITWJPTuKEHhTtbt9UL7tnEb9O+LbFomeWZyDBhfpQMKZQhRagplM82NOZuXCGtSn1IB8d48nMQP71yOOXRhUh3gi7h4jAv/Jvcm/eGAUYYQpaZQ7sLBknMXDiCpj5FyEimnRHAHuBbGPTHIG9phkjyU3ruHYCNuzWh2GL/mIDdO7sb1xhYsepfGKMMlWd1Isq6RdEUj6VpG0lWMJOsXjikXjmkWDqoVDh4AHFMogqItOKwqBEVPcFhJCJKG4Lh6ECTdwHHFIEhagZvUJS1qUmhVYAXXRQqLZWVZCyksdpVl/aPAWFW2NY8CY1PZ1jkKjEXrdyT2r/i+qU6zR8JAiQIDFKiJ79GndA64fVoL+AzkrQa5+SHG94rV5loZGBAHql2jcOAUqc8hqc8pUp9DUh+jbIo0VLNbeuxxEikWDJ6kXQMkJHzeKhYcDC5TR6OLG+nEKgyDNvAsXSQzu7nW25UaTH3t0hvd9sa+LebGlV3mubG2TcSQNr3UtOGlRjp3QbuLa6ZHu7WQM3OhW3NV7Liz5zu253g3ZC0isCGnJsw4NWXEqSmtQ00YcGrTgVYTFrb3zFKuWRMrMnGIEYdk4ioRrZkrHInaB6l9OjU9VHjLgmc7dAPBAQWsKeDqREDRDpZMd9dNRtpFI9IFIwwRQk0gbKSx7YQSpPTxKkf1Jp5BFSybZoBDXpkN0vaJAwJxSCHWBOIqOkDmKkoUZW6JUnMKNSdEdxvrW8k0XlcQNiNMZTDBbC2TrFWrLRlnRBtCWNG3SiYHgXAldIQriSOciRvhTNYIZ4JGuJIyChIxCpIvChMuCjsvFCRWJEFvKFulIQkaQ9mqC0nRFcpaUUiKllDWKkJS9IOyGTV4lEDZYjm1YMLik2NFEhafHCuMwPjkYDEExicHCyAwPtF3J/fLANPhpj0QxUkQF4A4TXp/AaHFoPCkF7aHIt9vm79/rPFm1dpcnncnrwqZYCpCE0AhTQBFaAIopAmAETaEGijnFTS6BCmhGPAk5cAXkM55LU1gLLhC7a6XZ6UMtzHot/Hw6JJbZ7p26INu+WDdI3PjSJVrTo1xeJvfqpkuIf6xyOfz9+/QshyL124GsyZVh+496ONr3LZsnf6q484kazQnoX0SmtAt9YLOp3mv42x2KDwvHo83X6N9L45svQ86HwQGqDXGrMnE2JLX21IetuWSAlYUcEABh/a34XlB1/0aVnsl9k6j7bPz93F64Pb9rZmT43ESX4//veefy+jPv5b3/nTU8XCAjcnTL+OTaZb+N/t0Nj8/naX3P26X375e/Zw+jkadjVMP6CIcfHLY4hZq20eJuh4Ne+lsn+S/MrPnbJDjT/Yff2boI8LhKUgTjI5JVd+iHW7tIwkpexPSCKxtsvluwMZJFhXL27iYJ5uPo9h8tMZqdbda/S+AAAMAgkmqOGlDAAA= 
+ Blueprint details
+ Details
+ Tags
+ Processing 2 layers Platform footprint Space unlocked USB (unstacked) 
+ Catalog footprint Platform 
+ Height tier 2 layers 
+ Stage gate Space unlocked 
+ Throughput USB (unstacked) 
+ Legacy milestone Endgame · island (seed) : Platform 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Layout_Normal_1 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ USB Platforms — Cut into Diagonal Corners 1.0 
+ USB Platform Diagonal 
+ RotorCore 528 132 
+ USB Platforms — Swap Diagonal Corners (Cut) 1.0 
+ USB Platform Diagonal 
+ beltWalker 520 130 
+ USB Platforms — Stacker 1.0 
+ USB Platform Stacker 
+ DrPipe 552 138 
+ FSB Platforms — Stacker 1.0 
+ FSB Platform Stacker 
+ makoV 600 151 
+ FSB Platforms — Trash 1.0 
+ FSB Platform Trash 
+ NyxShaper 576 144 
+ FSB Platforms — Cutter (Make Top) 1.0 
+ FSB Platform Cutter 
+ QuadStack 568 142 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

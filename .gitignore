@@ -1,0 +1,11 @@
+# local Python environment (not part of the research corpus)
+.venv/
+
+# regenerable large artifacts
+research/raw_pages/
+research/vortex/blueprints/
+research/vortex/scrape*.log
+
+# python caches
+__pycache__/
+*.pyc

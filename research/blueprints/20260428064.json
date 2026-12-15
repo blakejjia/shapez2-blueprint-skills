@@ -1,0 +1,427 @@
+{
+ "V": 1122,
+ "BP": {
+  "$type": "Island",
+  "Icon": {
+   "Data": [
+    "icon:Platforms",
+    null,
+    null,
+    "shape:RuRuRuRu"
+   ]
+  },
+  "Entries": [
+   {
+    "R": 2,
+    "T": "Layout_FluidMiner",
+    "B": {
+     "$type": "Building",
+     "Icon": {
+      "Data": [
+       "icon:Platforms",
+       null,
+       null,
+       "shape:RuRuRuRu"
+      ]
+     },
+     "Entries": [
+      {
+       "X": 5,
+       "Y": 14,
+       "R": 3,
+       "T": "PumpDefaultInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 14,
+       "R": 3,
+       "T": "PumpDefaultInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 14,
+       "R": 3,
+       "T": "PumpDefaultInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 14,
+       "R": 3,
+       "T": "PumpDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 11,
+       "R": 1,
+       "T": "PumpDefaultInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 11,
+       "R": 1,
+       "T": "PumpDefaultInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 11,
+       "R": 1,
+       "T": "PumpDefaultInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 11,
+       "R": 1,
+       "T": "PumpDefaultInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 12,
+       "T": "PipeLeftInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 12,
+       "R": 3,
+       "T": "PipeJunctionInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 12,
+       "R": 3,
+       "T": "PipeJunctionInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 13,
+       "R": 3,
+       "T": "PipeLeftInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 13,
+       "R": 1,
+       "T": "PipeJunctionInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 13,
+       "R": 1,
+       "T": "PipeJunctionInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 13,
+       "R": 1,
+       "T": "PipeJunctionInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 13,
+       "R": 1,
+       "T": "PipeLeftInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 5,
+       "R": 1,
+       "T": "PumpDefaultInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 5,
+       "R": 1,
+       "T": "PumpDefaultInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 5,
+       "R": 1,
+       "T": "PumpDefaultInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 5,
+       "R": 1,
+       "T": "PumpDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 8,
+       "R": 3,
+       "T": "PumpDefaultInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 8,
+       "R": 3,
+       "T": "PumpDefaultInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 8,
+       "R": 3,
+       "T": "PumpDefaultInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 8,
+       "R": 3,
+       "T": "PumpDefaultInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 7,
+       "T": "PipeLeftInternalVariantMirrored"
+      },
+      {
+       "X": 7,
+       "Y": 7,
+       "R": 1,
+       "T": "PipeJunctionInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 7,
+       "R": 1,
+       "T": "PipeJunctionInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 6,
+       "R": 1,
+       "T": "PipeLeftInternalVariantMirrored"
+      },
+      {
+       "X": 7,
+       "Y": 6,
+       "R": 3,
+       "T": "PipeJunctionInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 6,
+       "R": 3,
+       "T": "PipeJunctionInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 6,
+       "R": 3,
+       "T": "PipeJunctionInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 6,
+       "R": 3,
+       "T": "PipeLeftInternalVariantMirrored"
+      },
+      {
+       "X": 5,
+       "Y": 7,
+       "R": 1,
+       "T": "PipeJunctionInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 12,
+       "R": 3,
+       "T": "PipeJunctionInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 11,
+       "R": 2,
+       "T": "FluidPortSenderInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 10,
+       "R": 2,
+       "T": "FluidPortSenderInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 9,
+       "R": 2,
+       "T": "FluidPortSenderInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 8,
+       "R": 2,
+       "T": "FluidPortSenderInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 9,
+       "R": 2,
+       "T": "PipeJunctionInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 7,
+       "R": 3,
+       "T": "PipeJunctionInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 7,
+       "R": 2,
+       "T": "PipeLeftInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 8,
+       "R": 2,
+       "T": "PipeJunctionInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 12,
+       "R": 1,
+       "T": "PipeJunctionInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 12,
+       "R": 1,
+       "T": "PipeLeftInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 11,
+       "R": 2,
+       "T": "PipeJunctionInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 10,
+       "T": "PipeCrossInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 10,
+       "T": "PipeUpBackwardInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 10,
+       "L": 1,
+       "R": 2,
+       "T": "FluidPortSenderInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 9,
+       "L": 1,
+       "R": 2,
+       "T": "FluidPortSenderInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 8,
+       "L": 1,
+       "R": 3,
+       "T": "PipeLeftInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 8,
+       "L": 1,
+       "R": 2,
+       "T": "FluidPortSenderInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 10,
+       "L": 1,
+       "R": 1,
+       "T": "PipeCrossInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 11,
+       "L": 1,
+       "T": "PipeLeftInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 11,
+       "L": 1,
+       "R": 2,
+       "T": "FluidPortSenderInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 9,
+       "L": 1,
+       "T": "PipeCrossInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 9,
+       "L": 1,
+       "T": "PipeUpBackwardInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 9,
+       "L": 2,
+       "R": 2,
+       "T": "FluidPortSenderInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 8,
+       "L": 2,
+       "R": 3,
+       "T": "PipeLeftInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 8,
+       "L": 2,
+       "R": 2,
+       "T": "FluidPortSenderInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 9,
+       "L": 2,
+       "R": 1,
+       "T": "PipeCrossInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 10,
+       "L": 2,
+       "R": 2,
+       "T": "FluidPortSenderInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 10,
+       "L": 2,
+       "R": 2,
+       "T": "PipeJunctionInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 11,
+       "L": 2,
+       "T": "PipeLeftInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 11,
+       "L": 2,
+       "R": 2,
+       "T": "FluidPortSenderInternalVariant"
+      }
+     ],
+     "BinaryVersion": 1122
+    }
+   }
+  ]
+ }
+}

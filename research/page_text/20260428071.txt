@@ -1,0 +1,77 @@
+Counter-clockwise 90° rotator (1×1) — exit left [unrestricted] | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints Counter-clockwise 90° rotator (1×1) — exit left [unrestricted] Blueprint
+ Counter-clockwise 90° rotator (1×1) — exit left [unrestricted]
+ DrPipe Uploaded Dec 2, 2025 1.0 364 downloads 
+ Like blueprint Likes
+ 92
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ No screenshot uploaded
+ No image 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-3-H4sIAAYBDWkA/6yb4U/aUBTF/5eXfeQD74C0j4/oTEwwc2jclsUsjVTXpGtNKduM4X9fGQgUAfvOISYmRn/vvndue+/j3Phibk3fWqBlBlem/2I+lM9Psembi0kaZWPTMhf3eTb/xVlURqb/3STVz/2rNCof8uLXxLSyaZouvpnJz+gp7o+miy9zN2uZj1lZJPGkAl/MqIrUMjfV4uf5NBtHZZJnP+xfWwUZbIYeTJN0nGSPRw3+1fSrM34z/XCxhUGclld5UY7i+zj5HRcXWRkXWZTeRkUSZaWZtTYYRzC2zUCWgKoTDVfS+p6LJOenY1FLoJ3tPJzFD9E0Lc/z4k9UjA9Sm5lohHVfZR39X2KLHcYP5RZ4mRRFXsTj1wV6209ac7S70mhU02j/CvWglmB6/EZ7qki247Pf7orxVafjoc72Tpcs2KihPxLwugavC7Bo6H/OgHo9A+71DFbp8N3g8rXq8A/Bm4rpWYcIuFsv8nJNGjbM7f7KtNoIWZ+GFNlTt947joTz6uN7gu4WyVcvVoJ1DVN2EPoffVXPNO2D+jJCbePOHwivf6C8/sFW4piap0kf+jexBYLtmPOL3nWcjfde80Kqj7g91IENuoNXvCbh2MN5tzvHYXNgN3dAliXkKF2WcKjAtKqWU9WSqnpzlridv0JtTlGr5NIqubRkLt3uu2/DZ8CfW2aTAK0GdnaB73wEXm6WQR1NhiJJXBhWvWNX12reQYhW6w6yTbrJgUbbsKcIhyYvGE6BN7qMr2jrXkOrtu446hKi8lZR3krKk7SlP41tdCVedavn3uq5t1Lu3aFPNs17FkWvOxeH22Pgnf14415GLuBEPhT5k5p5OcrLqMyLT1n8eRqNT0+/HKZAUZai2gzlGChkoICBen5Qt6b69VOalNXf2Zscw2aGz5K8jIvHuMBNbofNrLI2HbHNRXTvB6wHcu/Fqa8f+K4fNF3/5K3F5/0gsWjIo45H61cm/1pAsxDYDsN23ybI6wlaY02fU8fFckyseh65d71J1D01BmJ0cNE3J8+gJ8/gJ8/gJ8/gJs910n/uA2Hug+PMfSDPfSDOfcDOfaDOfXCkuQ/ouQ/EuQ/kuQ+0uQ/YuQ+OM/eBOveBNveBMveBMvcBPffBEeY+vhvYdPAgOXgQHDywDh5kBw+agwfFwYPk4IF28KA7eNAdPGgOHhQHD5KDB8nBA+/gQXfwoDt40B08SA4eJAcPmoMHzcGD5uBBdfAgOngQHTzQDl7tcsk4DuAdB/COAwTHAYLjAMFxgOA4gHccwDkOYBwHcI4DKMcBouMAyXGA6Dh4RL9rmUGSRcXzbVxMkvk/BMz/YWE2u5vN/gkgwADtXtZXvzAAAA== 
+ Blueprint details
+ Details
+ Tags
+ Logistics 3 layers 1×1 footprint Space unlocked USB (unstacked) 
+ Catalog footprint 1×1 
+ Height tier 3 layers 
+ Stage gate Space unlocked 
+ Throughput USB (unstacked) 
+ Legacy milestone Endgame · island (seed) : 1x1 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Foundation_1x1 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ No screenshot uploaded
+ Clockwise 90° rotator (1×1) — exit left [unrestricted] 1.0 
+ Exit Left Unrestricted 
+ beltWalker 408 104 
+ No screenshot uploaded
+ Overflow tile (1×1) — scrap route, exit left [unrestricted] 1.0 
+ Scrap Route Exit 
+ beltWalker 372 80 
+ No screenshot uploaded
+ 180° rotator (1×1) — exit left [unrestricted] 1.0 
+ Exit Left Unrestricted 
+ makoV 226 44 
+ No screenshot uploaded
+ Clockwise 90° rotator (1×1) — exit forward [unrestricted] 1.0 
+ Exit Forward Unrestricted 
+ NyxShaper 419 98 
+ No screenshot uploaded
+ Counter-clockwise 90° rotator (1×1) — exit forward [unrestricted] 1.0 
+ Exit Forward Unrestricted 
+ SamEllis 375 95 
+ No screenshot uploaded
+ Overflow tile (1×1) — scrap route, exit forward [unrestricted] 1.0 
+ Scrap Route Exit 
+ NyxShaper 383 83 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

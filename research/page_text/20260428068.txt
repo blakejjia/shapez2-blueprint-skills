@@ -1,0 +1,77 @@
+Overflow tile (1×1) — scrap route, exit forward [unrestricted] | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints Overflow tile (1×1) — scrap route, exit forward [unrestricted] Blueprint
+ Overflow tile (1×1) — scrap route, exit forward [unrestricted]
+ NyxShaper Uploaded Nov 28, 2025 1.0 383 downloads 
+ Like blueprint Likes
+ 83
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ No screenshot uploaded
+ No image 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-3-H4sIAKFyDWkA/6xZXYvaQBT9L0Mf8zAzSTWTx7BdECwVd5GWImUwY3doOpHJWLtI/nvjqjVGkx3vFUERPffeOXO/jm7JjCSMcR6QdEKSLfngXleKJGRU5tJkJCCjRWF2HzxIJ0nynej6fTLJpVsW9ndJArPO8/0TKV/kSiXT9f5B5lVAPhlntSpr4JY812Yfi7XJpNOF+cH+stp82nSarnWeafPzrm6/kiQOyLf6mMOATEkSBm+RpCp3k8K6qVoo/UfZkXHKGpnPpNXSOFIFDSi/hnxSJuvECbhLAXTJKBTIgMADrx+bwKdVrl397S/1AZd5sRn3Ywdtpw9qKde5eyzsRtqsAzz873gHe7ayfDng+r1FwCMKcObsMmBcv8ANDK4b8OLpdEFtE77XNLy0wC+CGKtlm/jP2trCqqxlJ7qMZKyXjj0UG5PKxa/3z7Lnk2P55Hg+OZpP7s9nC988BDvxyP15jLp59CsI3C1E3WXh7Z6BmyuiKgU2DUVvGvoOlgGQP9HRdj2Jj4G4EJwpMSpRQmT3jVFVEiKrhKO8c1SKhKAGKfpYv8ECOnZwixco5g/lRREbEfVeakT3buIZJHQrOLPAcYeFzcEDnsHnoHhvkHlwKHBdmGGHCMOOMcReSntXQq/9/YoJ321wH38EPnmEZC4CX91BbYGk4UHiwbAMoNbaa/zRCEy2Md4MgXs3uqPXCCptBe6egJnSIAs8Dhu3dmuzvrg73jLl322PUIR8O6eTo+nkd6CT349OkCg+mkCouUZpjBG//Qj0rUAF3VkADNcT72KBIyxARd05nmHwMPpjKDCEp0yMy5gQ25djXMmE2JLhOP8clyswfXcCwycavVP48CFAcfxTgMjrWqTorasQBYq+RtToRYKC5V8PDeAhytBS8EQqJiEEsnkz9Phh6BGIWXNpx17ppwnO0N5LJQXLwBMURxlECM4Dkmoj7etM2VLv/ujc/QVbVfOq+ieAAAMA6N/vVJEdAAA= 
+ Blueprint details
+ Details
+ Tags
+ Logistics 3 layers 1×1 footprint Space unlocked USB (unstacked) 
+ Catalog footprint 1×1 
+ Height tier 3 layers 
+ Stage gate Space unlocked 
+ Throughput USB (unstacked) 
+ Legacy milestone Endgame · island (seed) : 1x1 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Foundation_1x1 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ No screenshot uploaded
+ Overflow tile (1×1) — scrap route, exit left [unrestricted] 1.0 
+ Scrap Route Exit 
+ beltWalker 372 80 
+ No screenshot uploaded
+ Clockwise 90° rotator (1×1) — exit forward [unrestricted] 1.0 
+ Exit Forward Unrestricted 
+ NyxShaper 419 98 
+ No screenshot uploaded
+ Counter-clockwise 90° rotator (1×1) — exit forward [unrestricted] 1.0 
+ Exit Forward Unrestricted 
+ SamEllis 375 95 
+ No screenshot uploaded
+ 180° rotator (1×1) — exit forward [unrestricted] 1.0 
+ Exit Forward Unrestricted 
+ RotorCore 237 47 
+ No screenshot uploaded
+ Overflow tile (1×1) — scrap loop, 12-belt mix, exit forward [3-layer only] 1.0 
+ Belt Mixer Scrap 
+ DrPipe 168 32 
+ No screenshot uploaded
+ Clockwise 90° rotator (1×1) — exit left [unrestricted] 1.0 
+ Exit Left Unrestricted 
+ beltWalker 408 104 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

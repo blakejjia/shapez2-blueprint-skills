@@ -1,0 +1,70 @@
+FSB Platforms — Painter | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints FSB Platforms — Painter Blueprint
+ FSB Platforms — Painter
+ RotorCore Uploaded Jan 5, 2026 1.0 592 downloads 
+ Like blueprint Likes
+ 148
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ Screenshot Full size 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-1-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 
+ Blueprint details
+ Details
+ Tags
+ Fluid & dyeing 3 layers Platform footprint Space unlocked FSB (full space belt) 
+ Catalog footprint Platform 
+ Height tier 3 layers 
+ Stage gate Space unlocked 
+ Throughput FSB (full space belt) 
+ Legacy milestone Endgame · island (seed) : Platform 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Layout_Normal_2 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ FSB Platforms — Color Mixer 1.0 
+ FSB Platform Mixer 
+ beltWalker 584 146 
+ FSB Platforms — Stacker 1.0 
+ FSB Platform Stacker 
+ makoV 600 151 
+ FSB Platforms — Trash 1.0 
+ FSB Platform Trash 
+ NyxShaper 576 144 
+ FSB Platforms — Cutter (Make Top) 1.0 
+ FSB Platform Cutter 
+ QuadStack 568 142 
+ FSB Platforms — Swap Diagonal Corners 1.0 
+ FSB Platform Diagonal 
+ PaperMill 560 140 
+ USB Platforms — Color Mixer 1.0 
+ USB Platform Mixer 
+ SamEllis 544 136 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

@@ -1,0 +1,9152 @@
+{
+ "V": 1122,
+ "BP": {
+  "$type": "Island",
+  "Icon": {
+   "Data": [
+    "icon:Platforms",
+    null,
+    null,
+    "shape:RuRuRuRu"
+   ]
+  },
+  "Entries": [
+   {
+    "R": 1,
+    "T": "Foundation_2x2",
+    "B": {
+     "$type": "Building",
+     "Icon": {
+      "Data": [
+       "icon:Platforms",
+       null,
+       null,
+       "shape:RuRuRuRu"
+      ]
+     },
+     "Entries": [
+      {
+       "Y": 10,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 9,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 9,
+       "R": 1,
+       "T": "Lift1UpLeftInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 9,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 9,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 9,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 9,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 9,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 9,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 9,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 9,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 9,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 16,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 16,
+       "R": 1,
+       "T": "Lift1UpLeftInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 16,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 16,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 16,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 16,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 16,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 16,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 16,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 16,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 16,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 17,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 4,
+       "Y": 17,
+       "R": 3,
+       "T": "Lift1UpLeftInternalVariantMirrored"
+      },
+      {
+       "X": 5,
+       "Y": 17,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 17,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 17,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 17,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 17,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 17,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 17,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 17,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 17,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 17,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 17,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 14,
+       "Y": 18,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 17,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 17,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 14,
+       "Y": 18,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 17,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 14,
+       "Y": 18,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 17,
+       "L": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 15,
+       "Y": 16,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 15,
+       "Y": 17,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 15,
+       "Y": 16,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 15,
+       "Y": 17,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 16,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 16,
+       "L": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 15,
+       "Y": 16,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 15,
+       "Y": 17,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 16,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 16,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 16,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 16,
+       "L": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 9,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 15,
+       "Y": 9,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 9,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 15,
+       "Y": 9,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 9,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 15,
+       "Y": 9,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 9,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 16,
+       "Y": 9,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 16,
+       "Y": 9,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 16,
+       "Y": 10,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 15,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 10,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 15,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 10,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 15,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 16,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 16,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 16,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "Y": 11,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 11,
+       "L": 1,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "X": 2,
+       "Y": 11,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 11,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "Y": 12,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "Y": 13,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "Y": 13,
+       "R": 3,
+       "T": "CutterDefaultInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 12,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 12,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 2,
+       "Y": 12,
+       "L": 1,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "X": 2,
+       "Y": 13,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 13,
+       "L": 1,
+       "R": 3,
+       "T": "CutterDefaultInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 12,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 12,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "Y": 13,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 1,
+       "Y": 13,
+       "L": 2,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 12,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 13,
+       "R": 1,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 12,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 3,
+       "Y": 13,
+       "L": 1,
+       "R": 3,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 13,
+       "L": 1,
+       "R": 1,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 11,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 3,
+       "Y": 12,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 11,
+       "L": 1,
+       "T": "Lift1DownLeftInternalVariantMirrored"
+      },
+      {
+       "X": 4,
+       "Y": 12,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 4,
+       "Y": 13,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "Y": 14,
+       "L": 1,
+       "R": 1,
+       "T": "Lift1UpBackwardInternalVariant"
+      },
+      {
+       "Y": 14,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 14,
+       "R": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "Y": 15,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 14,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 15,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 14,
+       "R": 3,
+       "T": "Lift1UpLeftInternalVariantMirrored"
+      },
+      {
+       "X": 2,
+       "Y": 15,
+       "R": 1,
+       "T": "Lift1UpLeftInternalVariantMirrored"
+      },
+      {
+       "X": 3,
+       "Y": 15,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 14,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 3,
+       "Y": 14,
+       "L": 1,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 4,
+       "Y": 14,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 15,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 1,
+       "Y": 15,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 11,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "X": 8,
+       "Y": 11,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 11,
+       "L": 1,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "X": 10,
+       "Y": 11,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 11,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 12,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "X": 7,
+       "Y": 12,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 13,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 13,
+       "R": 3,
+       "T": "CutterDefaultInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 12,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 12,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 10,
+       "Y": 12,
+       "L": 1,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "X": 10,
+       "Y": 13,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 13,
+       "L": 1,
+       "R": 3,
+       "T": "CutterDefaultInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 12,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 12,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 13,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 9,
+       "Y": 13,
+       "L": 2,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 12,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 13,
+       "R": 1,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 12,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 11,
+       "Y": 13,
+       "L": 1,
+       "R": 3,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 13,
+       "L": 1,
+       "R": 1,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 11,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 11,
+       "Y": 12,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 11,
+       "L": 1,
+       "T": "Lift1DownLeftInternalVariantMirrored"
+      },
+      {
+       "X": 12,
+       "Y": 12,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 12,
+       "Y": 13,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 12,
+       "L": 1,
+       "T": "SplitterOverflowLInternalVariantMirrored"
+      },
+      {
+       "X": 7,
+       "Y": 12,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 13,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 13,
+       "L": 1,
+       "R": 1,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 14,
+       "L": 1,
+       "R": 1,
+       "T": "Lift1UpBackwardInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 15,
+       "T": "CutterDefaultInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 14,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 14,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 15,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 14,
+       "R": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 15,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 14,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 15,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 14,
+       "R": 3,
+       "T": "Lift1UpLeftInternalVariantMirrored"
+      },
+      {
+       "X": 10,
+       "Y": 15,
+       "R": 1,
+       "T": "Lift1UpLeftInternalVariantMirrored"
+      },
+      {
+       "X": 11,
+       "Y": 15,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 14,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 11,
+       "Y": 14,
+       "L": 1,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 5,
+       "Y": 15,
+       "L": 1,
+       "R": 2,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 14,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 15,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 14,
+       "L": 1,
+       "R": 1,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 15,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 15,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 15,
+       "L": 1,
+       "R": 2,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 4,
+       "Y": 10,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 10,
+       "T": "Lift1UpLeftInternalVariantMirrored"
+      },
+      {
+       "X": 5,
+       "Y": 11,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 12,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "Y": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "Y": 4,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 4,
+       "L": 1,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "X": 2,
+       "Y": 4,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 4,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "Y": 5,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "Y": 6,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "Y": 6,
+       "R": 3,
+       "T": "CutterDefaultInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 5,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 5,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 2,
+       "Y": 5,
+       "L": 1,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "X": 2,
+       "Y": 6,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 6,
+       "L": 1,
+       "R": 3,
+       "T": "CutterDefaultInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 5,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 5,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "Y": 6,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 1,
+       "Y": 6,
+       "L": 2,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 5,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 6,
+       "R": 1,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 5,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 3,
+       "Y": 6,
+       "L": 1,
+       "R": 3,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 6,
+       "L": 1,
+       "R": 1,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 4,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 3,
+       "Y": 5,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 4,
+       "L": 1,
+       "T": "Lift1DownLeftInternalVariantMirrored"
+      },
+      {
+       "X": 4,
+       "Y": 5,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 4,
+       "Y": 6,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "Y": 7,
+       "L": 1,
+       "R": 1,
+       "T": "Lift1UpBackwardInternalVariant"
+      },
+      {
+       "Y": 7,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 7,
+       "R": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "Y": 8,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 7,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 8,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 7,
+       "R": 3,
+       "T": "Lift1UpLeftInternalVariantMirrored"
+      },
+      {
+       "X": 2,
+       "Y": 8,
+       "R": 1,
+       "T": "Lift1UpLeftInternalVariantMirrored"
+      },
+      {
+       "X": 3,
+       "Y": 8,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 7,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 3,
+       "Y": 7,
+       "L": 1,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 4,
+       "Y": 7,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 8,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 1,
+       "Y": 8,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 4,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "X": 8,
+       "Y": 4,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 4,
+       "L": 1,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "X": 10,
+       "Y": 4,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 4,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 5,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "X": 7,
+       "Y": 5,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 6,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 6,
+       "R": 3,
+       "T": "CutterDefaultInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 5,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 5,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 10,
+       "Y": 5,
+       "L": 1,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "X": 10,
+       "Y": 6,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 6,
+       "L": 1,
+       "R": 3,
+       "T": "CutterDefaultInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 5,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 5,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 6,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 9,
+       "Y": 6,
+       "L": 2,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 5,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 6,
+       "R": 1,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 5,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 11,
+       "Y": 6,
+       "L": 1,
+       "R": 3,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 6,
+       "L": 1,
+       "R": 1,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 4,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 11,
+       "Y": 5,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 4,
+       "L": 1,
+       "T": "Lift1DownLeftInternalVariantMirrored"
+      },
+      {
+       "X": 12,
+       "Y": 5,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 12,
+       "Y": 6,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 5,
+       "L": 1,
+       "T": "SplitterOverflowLInternalVariantMirrored"
+      },
+      {
+       "X": 7,
+       "Y": 5,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 6,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 6,
+       "L": 1,
+       "R": 1,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 7,
+       "L": 1,
+       "R": 1,
+       "T": "Lift1UpBackwardInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 8,
+       "T": "CutterDefaultInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 7,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 7,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 8,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 7,
+       "R": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 8,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 7,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 8,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 7,
+       "R": 3,
+       "T": "Lift1UpLeftInternalVariantMirrored"
+      },
+      {
+       "X": 10,
+       "Y": 8,
+       "R": 1,
+       "T": "Lift1UpLeftInternalVariantMirrored"
+      },
+      {
+       "X": 11,
+       "Y": 8,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 7,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 11,
+       "Y": 7,
+       "L": 1,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 5,
+       "Y": 8,
+       "L": 1,
+       "R": 2,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 7,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 8,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 7,
+       "L": 1,
+       "R": 1,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 8,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 8,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 8,
+       "L": 1,
+       "R": 2,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 4,
+       "Y": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 3,
+       "T": "Lift1UpLeftInternalVariantMirrored"
+      },
+      {
+       "X": 5,
+       "Y": 4,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 5,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "Y": 19,
+       "L": 1,
+       "R": 3,
+       "T": "Lift1UpBackwardInternalVariant"
+      },
+      {
+       "Y": 19,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 3,
+       "Y": 19,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "Y": 18,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 19,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 1,
+       "Y": 18,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 1,
+       "Y": 19,
+       "R": 1,
+       "T": "Lift1UpLeftInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 18,
+       "R": 3,
+       "T": "Lift1UpLeftInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 18,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 4,
+       "Y": 19,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 19,
+       "L": 1,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 19,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 18,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 18,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 19,
+       "L": 1,
+       "R": 3,
+       "T": "Lift1UpBackwardInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 18,
+       "T": "CutterDefaultInternalVariantMirrored"
+      },
+      {
+       "X": 7,
+       "Y": 19,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 19,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 7,
+       "Y": 18,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 19,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 18,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 19,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 9,
+       "Y": 18,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 9,
+       "Y": 19,
+       "R": 1,
+       "T": "Lift1UpLeftInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 18,
+       "R": 3,
+       "T": "Lift1UpLeftInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 18,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 12,
+       "Y": 19,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 19,
+       "L": 1,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 18,
+       "L": 1,
+       "R": 2,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 19,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 18,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 19,
+       "L": 1,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 18,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 18,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 18,
+       "L": 1,
+       "R": 2,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "Y": 31,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 34,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "Y": 34,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 33,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 31,
+       "T": "RotatorHalfInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 31,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 2,
+       "Y": 32,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 34,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 35,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 33,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 32,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 33,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 32,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 35,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 35,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 34,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 33,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 32,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "Y": 33,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "Y": 32,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "Y": 31,
+       "L": 1,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 34,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "Y": 34,
+       "L": 1,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 33,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 31,
+       "L": 1,
+       "T": "RotatorHalfInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 31,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 2,
+       "Y": 32,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 34,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 35,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 33,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 32,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 33,
+       "L": 1,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 32,
+       "L": 1,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 35,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 35,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 34,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 33,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 32,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "Y": 33,
+       "L": 1,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "Y": 32,
+       "L": 1,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "Y": 31,
+       "L": 2,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 34,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "Y": 34,
+       "L": 2,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 33,
+       "L": 2,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 31,
+       "L": 2,
+       "T": "RotatorHalfInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 31,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 2,
+       "Y": 32,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 34,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 35,
+       "L": 2,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 33,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 32,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 33,
+       "L": 2,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 32,
+       "L": 2,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 35,
+       "L": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 35,
+       "L": 2,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 34,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 33,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 32,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "Y": 33,
+       "L": 2,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "Y": 32,
+       "L": 2,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 35,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 34,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 34,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 33,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 32,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 35,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 34,
+       "L": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 34,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 33,
+       "L": 1,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 32,
+       "L": 1,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 35,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 34,
+       "L": 2,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 34,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 33,
+       "L": 2,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 32,
+       "L": 2,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "Y": 23,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "Y": 30,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 31,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 30,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 31,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 30,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 30,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "Y": 30,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 31,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 30,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 30,
+       "L": 2,
+       "R": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "Y": 30,
+       "L": 2,
+       "R": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 24,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 4,
+       "Y": 24,
+       "R": 3,
+       "T": "Lift1UpLeftInternalVariantMirrored"
+      },
+      {
+       "X": 5,
+       "Y": 24,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 24,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 24,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 24,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 24,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 24,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 24,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 24,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 24,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 24,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 13,
+       "Y": 25,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 30,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 25,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 30,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 25,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 30,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 24,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 13,
+       "Y": 24,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 13,
+       "Y": 31,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 17,
+       "Y": 31,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 31,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 17,
+       "Y": 31,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 31,
+       "L": 2,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 17,
+       "Y": 31,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 31,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 31,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 31,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 31,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 31,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 31,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 23,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 24,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 29,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 30,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 15,
+       "Y": 30,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 30,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 17,
+       "Y": 30,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 23,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 24,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 15,
+       "Y": 30,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 30,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 17,
+       "Y": 30,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 29,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 30,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 23,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 24,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 15,
+       "Y": 30,
+       "L": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 30,
+       "L": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 17,
+       "Y": 30,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 29,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 30,
+       "L": 2,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 15,
+       "Y": 22,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 15,
+       "Y": 23,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 15,
+       "Y": 28,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 15,
+       "Y": 29,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 29,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 15,
+       "Y": 22,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 15,
+       "Y": 23,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 29,
+       "L": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 15,
+       "Y": 28,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 15,
+       "Y": 29,
+       "L": 2,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 15,
+       "Y": 22,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 15,
+       "Y": 23,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 15,
+       "Y": 28,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 15,
+       "Y": 29,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 29,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 17,
+       "Y": 29,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 17,
+       "Y": 29,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 17,
+       "Y": 29,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 17,
+       "Y": 28,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 17,
+       "Y": 28,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 17,
+       "Y": 28,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 21,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 21,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 21,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 22,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 27,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 22,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 27,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 22,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 27,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 28,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 28,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 16,
+       "Y": 28,
+       "L": 2,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "Y": 22,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 22,
+       "L": 1,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 22,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 22,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "Y": 21,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "Y": 20,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "Y": 20,
+       "R": 1,
+       "T": "CutterDefaultInternalVariantMirrored"
+      },
+      {
+       "X": 1,
+       "Y": 22,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 21,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 21,
+       "L": 1,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 20,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 2,
+       "Y": 20,
+       "L": 1,
+       "R": 1,
+       "T": "CutterDefaultInternalVariantMirrored"
+      },
+      {
+       "X": 1,
+       "Y": 21,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 22,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "Y": 20,
+       "L": 2,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 20,
+       "L": 2,
+       "T": "Splitter1To2LInternalVariantMirrored"
+      },
+      {
+       "X": 1,
+       "Y": 21,
+       "L": 2,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 20,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 21,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 20,
+       "L": 1,
+       "R": 1,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 20,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 22,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 21,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 4,
+       "Y": 22,
+       "L": 1,
+       "T": "Lift1DownLeftInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 21,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 20,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 22,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 22,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 22,
+       "L": 1,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 22,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 22,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 21,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 21,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 20,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 20,
+       "R": 1,
+       "T": "CutterDefaultInternalVariantMirrored"
+      },
+      {
+       "X": 9,
+       "Y": 22,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 21,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 21,
+       "L": 1,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 20,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 10,
+       "Y": 20,
+       "L": 1,
+       "R": 1,
+       "T": "CutterDefaultInternalVariantMirrored"
+      },
+      {
+       "X": 9,
+       "Y": 21,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 22,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 20,
+       "L": 2,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 20,
+       "L": 2,
+       "T": "Splitter1To2LInternalVariantMirrored"
+      },
+      {
+       "X": 9,
+       "Y": 21,
+       "L": 2,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 20,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 21,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 20,
+       "L": 1,
+       "R": 1,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 20,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 22,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 21,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 12,
+       "Y": 22,
+       "L": 1,
+       "T": "Lift1DownLeftInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 21,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 20,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 21,
+       "L": 1,
+       "T": "SplitterOverflowLInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 21,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 20,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 20,
+       "L": 1,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 22,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 21,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 4,
+       "Y": 23,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 23,
+       "T": "Lift1UpLeftInternalVariant"
+      },
+      {
+       "Y": 26,
+       "L": 1,
+       "R": 3,
+       "T": "Lift1UpBackwardInternalVariant"
+      },
+      {
+       "Y": 26,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 3,
+       "Y": 26,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "Y": 25,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 26,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 1,
+       "Y": 25,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 1,
+       "Y": 26,
+       "R": 1,
+       "T": "Lift1UpLeftInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 25,
+       "R": 3,
+       "T": "Lift1UpLeftInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 25,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 4,
+       "Y": 26,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 26,
+       "L": 1,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 26,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 25,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 25,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 26,
+       "L": 1,
+       "R": 3,
+       "T": "Lift1UpBackwardInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 25,
+       "T": "CutterDefaultInternalVariantMirrored"
+      },
+      {
+       "X": 7,
+       "Y": 26,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 26,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 7,
+       "Y": 25,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 26,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 25,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 26,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 9,
+       "Y": 25,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 9,
+       "Y": 26,
+       "R": 1,
+       "T": "Lift1UpLeftInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 25,
+       "R": 3,
+       "T": "Lift1UpLeftInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 25,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 12,
+       "Y": 26,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 26,
+       "L": 1,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 25,
+       "L": 1,
+       "R": 2,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 26,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 25,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 26,
+       "L": 1,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 25,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 25,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 25,
+       "L": 1,
+       "R": 2,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "Y": 29,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 29,
+       "L": 1,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 29,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 29,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "Y": 28,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "Y": 27,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "Y": 27,
+       "R": 1,
+       "T": "CutterDefaultInternalVariantMirrored"
+      },
+      {
+       "X": 1,
+       "Y": 29,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 28,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 28,
+       "L": 1,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 27,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 2,
+       "Y": 27,
+       "L": 1,
+       "R": 1,
+       "T": "CutterDefaultInternalVariantMirrored"
+      },
+      {
+       "X": 1,
+       "Y": 28,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 29,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "Y": 27,
+       "L": 2,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 1,
+       "Y": 27,
+       "L": 2,
+       "T": "Splitter1To2LInternalVariantMirrored"
+      },
+      {
+       "X": 1,
+       "Y": 28,
+       "L": 2,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 2,
+       "Y": 27,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 28,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 27,
+       "L": 1,
+       "R": 1,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 27,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 29,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 3,
+       "Y": 28,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 4,
+       "Y": 29,
+       "L": 1,
+       "T": "Lift1DownLeftInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 28,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 4,
+       "Y": 27,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 29,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 29,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 29,
+       "L": 1,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 29,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 29,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 28,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 28,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 27,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 27,
+       "R": 1,
+       "T": "CutterDefaultInternalVariantMirrored"
+      },
+      {
+       "X": 9,
+       "Y": 29,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 28,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 28,
+       "L": 1,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 27,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 10,
+       "Y": 27,
+       "L": 1,
+       "R": 1,
+       "T": "CutterDefaultInternalVariantMirrored"
+      },
+      {
+       "X": 9,
+       "Y": 28,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 29,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 27,
+       "L": 2,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 27,
+       "L": 2,
+       "T": "Splitter1To2LInternalVariantMirrored"
+      },
+      {
+       "X": 9,
+       "Y": 28,
+       "L": 2,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 27,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 28,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 27,
+       "L": 1,
+       "R": 1,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 27,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 29,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 28,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 12,
+       "Y": 29,
+       "L": 1,
+       "T": "Lift1DownLeftInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 28,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 27,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 28,
+       "L": 1,
+       "T": "SplitterOverflowLInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 28,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 27,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 27,
+       "L": 1,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 29,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 28,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 28,
+       "R": 2,
+       "T": "Lift1UpBackwardInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 17,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 16,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -14,
+       "Y": 16,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": -14,
+       "Y": 13,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 13,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 14,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 14,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 11,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 11,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 10,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 9,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 10,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 15,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 16,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 14,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 12,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 14,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 12,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 12,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 12,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 15,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 15,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 15,
+       "R": 3,
+       "T": "Splitter1To2LInternalVariantMirrored"
+      },
+      {
+       "X": -15,
+       "Y": 5,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 9,
+       "R": 3,
+       "T": "RotatorHalfInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 8,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -16,
+       "Y": 8,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 8,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 8,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 7,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 7,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 6,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 6,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 7,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 6,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 7,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 9,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 9,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 10,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 10,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 4,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -15,
+       "Y": 4,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": -14,
+       "Y": 4,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -14,
+       "Y": 5,
+       "T": "MergerTShapeInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 17,
+       "L": 1,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 16,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -14,
+       "Y": 16,
+       "L": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": -14,
+       "Y": 13,
+       "L": 1,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 13,
+       "L": 1,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 14,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 14,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 11,
+       "L": 1,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 11,
+       "L": 1,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 10,
+       "L": 1,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 9,
+       "L": 1,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 10,
+       "L": 1,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 15,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 16,
+       "L": 1,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 14,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 12,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 14,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 12,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 12,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 12,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 15,
+       "L": 1,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 15,
+       "L": 1,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 15,
+       "L": 1,
+       "R": 3,
+       "T": "Splitter1To2LInternalVariantMirrored"
+      },
+      {
+       "X": -15,
+       "Y": 5,
+       "L": 1,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 9,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorHalfInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 8,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -16,
+       "Y": 8,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 8,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 8,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 7,
+       "L": 1,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 7,
+       "L": 1,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 6,
+       "L": 1,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 6,
+       "L": 1,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 7,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 6,
+       "L": 1,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 7,
+       "L": 1,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 9,
+       "L": 1,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 9,
+       "L": 1,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 10,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 10,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 4,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -15,
+       "Y": 4,
+       "L": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": -14,
+       "Y": 4,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -14,
+       "Y": 5,
+       "L": 1,
+       "T": "MergerTShapeInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 17,
+       "L": 2,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 16,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -14,
+       "Y": 16,
+       "L": 2,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": -14,
+       "Y": 13,
+       "L": 2,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 13,
+       "L": 2,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 14,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 14,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 11,
+       "L": 2,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 11,
+       "L": 2,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 10,
+       "L": 2,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 9,
+       "L": 2,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 10,
+       "L": 2,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 15,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 16,
+       "L": 2,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 14,
+       "L": 2,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 12,
+       "L": 2,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 14,
+       "L": 2,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 12,
+       "L": 2,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 12,
+       "L": 2,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 12,
+       "L": 2,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 15,
+       "L": 2,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 15,
+       "L": 2,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 15,
+       "L": 2,
+       "R": 3,
+       "T": "Splitter1To2LInternalVariantMirrored"
+      },
+      {
+       "X": -15,
+       "Y": 5,
+       "L": 2,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 9,
+       "L": 2,
+       "R": 3,
+       "T": "RotatorHalfInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 8,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -16,
+       "Y": 8,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 8,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 8,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 7,
+       "L": 2,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 7,
+       "L": 2,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 6,
+       "L": 2,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 6,
+       "L": 2,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 7,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 6,
+       "L": 2,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 7,
+       "L": 2,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 9,
+       "L": 2,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 9,
+       "L": 2,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 10,
+       "L": 2,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 10,
+       "L": 2,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 4,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -15,
+       "Y": 4,
+       "L": 2,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": -14,
+       "Y": 4,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -14,
+       "Y": 5,
+       "L": 2,
+       "T": "MergerTShapeInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 17,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 17,
+       "R": 3,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": -12,
+       "Y": 17,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 17,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 17,
+       "L": 2,
+       "R": 3,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": -13,
+       "Y": 17,
+       "L": 1,
+       "R": 3,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": -14,
+       "Y": 19,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 19,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 18,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 18,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 19,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 18,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 19,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 19,
+       "L": 1,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 19,
+       "L": 1,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 18,
+       "L": 1,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 18,
+       "L": 1,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 19,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 18,
+       "L": 1,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 19,
+       "L": 1,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 19,
+       "L": 2,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 19,
+       "L": 2,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 18,
+       "L": 2,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 18,
+       "L": 2,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 19,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 18,
+       "L": 2,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 19,
+       "L": 2,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 16,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 15,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 11,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 15,
+       "L": 1,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 11,
+       "L": 1,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 15,
+       "L": 2,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 11,
+       "L": 2,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 16,
+       "L": 1,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 16,
+       "L": 2,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 5,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 4,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 3,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -13,
+       "Y": 5,
+       "L": 1,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 4,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 3,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -13,
+       "Y": 5,
+       "L": 2,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 4,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 3,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -12,
+       "Y": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 3,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 3,
+       "L": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 10,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -12,
+       "Y": 10,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 10,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 10,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 10,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 10,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -12,
+       "Y": 10,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 10,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 10,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 10,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -12,
+       "Y": 10,
+       "L": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 9,
+       "R": 1,
+       "T": "Lift2UpLeftInternalVariant"
+      },
+      {
+       "X": -3,
+       "Y": 9,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 16,
+       "R": 1,
+       "T": "Lift2UpLeftInternalVariant"
+      },
+      {
+       "X": -3,
+       "Y": 16,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 17,
+       "R": 3,
+       "T": "Lift2UpLeftInternalVariantMirrored"
+      },
+      {
+       "X": -3,
+       "Y": 17,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 11,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "X": -8,
+       "Y": 11,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 11,
+       "L": 1,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "X": -6,
+       "Y": 11,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 11,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 12,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "X": -9,
+       "Y": 12,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 13,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 13,
+       "R": 3,
+       "T": "CutterDefaultInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 12,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 12,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -6,
+       "Y": 12,
+       "L": 1,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "X": -6,
+       "Y": 13,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 13,
+       "L": 1,
+       "R": 3,
+       "T": "CutterDefaultInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 12,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 12,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 13,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -7,
+       "Y": 13,
+       "L": 2,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 12,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 13,
+       "R": 1,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 12,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -5,
+       "Y": 13,
+       "L": 1,
+       "R": 3,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 13,
+       "L": 1,
+       "R": 1,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 11,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -5,
+       "Y": 12,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 11,
+       "L": 1,
+       "T": "Lift1DownLeftInternalVariantMirrored"
+      },
+      {
+       "X": -4,
+       "Y": 12,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": -4,
+       "Y": 13,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 12,
+       "L": 1,
+       "T": "SplitterOverflowLInternalVariantMirrored"
+      },
+      {
+       "X": -9,
+       "Y": 12,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 13,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 13,
+       "L": 1,
+       "R": 1,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 14,
+       "L": 1,
+       "R": 1,
+       "T": "Lift1UpBackwardInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 15,
+       "T": "CutterDefaultInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 14,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 14,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 15,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 14,
+       "R": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 15,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 14,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 15,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 14,
+       "R": 3,
+       "T": "Lift1UpLeftInternalVariantMirrored"
+      },
+      {
+       "X": -6,
+       "Y": 15,
+       "R": 1,
+       "T": "Lift1UpLeftInternalVariantMirrored"
+      },
+      {
+       "X": -5,
+       "Y": 15,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 14,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -5,
+       "Y": 14,
+       "L": 1,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -11,
+       "Y": 15,
+       "L": 1,
+       "R": 2,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 14,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 15,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": -10,
+       "Y": 14,
+       "L": 1,
+       "R": 1,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 15,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 15,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 15,
+       "L": 1,
+       "R": 2,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": -1,
+       "Y": 11,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "X": -1,
+       "Y": 12,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 12,
+       "L": 1,
+       "T": "SplitterOverflowLInternalVariantMirrored"
+      },
+      {
+       "X": -1,
+       "Y": 12,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 13,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 13,
+       "L": 1,
+       "R": 1,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 15,
+       "T": "CutterDefaultInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 14,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 15,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -3,
+       "Y": 15,
+       "L": 1,
+       "R": 2,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 14,
+       "L": 1,
+       "R": 1,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 15,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 15,
+       "L": 1,
+       "R": 2,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": -11,
+       "Y": 10,
+       "L": 2,
+       "T": "Lift1DownLeftInternalVariantMirrored"
+      },
+      {
+       "X": -11,
+       "Y": 11,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 12,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 10,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -3,
+       "Y": 10,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -3,
+       "Y": 11,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -3,
+       "Y": 12,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 3,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 3,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 4,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "X": -8,
+       "Y": 4,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 4,
+       "L": 1,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "X": -6,
+       "Y": 4,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 4,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 5,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "X": -9,
+       "Y": 5,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 6,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 6,
+       "R": 3,
+       "T": "CutterDefaultInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 5,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 5,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -6,
+       "Y": 5,
+       "L": 1,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "X": -6,
+       "Y": 6,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 6,
+       "L": 1,
+       "R": 3,
+       "T": "CutterDefaultInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 5,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 5,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 6,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -7,
+       "Y": 6,
+       "L": 2,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 5,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 6,
+       "R": 1,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 5,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -5,
+       "Y": 6,
+       "L": 1,
+       "R": 3,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 6,
+       "L": 1,
+       "R": 1,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 4,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -5,
+       "Y": 5,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 4,
+       "L": 1,
+       "T": "Lift1DownLeftInternalVariantMirrored"
+      },
+      {
+       "X": -4,
+       "Y": 5,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": -4,
+       "Y": 6,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 5,
+       "L": 1,
+       "T": "SplitterOverflowLInternalVariantMirrored"
+      },
+      {
+       "X": -9,
+       "Y": 5,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 6,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 6,
+       "L": 1,
+       "R": 1,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 7,
+       "L": 1,
+       "R": 1,
+       "T": "Lift1UpBackwardInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 8,
+       "T": "CutterDefaultInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 7,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 7,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 8,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 7,
+       "R": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 8,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 7,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 8,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 7,
+       "R": 3,
+       "T": "Lift1UpLeftInternalVariantMirrored"
+      },
+      {
+       "X": -6,
+       "Y": 8,
+       "R": 1,
+       "T": "Lift1UpLeftInternalVariantMirrored"
+      },
+      {
+       "X": -5,
+       "Y": 8,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 7,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -5,
+       "Y": 7,
+       "L": 1,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -11,
+       "Y": 8,
+       "L": 1,
+       "R": 2,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 7,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 8,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": -10,
+       "Y": 7,
+       "L": 1,
+       "R": 1,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 8,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 8,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 8,
+       "L": 1,
+       "R": 2,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": -1,
+       "Y": 4,
+       "R": 3,
+       "T": "StackerDefaultInternalVariantMirrored"
+      },
+      {
+       "X": -1,
+       "Y": 5,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 5,
+       "L": 1,
+       "T": "SplitterOverflowLInternalVariantMirrored"
+      },
+      {
+       "X": -1,
+       "Y": 5,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 6,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 6,
+       "L": 1,
+       "R": 1,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 8,
+       "T": "CutterDefaultInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 7,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 8,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -3,
+       "Y": 8,
+       "L": 1,
+       "R": 2,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 7,
+       "L": 1,
+       "R": 1,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 8,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 8,
+       "L": 1,
+       "R": 2,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": -11,
+       "Y": 3,
+       "L": 2,
+       "T": "Lift1DownLeftInternalVariantMirrored"
+      },
+      {
+       "X": -11,
+       "Y": 4,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 5,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 3,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -3,
+       "Y": 3,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -3,
+       "Y": 4,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -3,
+       "Y": 5,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 19,
+       "L": 1,
+       "R": 3,
+       "T": "Lift1UpBackwardInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 18,
+       "T": "CutterDefaultInternalVariantMirrored"
+      },
+      {
+       "X": -9,
+       "Y": 19,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 19,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -9,
+       "Y": 18,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 19,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 18,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 19,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -7,
+       "Y": 18,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -7,
+       "Y": 19,
+       "R": 1,
+       "T": "Lift1UpLeftInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 18,
+       "R": 3,
+       "T": "Lift1UpLeftInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 18,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -4,
+       "Y": 19,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 19,
+       "L": 1,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 18,
+       "L": 1,
+       "R": 2,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 19,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 18,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 19,
+       "L": 1,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 18,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 18,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 18,
+       "L": 1,
+       "R": 2,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 18,
+       "T": "CutterDefaultInternalVariantMirrored"
+      },
+      {
+       "X": -1,
+       "Y": 19,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 18,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -3,
+       "Y": 18,
+       "L": 1,
+       "R": 2,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 19,
+       "L": 1,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 18,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 18,
+       "L": 1,
+       "R": 2,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": -18,
+       "Y": 28,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -18,
+       "Y": 29,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -18,
+       "Y": 28,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -18,
+       "Y": 29,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -18,
+       "Y": 28,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -18,
+       "Y": 29,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 25,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 25,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 26,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 26,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 23,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 23,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 22,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 21,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 22,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 27,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 26,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 24,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 26,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 24,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 24,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 24,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 27,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 27,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 21,
+       "R": 3,
+       "T": "RotatorHalfInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 20,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -15,
+       "Y": 20,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 20,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 20,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 21,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 21,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 22,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 22,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 25,
+       "L": 1,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 25,
+       "L": 1,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 26,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 26,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 23,
+       "L": 1,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 23,
+       "L": 1,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 22,
+       "L": 1,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 21,
+       "L": 1,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 22,
+       "L": 1,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 27,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 26,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 24,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 26,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 24,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 24,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 24,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 27,
+       "L": 1,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 27,
+       "L": 1,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 21,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorHalfInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 20,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -15,
+       "Y": 20,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 20,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 20,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 21,
+       "L": 1,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 21,
+       "L": 1,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 22,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 22,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 25,
+       "L": 2,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 25,
+       "L": 2,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 26,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 26,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 23,
+       "L": 2,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 23,
+       "L": 2,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 22,
+       "L": 2,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 21,
+       "L": 2,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 22,
+       "L": 2,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 27,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 26,
+       "L": 2,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 24,
+       "L": 2,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 26,
+       "L": 2,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 24,
+       "L": 2,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 24,
+       "L": 2,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 24,
+       "L": 2,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 27,
+       "L": 2,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 27,
+       "L": 2,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 21,
+       "L": 2,
+       "R": 3,
+       "T": "RotatorHalfInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 20,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -15,
+       "Y": 20,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 20,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 20,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 21,
+       "L": 2,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 21,
+       "L": 2,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 22,
+       "L": 2,
+       "R": 3,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 22,
+       "L": 2,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 28,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 27,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 28,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 27,
+       "L": 1,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 28,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 27,
+       "L": 2,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 22,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 21,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 22,
+       "L": 1,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 21,
+       "L": 1,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 22,
+       "L": 2,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 21,
+       "L": 2,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 35,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 31,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 31,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 35,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 33,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 35,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 32,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 33,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 32,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 35,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 35,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 35,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 34,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 34,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 33,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 33,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 32,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 35,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 33,
+       "R": 1,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 34,
+       "R": 1,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 32,
+       "T": "RotatorHalfInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 32,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -10,
+       "Y": 33,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 35,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 36,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 34,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 33,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 34,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 33,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 36,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 36,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 35,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 34,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 33,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 34,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 33,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 32,
+       "R": 1,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 35,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 31,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 31,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 35,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 33,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 35,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 32,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 33,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 32,
+       "L": 1,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 35,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 35,
+       "L": 1,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 35,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 34,
+       "L": 1,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 34,
+       "L": 1,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 33,
+       "L": 1,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 33,
+       "L": 1,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 32,
+       "L": 1,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 35,
+       "L": 1,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 33,
+       "L": 1,
+       "R": 1,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 34,
+       "L": 1,
+       "R": 1,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 32,
+       "L": 1,
+       "T": "RotatorHalfInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 32,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -10,
+       "Y": 33,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 35,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 36,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 34,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 33,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 34,
+       "L": 1,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 33,
+       "L": 1,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 36,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 36,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 35,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 34,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 33,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 34,
+       "L": 1,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 33,
+       "L": 1,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 32,
+       "L": 1,
+       "R": 1,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 35,
+       "L": 2,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 31,
+       "L": 2,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 31,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 35,
+       "L": 2,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -15,
+       "Y": 33,
+       "L": 2,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 35,
+       "L": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 32,
+       "L": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 33,
+       "L": 2,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 32,
+       "L": 2,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 35,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 35,
+       "L": 2,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 35,
+       "L": 2,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 34,
+       "L": 2,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 34,
+       "L": 2,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 33,
+       "L": 2,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 33,
+       "L": 2,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 32,
+       "L": 2,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -14,
+       "Y": 35,
+       "L": 2,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 33,
+       "L": 2,
+       "R": 1,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 34,
+       "L": 2,
+       "R": 1,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 32,
+       "L": 2,
+       "T": "RotatorHalfInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 32,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -10,
+       "Y": 33,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 35,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 36,
+       "L": 2,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 34,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 33,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 34,
+       "L": 2,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 33,
+       "L": 2,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 36,
+       "L": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 36,
+       "L": 2,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 35,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 34,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 33,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 34,
+       "L": 2,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 33,
+       "L": 2,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 32,
+       "L": 2,
+       "R": 1,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 31,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 31,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 31,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 31,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 31,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 31,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 34,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -3,
+       "Y": 34,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -3,
+       "Y": 32,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 34,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 31,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 34,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 32,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 34,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 31,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 33,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 33,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 32,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 32,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 31,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 34,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 32,
+       "R": 1,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 33,
+       "R": 1,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 34,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -3,
+       "Y": 34,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -3,
+       "Y": 32,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 34,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 31,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 34,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 32,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 34,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 31,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 33,
+       "L": 1,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 33,
+       "L": 1,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 32,
+       "L": 1,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 32,
+       "L": 1,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 31,
+       "L": 1,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 34,
+       "L": 1,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 32,
+       "L": 1,
+       "R": 1,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 33,
+       "L": 1,
+       "R": 1,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 31,
+       "L": 1,
+       "T": "Splitter1To2LInternalVariantMirrored"
+      },
+      {
+       "X": -7,
+       "Y": 34,
+       "L": 2,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -3,
+       "Y": 34,
+       "L": 2,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -3,
+       "Y": 32,
+       "L": 2,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 34,
+       "L": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 31,
+       "L": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 34,
+       "L": 2,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 32,
+       "L": 2,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 34,
+       "L": 2,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 31,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 33,
+       "L": 2,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 33,
+       "L": 2,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 32,
+       "L": 2,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 32,
+       "L": 2,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 31,
+       "L": 2,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 34,
+       "L": 2,
+       "T": "RotatorOneQuadCCWInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 32,
+       "L": 2,
+       "R": 1,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 33,
+       "L": 2,
+       "R": 1,
+       "T": "Splitter1To2LInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 31,
+       "L": 2,
+       "T": "Splitter1To2LInternalVariantMirrored"
+      },
+      {
+       "X": -7,
+       "Y": 36,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 35,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": -6,
+       "Y": 35,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 34,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 33,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 31,
+       "T": "Splitter1To2LInternalVariantMirrored"
+      },
+      {
+       "X": -7,
+       "Y": 36,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 35,
+       "L": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": -6,
+       "Y": 35,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 34,
+       "L": 1,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 33,
+       "L": 1,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 36,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 35,
+       "L": 2,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": -6,
+       "Y": 35,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 34,
+       "L": 2,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 33,
+       "L": 2,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": -18,
+       "Y": 31,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -18,
+       "Y": 30,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -18,
+       "Y": 31,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -18,
+       "Y": 30,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -18,
+       "Y": 31,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -18,
+       "Y": 30,
+       "L": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -17,
+       "Y": 31,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -17,
+       "Y": 31,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -17,
+       "Y": 31,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -17,
+       "Y": 30,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 30,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -17,
+       "Y": 30,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 30,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -17,
+       "Y": 30,
+       "L": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 30,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -17,
+       "Y": 29,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 29,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 28,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 27,
+       "R": 3,
+       "T": "Splitter1To2LInternalVariantMirrored"
+      },
+      {
+       "X": -17,
+       "Y": 29,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 29,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 28,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 27,
+       "L": 1,
+       "R": 3,
+       "T": "Splitter1To2LInternalVariantMirrored"
+      },
+      {
+       "X": -17,
+       "Y": 29,
+       "L": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 29,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 28,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -16,
+       "Y": 27,
+       "L": 2,
+       "R": 3,
+       "T": "Splitter1To2LInternalVariantMirrored"
+      },
+      {
+       "X": -6,
+       "Y": 32,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 32,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -7,
+       "Y": 31,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 31,
+       "R": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 31,
+       "R": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 32,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 32,
+       "L": 1,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -7,
+       "Y": 31,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 31,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 31,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 31,
+       "L": 2,
+       "R": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 31,
+       "L": 2,
+       "R": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 32,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 32,
+       "L": 2,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -7,
+       "Y": 31,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -13,
+       "Y": 31,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -13,
+       "Y": 30,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -13,
+       "Y": 31,
+       "L": 1,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -13,
+       "Y": 30,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -13,
+       "Y": 31,
+       "L": 2,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -13,
+       "Y": 30,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -12,
+       "Y": 29,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 24,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 29,
+       "L": 1,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 24,
+       "L": 1,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 29,
+       "L": 2,
+       "R": 3,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 24,
+       "L": 2,
+       "R": 3,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 23,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 23,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 23,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 23,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 23,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 23,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -11,
+       "Y": 23,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 23,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -11,
+       "Y": 23,
+       "L": 1,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 23,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -1,
+       "Y": 30,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 30,
+       "L": 1,
+       "R": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 30,
+       "L": 2,
+       "R": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 30,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 30,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -12,
+       "Y": 30,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 30,
+       "L": 2,
+       "R": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 30,
+       "L": 2,
+       "R": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 24,
+       "R": 3,
+       "T": "Lift2UpLeftInternalVariantMirrored"
+      },
+      {
+       "X": -3,
+       "Y": 24,
+       "L": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 22,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 22,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 22,
+       "L": 1,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 22,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 22,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 21,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 21,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 20,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 20,
+       "R": 1,
+       "T": "CutterDefaultInternalVariantMirrored"
+      },
+      {
+       "X": -7,
+       "Y": 22,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 21,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 21,
+       "L": 1,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 20,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -6,
+       "Y": 20,
+       "L": 1,
+       "R": 1,
+       "T": "CutterDefaultInternalVariantMirrored"
+      },
+      {
+       "X": -7,
+       "Y": 21,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 22,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 20,
+       "L": 2,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 20,
+       "L": 2,
+       "T": "Splitter1To2LInternalVariantMirrored"
+      },
+      {
+       "X": -7,
+       "Y": 21,
+       "L": 2,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 20,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 21,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 20,
+       "L": 1,
+       "R": 1,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 20,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 22,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 21,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -4,
+       "Y": 22,
+       "L": 1,
+       "T": "Lift1DownLeftInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 21,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 20,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 21,
+       "L": 1,
+       "T": "SplitterOverflowLInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 21,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 20,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -10,
+       "Y": 20,
+       "L": 1,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 22,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 21,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 21,
+       "L": 1,
+       "T": "SplitterOverflowLInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 21,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 20,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -2,
+       "Y": 20,
+       "L": 1,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 22,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -3,
+       "Y": 22,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -3,
+       "Y": 21,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -11,
+       "Y": 23,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 22,
+       "L": 2,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 21,
+       "L": 2,
+       "R": 3,
+       "T": "Lift1DownLeftInternalVariantMirrored"
+      },
+      {
+       "X": -4,
+       "Y": 23,
+       "L": 1,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -3,
+       "Y": 23,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 26,
+       "L": 1,
+       "R": 3,
+       "T": "Lift1UpBackwardInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 25,
+       "T": "CutterDefaultInternalVariantMirrored"
+      },
+      {
+       "X": -9,
+       "Y": 26,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 26,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -9,
+       "Y": 25,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 26,
+       "R": 3,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 25,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 26,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -7,
+       "Y": 25,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -7,
+       "Y": 26,
+       "R": 1,
+       "T": "Lift1UpLeftInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 25,
+       "R": 3,
+       "T": "Lift1UpLeftInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 25,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -4,
+       "Y": 26,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 26,
+       "L": 1,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 25,
+       "L": 1,
+       "R": 2,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 26,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 25,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 26,
+       "L": 1,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 25,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortSenderInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 25,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 25,
+       "L": 1,
+       "R": 2,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 25,
+       "T": "CutterDefaultInternalVariantMirrored"
+      },
+      {
+       "X": -1,
+       "Y": 26,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 25,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -3,
+       "Y": 25,
+       "L": 1,
+       "R": 2,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 26,
+       "L": 1,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 25,
+       "L": 1,
+       "R": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 25,
+       "L": 1,
+       "R": 2,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 29,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 29,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 29,
+       "L": 1,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 29,
+       "L": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 29,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 28,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 28,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 27,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 27,
+       "R": 1,
+       "T": "CutterDefaultInternalVariantMirrored"
+      },
+      {
+       "X": -7,
+       "Y": 29,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 28,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 28,
+       "L": 1,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 27,
+       "L": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -6,
+       "Y": 27,
+       "L": 1,
+       "R": 1,
+       "T": "CutterDefaultInternalVariantMirrored"
+      },
+      {
+       "X": -7,
+       "Y": 28,
+       "L": 1,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 29,
+       "L": 1,
+       "T": "HalvesSwapperDefaultInternalVariant"
+      },
+      {
+       "X": -8,
+       "Y": 27,
+       "L": 2,
+       "R": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -7,
+       "Y": 27,
+       "L": 2,
+       "T": "Splitter1To2LInternalVariantMirrored"
+      },
+      {
+       "X": -7,
+       "Y": 28,
+       "L": 2,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -6,
+       "Y": 27,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 28,
+       "L": 1,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 27,
+       "L": 1,
+       "R": 1,
+       "T": "Lift1DownBackwardInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 27,
+       "L": 1,
+       "R": 3,
+       "T": "RotatorOneQuadInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 29,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": -5,
+       "Y": 28,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -4,
+       "Y": 29,
+       "L": 1,
+       "T": "Lift1DownLeftInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 28,
+       "R": 3,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": -4,
+       "Y": 27,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -10,
+       "Y": 28,
+       "L": 1,
+       "T": "SplitterOverflowLInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 28,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "X": -9,
+       "Y": 27,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -10,
+       "Y": 27,
+       "L": 1,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 29,
+       "R": 1,
+       "T": "StackerDefaultInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 28,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -2,
+       "Y": 28,
+       "L": 1,
+       "T": "SplitterOverflowLInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 28,
+       "L": 1,
+       "T": "SplitterTShapeInternalVariant"
+      },
+      {
+       "X": -1,
+       "Y": 27,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -2,
+       "Y": 27,
+       "L": 1,
+       "R": 3,
+       "T": "PinPusherDefaultInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 29,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -3,
+       "Y": 29,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -3,
+       "Y": 28,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -10,
+       "Y": 30,
+       "L": 2,
+       "R": 2,
+       "T": "BeltPortReceiverInternalVariant"
+      },
+      {
+       "X": -11,
+       "Y": 30,
+       "L": 2,
+       "R": 2,
+       "T": "Lift1DownLeftInternalVariantMirrored"
+      },
+      {
+       "X": -11,
+       "Y": 28,
+       "L": 1,
+       "R": 3,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": -2,
+       "Y": 30,
+       "L": 1,
+       "R": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": -3,
+       "Y": 30,
+       "L": 1,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      }
+     ],
+     "BinaryVersion": 1122
+    }
+   }
+  ]
+ }
+}

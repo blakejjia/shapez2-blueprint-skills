@@ -1,0 +1,70 @@
+USB Platforms — Swap Diagonal Corners (Cut) | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints USB Platforms — Swap Diagonal Corners (Cut) Blueprint
+ USB Platforms — Swap Diagonal Corners (Cut)
+ beltWalker Uploaded Nov 9, 2025 1.0 520 downloads 
+ Like blueprint Likes
+ 130
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ Screenshot Full size 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-1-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 
+ Blueprint details
+ Details
+ Tags
+ Processing 2 layers Platform footprint Space unlocked USB (unstacked) 
+ Catalog footprint Platform 
+ Height tier 2 layers 
+ Stage gate Space unlocked 
+ Throughput USB (unstacked) 
+ Legacy milestone Endgame · island (seed) : Platform 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Layout_Normal_4_2x2 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ USB Platforms — Cut into Diagonal Corners 1.0 
+ USB Platform Diagonal 
+ RotorCore 528 132 
+ FSB Platforms — Swap Diagonal Corners 1.0 
+ FSB Platform Diagonal 
+ PaperMill 560 140 
+ USB Platforms — Crystal Generator 1.0 
+ USB Platform Crystal 
+ makoV 536 134 
+ USB Platforms — Stacker 1.0 
+ USB Platform Stacker 
+ DrPipe 552 138 
+ FSB Platforms — Stacker 1.0 
+ FSB Platform Stacker 
+ makoV 600 151 
+ FSB Platforms — Trash 1.0 
+ FSB Platform Trash 
+ NyxShaper 576 144 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

@@ -1,0 +1,76 @@
+Painter tile (1×1) — shape forward, dye from side [unrestricted] | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints Painter tile (1×1) — shape forward, dye from side [unrestricted] Blueprint
+ Painter tile (1×1) — shape forward, dye from side [unrestricted]
+ beltWalker Uploaded Dec 8, 2025 1.0 248 downloads 
+ Like blueprint Likes
+ 50
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ No screenshot uploaded
+ No image 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-3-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 
+ Blueprint details
+ Details
+ Tags
+ Fluid & dyeing 3 layers 1×1 footprint Space unlocked USB (unstacked) 
+ Catalog footprint 1×1 
+ Height tier 3 layers 
+ Stage gate Space unlocked 
+ Throughput USB (unstacked) 
+ Legacy milestone Endgame · island (seed) : 1x1 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Foundation_1x1 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ No screenshot uploaded
+ Painter tile (1×1) — dye forward, shape from side [unrestricted] 1.0 
+ Painter Dye Forward 
+ NyxShaper 259 53 
+ No screenshot uploaded
+ Color mixer (1×1) — forward and side inputs [unrestricted] 1.0 
+ Mixer Forward Side 
+ RotorCore 361 86 
+ No screenshot uploaded
+ Crystal generator tile (1×2) — shape forward, dye from the side [3-layer only] 1.0 
+ Crystal Shape Forward 
+ PaperMill 157 29 
+ No screenshot uploaded
+ Color mixer (1×1) — dual-side inputs [unrestricted] 1.0 
+ Mixer Dual-side Inputs 
+ makoV 350 83 
+ No screenshot uploaded
+ Fluid tank tile (1×1) [unrestricted] 1.0 
+ Fluid Tank Tile 
+ DrPipe 292 62 
+ FSB Platforms — Painter 1.0 
+ FSB Platform Painter 
+ RotorCore 592 148 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

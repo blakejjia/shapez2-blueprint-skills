@@ -1,0 +1,77 @@
+Stacker module (1×2) — same-side in, exit forward-right [3-layer only] | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints Stacker module (1×2) — same-side in, exit forward-right [3-layer only] Blueprint
+ Stacker module (1×2) — same-side in, exit forward-right [3-layer only]
+ beltWalker Uploaded Nov 27, 2025 1.0 124 downloads 
+ Like blueprint Likes
+ 20
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ No screenshot uploaded
+ No image 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-3-H4sIAD4NDWkA/6xd7Y5btxF9F6E/NcDlkLyXXCA/sraDunAAw3aNFoVRyF7ZEbrVGrK2SWD43btr78eVdD845xABEhjOmSFneIfDIXXm6+Lt4sw51eXi/OXi7OviL/s/P68XZ4vnXy5X24vFcvH8w9X29i+ervarxdm/FpubP5+9vFztP17t/vtlsdxeX17++Nfiy2+rz+uzV9c//lm8+7ZcPNvud5v1lxvg18U/bjQtF68WZzfK3tyo+OXqenux2m+utv92f+iNqvP+AM6vN5cXm+2n2kNIy8U/bwbSfR+J/zGS8/Xl/uXVbv9q/WG9+d9693y7X++2q8u3q91mtd0vvi2/QzMOdQ2BdTj2cbYv7q2PzhkU0Js5KsGxEg6soKwVlLaC0lZQ2ArdD8zr/erDf9a71/vdavPpt/0kJNkh2Q65NZEZ4wCMWjB3jntYe2ZkgpEZRt7+B4U6HKoAVO/N+7gvmJAJRmYYeTtfFOpwqAJQNwC9DRdP1x9X15f7F+uPx9BfN7vd1W59cSziIO7+ut59Wu/0zZV7UQhvKHim0IlCdxg6HwSbaZsfYQpNfYRqEFRGQMkG6i3Cx/BQZpDe4jve+sv1NgQ4E9hEYDsEm4/s/Ih9/flys7/BuDdXWrhwXRUpTQ0puYaQVEPISApaHk0PXKRVXKRVXKQ1XKQ1XKQ1XKS4i7r+lgkMoxsI4gC+4fCZgycO3tUwP/O5dlWCWFcliHU1glhXI4h1dYKY85CPjuGOgzcUPFPoRKHNDhiwHGwz1FqonVALWW0T0YNkRM+RET1GRvgUGeFDZITPkKdrFoAnDp45+EGsQPCOxCuKd/aanbPX7Jy9ZueAmp0DanYOqNkpcPRW6Oit0NFbkaO3IkdvtVQw7kGBrhkFqmQUqIpRYApGgakXBaZcpKOBwmZ6BQomIzIaXkbmRSReRMeICFSuG6hUN1CZbmAS3cDkuYFLcwNUJBk0uVImV8bkyphcGZOr3eStsehxhHMgrsFwGYMlDNYx5kQ+n5YKGi0VNFomaLRM0GiJoMFWjNhaEVslIutDZGWIrgnh9VK8UorXSOHqKFwXJSqit9MMpu/Aj2j65Wr3+2p3MQF7MZRzTsAej2cH4Bebj3t9evX7dkZjYDQGq8bHvDYe6y14O3MHbXFoNIH8CWh+0/EPlrH6/xHs8apweJBw7xL398/zw43QKvAj/igChwGwbQkdPbx6vd5ejLoyDkJm/N+egIpLGMEwtnYQMjO2bmmMSo8YD63N+OAvE6zFYN0JbNaMTgcxM3YMAx9A4TKMY+GhyCIRs0gELGKLes5jLnNhDDd1mRIGzjy2e5jDarrhIs49+v70Gee0YcPIl2Qwb0Tmim0rzr6vHD1P8H0bj+8qJxbWAXiZhZsJZOEj3RYzlhtZFWXohtLdMLozozozmrt+AkrUTfNRIkvKCfb1nvpISHca+Nbm87DE+C4N+O5OZREwoDXC9hQP2aw9XT+gDVp0Kl3JVEq/P3gWuZ+NUCIGfFq8CsPw9zcbtP0svCypbQkntLyIWCKiYFVH3pmx5AMtEuGR9RAqxWMdXRjfx3Cbas8fqfp2dNCLqVM5ai3QRGpRUL5kI+R9chHM20QvGbOvoV5GRA890o/mjteAbRhKoR24RY1l1S01jEBlx4XpzcSBABm6n0YXr0KtsAq11ipUah1prXWkTMKlcMLVTu4thoRL+YRL4fNCJGbRlYgoT6JbVk43enVvOhQ4wiTt6NuDwq9dpz+wAmgD656pis9DMzntTFjeeWqLCwPoghRh9NGFyW6JmbfyIjy1LQcKHQfQBYaPBQuuSHPiRbDPZuL4b/JLrl88/JP+7vR0Y9HfTQa7knqncgNwOhnxbTVtbAR+MuiWjCCQNghTX0LJACJpgljJBB1YvHE6By8ru6P62zrqE6U+seozpT6z6g+Wj13/FHxmAHEy65vWPwMs06yoZmU1N6hm1toZVJxJvQnUm0i9HaiXCCph6GnV6v368i4tOcYtF09u/o8nP5+//fDk/G/vt+fu4ueffjr6SoHd4QewRYEeZ0sCdDasTruBEojLrL4xMqwyrRD60UgY3FHw/syVmrlyM1du5nZ4vP8ejLZqAZazCFrWw7xqrf3HIS1ee9RJASXP/yKu3N8LMJ7RIsD0Fu3VxEBcgGPvjk+KDuXfwimu6LRs1+gUVnl3vGyBa4OHpYLfXfl7p7IiPMxYoCd48NLB13npARa5Dn1hfv0dzWuugzWmYaThTgKswDaT4PkbssBf0zKX1Ho4CPNj/WD2cYI15mFk6aNKTzwE8EgUXI4iC0oDHg712F1vmsTOs9W1o28VShZga3npMJxeDP5KpSxbNP+6JQ8jLR8tcl3VD8hKHE05Ot/IHSZw/f5QvflHBxFcIRFeIcB9aD/IMVfsHpXQ126OdsFs4naJauyGkYZoF+zuSZxx+4R9Rl7Wpo8rG6zc3zQhJOrCMLALQ/0umVGsLG+68NTrwvO/S+YHoSx5uvD868KTwEuuJAHgSZOMEqVJRpnSJMNUaZJhrjTJMFmaDPD3QgISKyCzAnDSNBmibcYkKC7B26nT5PE5jx2UEZCNQE16BJAAymhAhEZNHEakJg6jUhMHkamJg+jUxEGEatJrkIBWr6TXnwGhsZJeawgGnzl44uAdCq9FryauBsGauBoUa+IqkKyJq0CzJq4C0ZqctBGx8QfJSQcTEN9w+MzBEweHSdeOzK+k+ZU0v3LmV878ypkfeEkqCWRgkwRSsEkCOdgkYSRskjAWNkkoDVvPqNA3lbiAkrh4kqhwkqhokthgEqoQ8D/IaerIyXXEpDpiaCJ+GeQwgQxcxUW0c2i30A6BXdECx80WOG22wGGzRc6aLXLUbJGTZkBb7ElAW+xJQFvsSYBb7EmAW+xJgFvsCdxiT+AWewK32BO8xZ7gLfYEb7Ennj/be+5o77mTvacO9p4613vqWB+RClXEClQRq09FqDwVoepUhIpTHu7OJ57oziee6M4nHu/OJx7vzice784nsUpnK4l1MutYJ7GOVfLqWCWtjpWy6lilSZ/EKl36JFZp0yexRp8+iTUa9Ums06lP2FZ9wvbqE7ZZn5Dd+oRs1yd0vz6p07BP6nTskzot+6RKzz6p0rRPulrFArK8TlbXyeI6V1vnSutsMQwt7Tq0tOvQ0q4DS7sOLO06uLTLUa0Kx7UqHNmqcGyrcsiqq2Z4mIZb7kFBA+RKaDYkNgwjmRxSBVveegvHhSaDZGjGJxro6tHptTup2vex4MrzZord0dVr4cqXjJDlSwLY8iUxdPmSzQ46MVDCmOKlAxjGpaM+Baq1gJzQAuJryo1QBM6vrHYCObe+IkxMKGW0kOUbKS8k1IzooBcC4YVwQoI1QzDbcx+b12OvPTjf1yJHlTzC/TbvtTiBnPPaKGfcnNcCvwWlEdK1+RmHCeTcjP0YWdvcjD2/p3hgz3XQnhvsXXpEkTY9ovbWKEdbjlZIY1rwd2hSwN9W+tOKFiT1OBoD9TMVb/7NlXQTyDm1LazVEVrLSHhNu7bW2LW12q6NODAQDgywAyGtNQihpRojtOSJrnhFGxHyo1DxsNY00YrPsHEqsXEqcGxs+Y+E4Lk7fNADUpIdVpDxESg7gswNINMWaEgLNOwIOoItWJQX4QtEzJfEEz+LBA/hlLnZlIX707XskNwxowPQSgM4yEMtRwKHVx78qGZjTCxqEzOzkGKlVjPSkQF6iA3ZGB06MkI7pUN0NxniylySSmTMlxQzPwZKRC4QMTWLfGoGB6RKjsR7PMQMtPWyhJhupCRXXlRmGKF6vwNH559rBbrDRkha4f4EqFNnok6diDq1nwxKtktPxXOWQO6Xnm9PcvTDGlRILBEyOZc4+mmU2WLwPXvRiwEFuYEfxhyMjMqfzp+99xfXz59dXn/469vmKIkhmEhFR+hP59zXh5VdN0eC9PQOHDFKMgkgA6KMsUCbCiTc+44AzjmDjIB3xgp4aR/Q6XSY+9VQ/QV7solDmQEFpwa8W86ATk/R+4mf4owzRw2gcuaUm4DTghmUyahQMkZp1gTnWbtbOhad75aL8812tfvz7Xr3ZXO1vd11Vb99e/ft2/8FEGAAFnI7JnyrAAA= 
+ Blueprint details
+ Details
+ Tags
+ Logistics 3 layers 1x2 footprint Space unlocked USB (unstacked) 
+ Catalog footprint 1x2 
+ Height tier 3 layers 
+ Stage gate Space unlocked 
+ Throughput USB (unstacked) 
+ Legacy milestone Endgame · island (seed) : 1x2 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Foundation_1x2 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ No screenshot uploaded
+ Stacker module (1×2) — same-side in, exit forward-left [3-layer only] 1.0 
+ Same-side In Exit 
+ NyxShaper 135 23 
+ No screenshot uploaded
+ Stacker module (1×2) — same-side in, exit forward-right [2-layer only] 1.0 
+ Same-side In Exit 
+ SamEllis 91 11 
+ No screenshot uploaded
+ Stacker module (1×2) — same-side in, exit forward-left [2-layer only] 1.0 
+ Same-side In Exit 
+ makoV 102 14 
+ No screenshot uploaded
+ Clockwise 90° rotator tile (1×1) — exit forward [3-layer only] 1.0 
+ Exit Forward 3-layer 
+ SamEllis 179 26 
+ No screenshot uploaded
+ Swapper tile (1×2) — scrap reclaim, same-side in/out [unrestricted] 1.0 
+ Swap Scrap Reclaim 
+ PaperMill 281 59 
+ No screenshot uploaded
+ Swapper tile (1×2) — same-side in and out [unrestricted] 1.0 
+ Swap Same-side In 
+ QuadStack 270 56 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

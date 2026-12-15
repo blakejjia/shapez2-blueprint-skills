@@ -1,0 +1,70 @@
+FSB Mgmt — Straight Crossing Pipe (FSB Management — Straight Crossing) | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints FSB Mgmt — Straight Crossing Pipe (FSB Management — Straight Crossing) Blueprint
+ FSB Mgmt — Straight Crossing Pipe (FSB Management — Straight Crossing)
+ RotorCore Uploaded Jan 22, 2026 1.0 400 downloads 
+ Like blueprint Likes
+ 100
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ Screenshot Full size 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-1-H4sIABaOwGYA/6xbbU/jOBD+L9Z9jFax3aZxpf1AYFfLikMscLB3J7QyjYGcckmVpnfqof73SzdNm+al9UwGJBBqnpnHM4/HHju8swc25a4aOyy4YdN39ku+mhs2ZZeLWCchc9jlLE02H1zoXLPpnywq/p7GepUu8w9XP3/9uE6zv3X8gxdPd3x6N9czcxPNzXUaGsAjz8soDqPk9cNjlJkgi8JX86CzSCc5e1o77FOSZ5FZFJTe2W0xBofdF7TbjIL6qIKtzb5x3cQ6fymwC+Ykyzguf7DFm56b6e2y/G55/154Fw77nU2ls6EiSir3mV68XZgXvYzzyyQ3WaLjagBrp4RJHGyEg5UkRzjYGDc2sLfxkJCMcCShYytRm8CAYCMcbIyDbUlKHGyEGxvUmzcoJBJHcoQLyRinyc2vsjQ9m7gH4bDz4omLb8E3/T2ILz9dr57l9X/6cZw0jY1tjZ2fBffhl69v+jFMw7OPH5uGPGtWZ0Fk7oK/Cka5fvxj9Sxme2OT0hivh+ZzvIzCmzTLb83MRP+YrNvul9ezzdfOljhm6s4kYZ+h84ahipRLR8qlIqXIOCkqSj4ZJZ8sdYUIrn6u6YSq6jWI1BYtQZeWoCLmp2jp+cT0fOL0lnIR1PoTxPoT1PoTtPoTxPoTtPoTxPobTk+21SJLc5vu6OsymeVRmhzf3ezAFexzmv2rs/D4VgqI4hIHw3HkOJKyV9oW0ZR9urPG+t1ZvDIvvTtGb0j+K7TbjJIdTuFg9qP8NcqyNDNh92jL4s0hcdotShjGvJlTi7zUF+naWM+zdLE4IV2326nddMGB5RCwGAD2BmCHhGtItGRDixaqkGhRyL49FbC2cEBt2eEAM1R2dD/WFLnNjO72qOzCOGo+bCMtBZw/CjhZFXBRs3/eazdZ1nXyMBFHC9Z+9gLXHUgF90vIpC5g5A6sNCU6LUH2XoqOkiKitEkCFaetLQJSnJAUJyK111OzLA5VVa89nLaI6ClSejWdEfHbq42GICcnyEkJHuhPEOtP0OpPEOtPEOtPUOtPEOtPUOuPqv5JYAvnV5dmOw7cdjfiVxdnWKiHh/IBjDmKsjoML6wtd4eAeXdiT2+tPKAWVAN2C+qs3UFo3kPZomE4GC2op3fbSCxlSB+mGkCbPbmqS7flzEa62ymDwg5wi/Jar2WQnkId4qyaHbflCzk3LQ+ueO3tBlhnrGpICazw0mJetE7n3G6qFuEcwYrrFjVGoTjOGYd62893+9Nct44RoKnuAeuR3+PqCL3mTSZoFQWiFApVBRAK4yiY13PHYDFX9m+xdK1+p3MgYPcaCoWqogmFcRxM9MCOTRhx9PrDfjcgum9trBj7kBnOu4/kbNIHBPkY0AQDgh8zes2DzNM5VpDbHrd5dG0ldA+1MEyaqN/mVji/e7tihVVNyVn63B7Mg+spjiUXOJjEtFoeJpyqyiAW6uOh4BwqVApVTwYtvQn8ALnEYP2j2FOs/TZrYBdxcLkswZ7d7pXIBqvwUB8PnWCg25rsWb/f+uSwIEp0tnow2SLavEe/+ReC9fppvf5fAAEGAL3vcDhRMAAA 
+ Blueprint details
+ Details
+ Tags
+ Logistics 2 layers Platform footprint Space unlocked FSB (full space belt) 
+ Catalog footprint Platform 
+ Height tier 2 layers 
+ Stage gate Space unlocked 
+ Throughput FSB (full space belt) 
+ Legacy milestone Endgame · island (seed) : Platform 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Layout_Normal_1 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ FSB Mgmt — Straight Crossing Belt (FSB Management — Straight Crossing) 1.0 
+ FSB Belt Mgmt 
+ SamEllis 416 104 
+ FSB Mgmt — Straight Crossing Mixed (FSB Management — Straight Crossing) 1.0 
+ FSB Mgmt Crossing 
+ makoV 408 102 
+ FSB Mgmt — Turn Crossing Pipe (FSB Management — Turn Crossing) 1.0 
+ FSB Pipe Mgmt 
+ QuadStack 376 94 
+ FSB Mgmt — Turn Crossing Belt (FSB Management — Turn Crossing) 1.0 
+ FSB Belt Mgmt 
+ beltWalker 392 98 
+ FSB Mgmt — Turn Crossing Mixed (FSB Management — Turn Crossing) 1.0 
+ FSB Mgmt Crossing 
+ NyxShaper 384 96 
+ Belt 1-2 Split Corner (FSB Management — Belt Splitters) 1.0 
+ Belt Split Corner 
+ NyxShaper 512 128 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

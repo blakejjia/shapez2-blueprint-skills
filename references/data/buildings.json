@@ -1,0 +1,5638 @@
+{
+ "meta": {
+  "gameVersion": "1.1.0-rc2 (blueprint V=1137, major 4)",
+  "source": "shapez2 2.1.1 gameFiles (V1122) + 1.1 translations + V1137 corpus inference for new displays/CCW rotator",
+  "rotation": "R is clockwise 0..3; Forward R=0 -> +X (East), 1 -> +Y (South), 2 -> -X (West), 3 -> -Y (North)",
+  "layer": "L is the vertical layer offset (0, 1, 2, ...); tile Z offsets inside multi-tile buildings add to L",
+  "omittedDefaults": "X=0, Y=0, L=0, R=0, absent C"
+ },
+ "variants": {
+  "BeltDefaultVariant": {
+   "title": "Conveyor Belt",
+   "description": "Transports Shapes.",
+   "category": "belts",
+   "internalVariants": [
+    "BeltDefaultForwardInternalVariant",
+    "BeltDefaultLeftInternalVariant",
+    "BeltDefaultLeftInternalVariantMirrored"
+   ]
+  },
+  "BeltFilterDefaultVariant": {
+   "title": "Belt Filter",
+   "description": "Filters shapes based on logical signals.",
+   "category": "belts",
+   "internalVariants": [
+    "BeltFilterDefaultInternalVariant",
+    "BeltFilterDefaultInternalVariantMirrored"
+   ]
+  },
+  "BeltPortReceiverVariant": {
+   "title": "Belt Catcher",
+   "description": "Catches shapes from Launchers.\n\n3D Pinball!",
+   "category": "belts",
+   "internalVariants": [
+    "BeltPortReceiverInternalVariant"
+   ]
+  },
+  "BeltPortSenderVariant": {
+   "title": "Belt Launcher",
+   "description": "Catapults Shapes over machines or between Platforms.\n\nWeeeeee!",
+   "category": "belts",
+   "internalVariants": [
+    "BeltPortSenderInternalVariant"
+   ]
+  },
+  "BeltReaderDefaultVariant": {
+   "title": "Belt Reader",
+   "description": "Detects and displays the Speed and Contents of a belt.",
+   "category": "belts",
+   "internalVariants": [
+    "BeltReaderDefaultInternalVariant",
+    "BeltReaderDefaultInternalVariantMirrored"
+   ]
+  },
+  "ButtonDefaultVariant": {
+   "title": "Toggle Button",
+   "description": "Toggle to output a logical signal.\n\nPress  while hovering a button to quickly toggle it.",
+   "category": "wires",
+   "internalVariants": [
+    "ButtonDefaultInternalVariant"
+   ]
+  },
+  "ConstantSignalDefaultVariant": {
+   "title": "Signal Producer",
+   "description": "Produces a predefined logical signal.",
+   "category": "wires",
+   "internalVariants": [
+    "ConstantSignalDefaultInternalVariant"
+   ]
+  },
+  "ControlledSignalReceiverVariant": {
+   "title": "Global Signal Receiver",
+   "description": "Receives logical signals globally from a controlled channel.",
+   "category": "wires",
+   "internalVariants": [
+    "ControlledSignalReceiverInternalVariant",
+    "ControlledSignalReceiverInternalVariantMirrored"
+   ]
+  },
+  "ControlledSignalTransmitterVariant": {
+   "title": "Global Signal Transmitter",
+   "description": "Sends logical signals globally on a controlled channel.",
+   "category": "wires",
+   "internalVariants": [
+    "ControlledSignalTransmitterInternalVariant",
+    "ControlledSignalTransmitterInternalVariantMirrored"
+   ]
+  },
+  "CrystalGeneratorDefaultVariant": {
+   "title": "Crystal Generator",
+   "description": "Fills Gaps and Pins of a shape with fluid, hardening it into Crystal.",
+   "category": "processing",
+   "internalVariants": [
+    "CrystalGeneratorDefaultInternalVariant",
+    "CrystalGeneratorDefaultInternalVariantMirrored"
+   ]
+  },
+  "CutterDefaultVariant": {
+   "title": "Cutter",
+   "description": "Separates the West Half and East Half of any shape.\n\nTwo for the price of one.",
+   "category": "processing",
+   "internalVariants": [
+    "CutterDefaultInternalVariant",
+    "CutterDefaultInternalVariantMirrored"
+   ]
+  },
+  "CutterHalfVariant": {
+   "title": "Half Destroyer",
+   "description": "Destroys the West Half of any shape.\n\nWhat a waste - If only there were a way to use both halves...",
+   "category": "processing",
+   "internalVariants": [
+    "CutterHalfInternalVariant"
+   ]
+  },
+  "Display2x2Variant": {
+   "title": "Display (2x2)",
+   "description": "Displays any logical signal.",
+   "category": "wires",
+   "internalVariants": [
+    "Display2x2InternalVariant",
+    "Display2x2InternalVariantMirrored"
+   ],
+   "note": "2x2 display (new in 1.1); normal variant extends north of origin, mirrored extends south. Footprint inferred from V1137 corpus.",
+   "patched": true
+  },
+  "Display3x3Variant": {
+   "title": "Display (3x3)",
+   "description": "Displays any logical signal.",
+   "category": "wires",
+   "internalVariants": [
+    "Display3x3InternalVariant",
+    "Display3x3InternalVariantMirrored"
+   ],
+   "note": "3x3 display (new in 1.1); normal variant extends north of origin, mirrored extends south. Footprint inferred from V1137 corpus.",
+   "patched": true
+  },
+  "DisplayDefaultVariant": {
+   "title": "Display (1x1)",
+   "description": "Displays any logical signal.",
+   "category": "wires",
+   "internalVariants": [
+    "DisplayDefaultInternalVariant"
+   ]
+  },
+  "ExtractorDefaultVariant": {
+   "title": "Mini-Miner",
+   "description": "Extracts shapes from extraction spots on Asteroid Miners.",
+   "category": "extraction",
+   "internalVariants": [
+    "ExtractorDefaultInternalVariant"
+   ]
+  },
+  "FluidPortReceiverVariant": {
+   "title": "Fluid Catcher",
+   "description": "Catches fluids from Fluid Launchers.",
+   "category": "pipes",
+   "internalVariants": [
+    "FluidPortReceiverInternalVariant"
+   ]
+  },
+  "FluidPortSenderVariant": {
+   "title": "Fluid Launcher",
+   "description": "Launches fluids over machines or between platforms.",
+   "category": "pipes",
+   "internalVariants": [
+    "FluidPortSenderInternalVariant"
+   ]
+  },
+  "FluidStorageDefaultVariant": {
+   "title": "Fluid Tank",
+   "description": "Stores excess fluid.",
+   "category": "pipes",
+   "internalVariants": [
+    "FluidStorageDefaultInternalVariant",
+    "FluidStorageDefaultInternalVariantMirrored"
+   ]
+  },
+  "HalvesSwapperDefaultVariant": {
+   "title": "Swapper",
+   "description": "Swaps the West Halves of two shapes.\n\nNobody fully understands this machine. But it works.",
+   "category": "processing",
+   "internalVariants": [
+    "HalvesSwapperDefaultInternalVariant"
+   ]
+  },
+  "LabelDefaultVariant": {
+   "title": "Label",
+   "description": "Displays a descriptive text.",
+   "category": "wires",
+   "internalVariants": [
+    "LabelDefaultInternalVariant"
+   ]
+  },
+  "Lift1LayerVariant": {
+   "title": "Belt Lift",
+   "description": "Transports shapes between Levels.",
+   "category": "belts",
+   "internalVariants": [
+    "Lift1DownBackwardInternalVariant",
+    "Lift1DownForwardInternalVariant",
+    "Lift1DownLeftInternalVariant",
+    "Lift1DownLeftInternalVariantMirrored",
+    "Lift1UpBackwardInternalVariant",
+    "Lift1UpForwardInternalVariant",
+    "Lift1UpLeftInternalVariant",
+    "Lift1UpLeftInternalVariantMirrored"
+   ]
+  },
+  "Lift2LayerVariant": {
+   "title": "Belt Lift",
+   "description": "Transports shapes between Levels.",
+   "category": "belts",
+   "internalVariants": [
+    "Lift2DownBackwardInternalVariant",
+    "Lift2DownForwardInternalVariant",
+    "Lift2DownLeftInternalVariant",
+    "Lift2DownLeftInternalVariantMirrored",
+    "Lift2UpBackwardInternalVariant",
+    "Lift2UpForwardInternalVariant",
+    "Lift2UpLeftInternalVariant",
+    "Lift2UpLeftInternalVariantMirrored"
+   ]
+  },
+  "LogicGateAndVariant": {
+   "title": "AND Gate",
+   "description": "Activates if Both inputs are on.",
+   "category": "wires",
+   "internalVariants": [
+    "LogicGateAndInternalVariant"
+   ]
+  },
+  "LogicGateCompareVariant": {
+   "title": "Comparison Gate",
+   "description": "Activates if both inputs match the configured Comparison.\n\nSupports multiple comparison operators.",
+   "category": "wires",
+   "internalVariants": [
+    "LogicGateCompareInternalVariant",
+    "LogicGateCompareInternalVariantMirrored"
+   ]
+  },
+  "LogicGateIfVariant": {
+   "title": "Transistor Gate",
+   "description": "Forwards the input signal if the Trigger Signal on the top is on.",
+   "category": "wires",
+   "internalVariants": [
+    "LogicGateIfInternalVariant",
+    "LogicGateIfInternalVariantMirrored"
+   ]
+  },
+  "LogicGateNotVariant": {
+   "title": "NOT Gate",
+   "description": "Activates if the input is off.",
+   "category": "wires",
+   "internalVariants": [
+    "LogicGateNotInternalVariant"
+   ]
+  },
+  "LogicGateOrVariant": {
+   "title": "OR Gate",
+   "description": "Activates if Either input is on.",
+   "category": "wires",
+   "internalVariants": [
+    "LogicGateOrInternalVariant"
+   ]
+  },
+  "LogicGateXOrVariant": {
+   "title": "XOR Gate",
+   "description": "Activates if exactly One input is on.",
+   "category": "wires",
+   "internalVariants": [
+    "LogicGateXOrInternalVariant"
+   ]
+  },
+  "Merger2To1Variant": {
+   "title": "Conveyor Belt",
+   "description": "Transports Shapes.",
+   "category": "belts",
+   "internalVariants": [
+    "Merger2To1LInternalVariant",
+    "Merger2To1LInternalVariantMirrored"
+   ]
+  },
+  "Merger3To1Variant": {
+   "title": "Conveyor Belt",
+   "description": "Transports Shapes.",
+   "category": "belts",
+   "internalVariants": [
+    "Merger3To1InternalVariant"
+   ]
+  },
+  "MergerTShapeVariant": {
+   "title": "Conveyor Belt",
+   "description": "Transports Shapes.",
+   "category": "belts",
+   "internalVariants": [
+    "MergerTShapeInternalVariant"
+   ]
+  },
+  "MixerDefaultVariant": {
+   "title": "Color Mixer",
+   "description": "Mixes two fluids.",
+   "category": "processing",
+   "internalVariants": [
+    "MixerDefaultInternalVariant",
+    "MixerDefaultInternalVariantMirrored"
+   ]
+  },
+  "PainterDefaultVariant": {
+   "title": "Painter",
+   "description": "Paints the Top Layer of a shape.",
+   "category": "processing",
+   "internalVariants": [
+    "PainterDefaultInternalVariant",
+    "PainterDefaultInternalVariantMirrored"
+   ]
+  },
+  "PinPusherDefaultVariant": {
+   "title": "Pin Pusher",
+   "description": "Pushes the shape up and creates a Support Pin below every non-empty quarter on the first layer.",
+   "category": "processing",
+   "internalVariants": [
+    "PinPusherDefaultInternalVariant"
+   ]
+  },
+  "Pipe1LayerVariant": {
+   "title": "Vertical Pipe",
+   "description": "Transports Fluids between Levels.",
+   "category": "pipes",
+   "internalVariants": [
+    "PipeUpBackwardInternalVariant",
+    "PipeUpForwardInternalVariant",
+    "PipeUpLeftInternalVariant",
+    "PipeUpLeftInternalVariantMirrored"
+   ]
+  },
+  "Pipe2LayerVariant": {
+   "title": "Vertical Pipe",
+   "description": "Transports Fluids between Levels.",
+   "category": "pipes",
+   "internalVariants": [
+    "Pipe2UpBackwardInternalVariant",
+    "Pipe2UpForwardInternalVariant",
+    "Pipe2UpLeftInternalVariant",
+    "Pipe2UpLeftInternalVariantMirrored"
+   ]
+  },
+  "PipeDefaultVariant": {
+   "title": "Pipe",
+   "description": "Transports Fluids instantly with infinite throughput.",
+   "category": "pipes",
+   "internalVariants": [
+    "PipeForwardInternalVariant",
+    "PipeLeftInternalVariant",
+    "PipeLeftInternalVariantMirrored",
+    "PipeLift",
+    "PipeLiftInverter",
+    "PipeUp",
+    "PipeJunctionInternalVariant",
+    "PipeCrossInternalVariant"
+   ]
+  },
+  "PipeGateDefaultVariant": {
+   "title": "Pipe Gate",
+   "description": "Gates fluid based on logical signals.",
+   "category": "pipes",
+   "internalVariants": [
+    "PipeGateDefaultInternalVariant",
+    "PipeGateDefaultInternalVariantMirrored"
+   ]
+  },
+  "PumpDefaultVariant": {
+   "title": "Mini Pump",
+   "description": "Extracts fluids.",
+   "category": "pipes",
+   "internalVariants": [
+    "PumpDefaultInternalVariant"
+   ]
+  },
+  "RotatorHalfVariant": {
+   "title": "180° Rotator",
+   "description": "Rotates shapes by 180°.",
+   "category": "processing",
+   "internalVariants": [
+    "RotatorHalfInternalVariant"
+   ]
+  },
+  "RotatorOneQuadCCWVariant": {
+   "title": "Reverse Rotator",
+   "description": "Rotates shapes counter-clockwise.",
+   "category": "processing",
+   "internalVariants": [
+    "RotatorOneQuadCCWInternalVariant"
+   ]
+  },
+  "RotatorOneQuadVariant": {
+   "title": "Rotator",
+   "description": "Rotates shapes clockwise.",
+   "category": "processing",
+   "internalVariants": [
+    "RotatorOneQuadInternalVariant"
+   ]
+  },
+  "SandboxFluidProducerDefaultVariant": {
+   "title": "Fluid Producer",
+   "description": "Produces an Infinite Amount of a given fluid.\n\nVORTEX.LTD safety protocols disabled.",
+   "category": "creative",
+   "internalVariants": [
+    "SandboxFluidProducerDefaultInternalVariant"
+   ]
+  },
+  "SandboxItemProducerDefaultVariant": {
+   "title": "Item Producer",
+   "description": "Produces an Infinite Amount of a given shape.\n\nVORTEX.LTD safety protocols disabled.",
+   "category": "creative",
+   "internalVariants": [
+    "SandboxItemProducerDefaultInternalVariant"
+   ]
+  },
+  "Splitter1To2Variant": {
+   "title": "Conveyor Belt",
+   "description": "Transports Shapes.",
+   "category": "belts",
+   "internalVariants": [
+    "Splitter1To2LInternalVariant",
+    "Splitter1To2LInternalVariantMirrored"
+   ]
+  },
+  "Splitter1To3Variant": {
+   "title": "Conveyor Belt",
+   "description": "Transports Shapes.",
+   "category": "belts",
+   "internalVariants": [
+    "Splitter1To3InternalVariant"
+   ]
+  },
+  "SplitterOverflowVariant": {
+   "title": "Overflow Splitter",
+   "description": "Splits a belt, preferring the Forward direction whenever possible.",
+   "category": "belts",
+   "internalVariants": [
+    "SplitterOverflowLInternalVariant",
+    "SplitterOverflowLInternalVariantMirrored"
+   ]
+  },
+  "SplitterTShapeVariant": {
+   "title": "Conveyor Belt",
+   "description": "Transports Shapes.",
+   "category": "belts",
+   "internalVariants": [
+    "SplitterTShapeInternalVariant"
+   ]
+  },
+  "StackerDefaultVariant": {
+   "title": "Bent Stacker",
+   "description": "A faster version of the Stacker that outputs to the Side.",
+   "category": "processing",
+   "internalVariants": [
+    "StackerDefaultInternalVariant",
+    "StackerDefaultInternalVariantMirrored"
+   ]
+  },
+  "StackerStraightVariant": {
+   "title": "Stacker",
+   "description": "Stacks the top shape on the bottom shape.",
+   "category": "processing",
+   "internalVariants": [
+    "StackerStraightInternalVariant"
+   ]
+  },
+  "TrashDefaultVariant": {
+   "title": "Trash",
+   "description": "Destroys shapes. Also works as decoration.",
+   "category": "processing",
+   "internalVariants": [
+    "TrashDefaultInternalVariant"
+   ]
+  },
+  "VirtualAnalyzerDefaultVariant": {
+   "title": "Shape Analyzer",
+   "description": "Outputs the Shape Type and Color of the North-East first layer quarter.",
+   "category": "simulated",
+   "internalVariants": [
+    "VirtualAnalyzerDefaultInternalVariant",
+    "VirtualAnalyzerDefaultInternalVariantMirrored"
+   ]
+  },
+  "VirtualCrystalGeneratorDefaultVariant": {
+   "title": "Simulated Crystal Generator",
+   "description": "Simulates Crystallizing a shape.",
+   "category": "simulated",
+   "internalVariants": [
+    "VirtualCrystalGeneratorDefaultInternalVariant",
+    "VirtualCrystalGeneratorDefaultInternalVariantMirrored"
+   ]
+  },
+  "VirtualHalfCutterDefaultVariant": {
+   "title": "Simulated Half Destroyer",
+   "description": "Simulates Destroying the West Half of a shape.",
+   "category": "simulated",
+   "internalVariants": [
+    "VirtualHalfCutterDefaultInternalVariant"
+   ]
+  },
+  "VirtualHalvesSwapperDefaultVariant": {
+   "title": "Simulated Swapper",
+   "description": "Simulates swapping the West Halves of two shapes.",
+   "category": "simulated",
+   "internalVariants": [
+    "VirtualHalvesSwapperDefaultInternalVariant"
+   ]
+  },
+  "VirtualPainterDefaultVariant": {
+   "title": "Simulated Painter",
+   "description": "Simulates Painting the Top Layer of a shape.",
+   "category": "simulated",
+   "internalVariants": [
+    "VirtualPainterDefaultInternalVariant",
+    "VirtualPainterDefaultInternalVariantMirrored"
+   ]
+  },
+  "VirtualPinPusherDefaultVariant": {
+   "title": "Simulated Pin Pusher",
+   "description": "Simulates Pushing a shape up and creating a Support Pin below every non-empty quarter on the first layer.",
+   "category": "simulated",
+   "internalVariants": [
+    "VirtualPinPusherDefaultInternalVariant"
+   ]
+  },
+  "VirtualRotatorCCWVariant": {
+   "title": "Simulated Reverse Rotator",
+   "description": "Simulates Rotating a shape counter-clockwise.",
+   "category": "simulated",
+   "internalVariants": [
+    "VirtualRotatorCCWInternalVariant"
+   ],
+   "note": "Simulated Reverse Rotator (CCW), new in 1.1; 1x1 tile. ID seen in V1137 corpus.",
+   "patched": true
+  },
+  "VirtualRotatorDefaultVariant": {
+   "title": "Simulated Rotator",
+   "description": "Simulates Rotating a shape clockwise.",
+   "category": "simulated",
+   "internalVariants": [
+    "VirtualRotatorDefaultInternalVariant"
+   ]
+  },
+  "VirtualStackerDefaultVariant": {
+   "title": "Simulated Stacker",
+   "description": "Simulates Stacking a shape on top of another.",
+   "category": "simulated",
+   "internalVariants": [
+    "VirtualStackerDefaultInternalVariant",
+    "VirtualStackerDefaultInternalVariantMirrored"
+   ]
+  },
+  "VirtualUnstackerDefaultVariant": {
+   "title": "Simulated Unstacker",
+   "description": "Simulates Separating the Top Layer of a shape.\n\nDoes not break crystals.",
+   "category": "simulated",
+   "internalVariants": [
+    "VirtualUnstackerDefaultInternalVariant",
+    "VirtualUnstackerDefaultInternalVariantMirrored"
+   ]
+  },
+  "WireBridgeVariant": {
+   "title": "Wire Bridge",
+   "description": "Crosses two wires without them intersecting.",
+   "category": "wires",
+   "internalVariants": [
+    "WireDefaultBridgeInternalVariant"
+   ]
+  },
+  "WireDefaultVariant": {
+   "title": "Wire",
+   "description": "Transmits logical Signals.\n\nUnlimited range.",
+   "category": "wires",
+   "internalVariants": [
+    "WireDefaultForwardInternalVariant",
+    "WireDefaultLeftInternalVariant",
+    "WireDefaultLeftInternalVariantMirrored",
+    "WireDefaultJunctionInternalVariant",
+    "WireDefaultCrossInternalVariant",
+    "WireDefault1UpBackwardInternalVariant",
+    "WireDefault1UpForwardInternalVariant",
+    "WireDefault1UpLeftInternalVariant",
+    "WireDefault1UpLeftInternalVariantMirrored",
+    "WireDefault2UpBackwardInternalVariant",
+    "WireDefault2UpForwardInternalVariant",
+    "WireDefault2UpLeftInternalVariant",
+    "WireDefault2UpLeftInternalVariantMirrored"
+   ]
+  },
+  "WireGlobalTransmitterReceiverVariant": {
+   "title": "Operator Signal Receiver",
+   "description": "Receives operator signals.",
+   "category": "wires",
+   "internalVariants": [
+    "WireGlobalTransmitterReceiverInternalVariant"
+   ]
+  },
+  "WireTransmitterReceiverVariant": {
+   "title": "Wireless Receiver",
+   "description": "Transmits logical Signals between platforms.",
+   "category": "wires",
+   "internalVariants": [
+    "WireTransmitterReceiverInternalVariant"
+   ]
+  },
+  "WireTransmitterSenderVariant": {
+   "title": "Wireless Sender",
+   "description": "Transmits logical Signals between platforms.",
+   "category": "wires",
+   "internalVariants": [
+    "WireTransmitterSenderInternalVariant"
+   ]
+  }
+ },
+ "internalVariants": {
+  "BeltDefaultForwardInternalVariant": {
+   "variant": "BeltDefaultVariant",
+   "title": "Conveyor Belt",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": null
+   },
+   "note": "R=0 points East (+X), R=1 South (+Y), R=2 West (-X), R=3 North (-Y)."
+  },
+  "BeltDefaultLeftInternalVariant": {
+   "variant": "BeltDefaultVariant",
+   "title": "Conveyor Belt",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 3
+     }
+    ],
+    "mirroredId": "BeltDefaultLeftInternalVariantMirrored"
+   },
+   "note": "Curved belt, input from West (dir 2), output North (dir 3) at R=0 (turns left)."
+  },
+  "BeltDefaultLeftInternalVariantMirrored": {
+   "variant": "BeltDefaultVariant",
+   "title": "Conveyor Belt",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 1
+     }
+    ],
+    "mirroredId": "BeltDefaultLeftInternalVariant"
+   },
+   "note": "Curved belt, input from West (dir 2), output South (dir 1) at R=0 (turns right)."
+  },
+  "BeltFilterDefaultInternalVariant": {
+   "variant": "BeltFilterDefaultVariant",
+   "title": "Belt Filter",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 3
+     }
+    ],
+    "mirroredId": "BeltFilterDefaultInternalVariantMirrored"
+   },
+   "note": ""
+  },
+  "BeltFilterDefaultInternalVariantMirrored": {
+   "variant": "BeltFilterDefaultVariant",
+   "title": "Belt Filter",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 1
+     }
+    ],
+    "mirroredId": "BeltFilterDefaultInternalVariant"
+   },
+   "note": ""
+  },
+  "BeltPortReceiverInternalVariant": {
+   "variant": "BeltPortReceiverVariant",
+   "title": "Belt Catcher",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": null
+   },
+   "note": "Belt Catcher: receives belt items from space belts."
+  },
+  "BeltPortSenderInternalVariant": {
+   "variant": "BeltPortSenderVariant",
+   "title": "Belt Launcher",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": "Belt Launcher: sends belt items to space belts (place on a notch edge)."
+  },
+  "BeltReaderDefaultInternalVariant": {
+   "variant": "BeltReaderDefaultVariant",
+   "title": "Belt Reader",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": "BeltReaderDefaultInternalVariantMirrored"
+   },
+   "note": ""
+  },
+  "BeltReaderDefaultInternalVariantMirrored": {
+   "variant": "BeltReaderDefaultVariant",
+   "title": "Belt Reader",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": "BeltReaderDefaultInternalVariant"
+   },
+   "note": ""
+  },
+  "ButtonDefaultInternalVariant": {
+   "variant": "ButtonDefaultVariant",
+   "title": "Toggle Button",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": "C = 00 off / 01 on."
+  },
+  "ConstantSignalDefaultInternalVariant": {
+   "variant": "ConstantSignalDefaultVariant",
+   "title": "Signal Producer",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": "C = signal type byte (+ payload); see references/format.md. Default = null (01)."
+  },
+  "ControlledSignalReceiverInternalVariant": {
+   "variant": "ControlledSignalReceiverVariant",
+   "title": "Global Signal Receiver",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     -1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     -1,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     -1,
+     0
+    ],
+    [
+     -1,
+     -1,
+     0
+    ],
+    [
+     1,
+     -1,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     -1,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     -1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     -1,
+     1
+    ],
+    [
+     -1,
+     -1,
+     1
+    ],
+    [
+     1,
+     -1,
+     1
+    ],
+    [
+     0,
+     0,
+     2
+    ],
+    [
+     -1,
+     0,
+     2
+    ],
+    [
+     1,
+     0,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     -1,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     0,
+     -1,
+     2
+    ],
+    [
+     -1,
+     -1,
+     2
+    ],
+    [
+     1,
+     -1,
+     2
+    ]
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "ports": null,
+   "note": "Global Signal Receiver: C = 00 00 00 02 (omit for default)."
+  },
+  "ControlledSignalReceiverInternalVariantMirrored": {
+   "variant": "ControlledSignalReceiverVariant",
+   "title": "Global Signal Receiver",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     -1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     -1,
+     0
+    ],
+    [
+     -1,
+     -1,
+     0
+    ],
+    [
+     1,
+     -1,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     -1,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     -1,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     -1,
+     1
+    ],
+    [
+     -1,
+     -1,
+     1
+    ],
+    [
+     1,
+     -1,
+     1
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     -1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     2
+    ],
+    [
+     -1,
+     0,
+     2
+    ],
+    [
+     1,
+     0,
+     2
+    ],
+    [
+     0,
+     -1,
+     2
+    ],
+    [
+     -1,
+     -1,
+     2
+    ],
+    [
+     1,
+     -1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     -1,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     2
+    ]
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "ports": null,
+   "note": "Global Signal Receiver mirrored: C = 00 00 00 02 (omit for default)."
+  },
+  "ControlledSignalTransmitterInternalVariant": {
+   "variant": "ControlledSignalTransmitterVariant",
+   "title": "Global Signal Transmitter",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     -1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     -1,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     -1,
+     0
+    ],
+    [
+     -1,
+     -1,
+     0
+    ],
+    [
+     1,
+     -1,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     -1,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     -1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     -1,
+     1
+    ],
+    [
+     -1,
+     -1,
+     1
+    ],
+    [
+     1,
+     -1,
+     1
+    ],
+    [
+     0,
+     0,
+     2
+    ],
+    [
+     -1,
+     0,
+     2
+    ],
+    [
+     1,
+     0,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     -1,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     0,
+     -1,
+     2
+    ],
+    [
+     -1,
+     -1,
+     2
+    ],
+    [
+     1,
+     -1,
+     2
+    ]
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "ports": null,
+   "note": "Global Signal Transmitter (sender); no C needed."
+  },
+  "ControlledSignalTransmitterInternalVariantMirrored": {
+   "variant": "ControlledSignalTransmitterVariant",
+   "title": "Global Signal Transmitter",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     -1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     -1,
+     0
+    ],
+    [
+     -1,
+     -1,
+     0
+    ],
+    [
+     1,
+     -1,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     -1,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     -1,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     -1,
+     1
+    ],
+    [
+     -1,
+     -1,
+     1
+    ],
+    [
+     1,
+     -1,
+     1
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     -1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     2
+    ],
+    [
+     -1,
+     0,
+     2
+    ],
+    [
+     1,
+     0,
+     2
+    ],
+    [
+     0,
+     -1,
+     2
+    ],
+    [
+     -1,
+     -1,
+     2
+    ],
+    [
+     1,
+     -1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     -1,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     2
+    ]
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "ports": null,
+   "note": "Global Signal Transmitter mirrored."
+  },
+  "CrystalGeneratorDefaultInternalVariant": {
+   "variant": "CrystalGeneratorDefaultVariant",
+   "title": "Crystal Generator",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    2,
+    2
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": "CrystalGeneratorDefaultInternalVariantMirrored"
+   },
+   "note": "Grows crystals on shapes (2 tiles)."
+  },
+  "CrystalGeneratorDefaultInternalVariantMirrored": {
+   "variant": "CrystalGeneratorDefaultVariant",
+   "title": "Crystal Generator",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     -1,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    2,
+    2
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": "CrystalGeneratorDefaultInternalVariant"
+   },
+   "note": ""
+  },
+  "CutterDefaultInternalVariant": {
+   "variant": "CutterDefaultVariant",
+   "title": "Cutter",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     -1,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       -1,
+       0
+      ],
+      "dir": 0
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": "CutterDefaultInternalVariantMirrored"
+   },
+   "note": ""
+  },
+  "CutterDefaultInternalVariantMirrored": {
+   "variant": "CutterDefaultVariant",
+   "title": "Cutter",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       1,
+       0
+      ],
+      "dir": 0
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": "CutterDefaultInternalVariant"
+   },
+   "note": ""
+  },
+  "CutterHalfInternalVariant": {
+   "variant": "CutterHalfVariant",
+   "title": "Half Destroyer",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "Display2x2InternalVariant": {
+   "variant": "Display2x2Variant",
+   "title": "Display (2x2)",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     -1,
+     0
+    ],
+    [
+     1,
+     -1,
+     0
+    ]
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "ports": null,
+   "note": "2x2 display (new in 1.1); normal variant extends north of origin, mirrored extends south. Footprint inferred from V1137 corpus.",
+   "patched": true
+  },
+  "Display2x2InternalVariantMirrored": {
+   "variant": "Display2x2Variant",
+   "title": "Display (2x2)",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     0
+    ]
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "ports": null,
+   "note": "2x2 display (new in 1.1); normal variant extends north of origin, mirrored extends south. Footprint inferred from V1137 corpus.",
+   "patched": true
+  },
+  "Display3x3InternalVariant": {
+   "variant": "Display3x3Variant",
+   "title": "Display (3x3)",
+   "tiles": [
+    [
+     0,
+     -2,
+     0
+    ],
+    [
+     0,
+     -1,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     -2,
+     0
+    ],
+    [
+     1,
+     -1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     -2,
+     0
+    ],
+    [
+     2,
+     -1,
+     0
+    ],
+    [
+     2,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    3,
+    3,
+    1
+   ],
+   "ports": null,
+   "note": "3x3 display (new in 1.1); normal variant extends north of origin, mirrored extends south. Footprint inferred from V1137 corpus.",
+   "patched": true
+  },
+  "Display3x3InternalVariantMirrored": {
+   "variant": "Display3x3Variant",
+   "title": "Display (3x3)",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     2,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     2,
+     0
+    ],
+    [
+     2,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     0
+    ],
+    [
+     2,
+     2,
+     0
+    ]
+   ],
+   "size": [
+    3,
+    3,
+    1
+   ],
+   "ports": null,
+   "note": "3x3 display (new in 1.1); normal variant extends north of origin, mirrored extends south. Footprint inferred from V1137 corpus.",
+   "patched": true
+  },
+  "DisplayDefaultInternalVariant": {
+   "variant": "DisplayDefaultVariant",
+   "title": "Display (1x1)",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "ExtractorDefaultInternalVariant": {
+   "variant": "ExtractorDefaultVariant",
+   "title": "Mini-Miner",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": null
+   },
+   "note": "Shape miner/extractor for a resource island."
+  },
+  "FluidPortReceiverInternalVariant": {
+   "variant": "FluidPortReceiverVariant",
+   "title": "Fluid Catcher",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": "Fluid Catcher."
+  },
+  "FluidPortSenderInternalVariant": {
+   "variant": "FluidPortSenderVariant",
+   "title": "Fluid Launcher",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": "Fluid Launcher."
+  },
+  "FluidStorageDefaultInternalVariant": {
+   "variant": "FluidStorageDefaultVariant",
+   "title": "Fluid Tank",
+   "tiles": [
+    [
+     -1,
+     0,
+     0
+    ],
+    [
+     -1,
+     -1,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     -1,
+     0
+    ]
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "FluidStorageDefaultInternalVariantMirrored"
+   },
+   "note": ""
+  },
+  "FluidStorageDefaultInternalVariantMirrored": {
+   "variant": "FluidStorageDefaultVariant",
+   "title": "Fluid Tank",
+   "tiles": [
+    [
+     -1,
+     0,
+     0
+    ],
+    [
+     -1,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "FluidStorageDefaultInternalVariant"
+   },
+   "note": ""
+  },
+  "HalvesSwapperDefaultInternalVariant": {
+   "variant": "HalvesSwapperDefaultVariant",
+   "title": "Swapper",
+   "tiles": [
+    [
+     0,
+     -1,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     },
+     {
+      "pos": [
+       0,
+       -1,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     },
+     {
+      "pos": [
+       0,
+       -1,
+       0
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": null
+   },
+   "note": "Swapper: swaps two opposing quadrants/halves."
+  },
+  "LabelDefaultInternalVariant": {
+   "variant": "LabelDefaultVariant",
+   "title": "Label",
+   "tiles": [
+    [
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     -2,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    5,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": "C = int16 LE length + UTF-8 text (empty text = 00 00). Default text 'Label'."
+  },
+  "Lift1DownBackwardInternalVariant": {
+   "variant": "Lift1LayerVariant",
+   "title": "Belt Lift",
+   "tiles": [
+    [
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       -1
+      ],
+      "dir": 2
+     }
+    ],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "Lift1DownForwardInternalVariant": {
+   "variant": "Lift1LayerVariant",
+   "title": "Belt Lift",
+   "tiles": [
+    [
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       -1
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "Lift1DownLeftInternalVariant": {
+   "variant": "Lift1LayerVariant",
+   "title": "Belt Lift",
+   "tiles": [
+    [
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       -1
+      ],
+      "dir": 3
+     }
+    ],
+    "mirroredId": "Lift1DownLeftInternalVariantMirrored"
+   },
+   "note": ""
+  },
+  "Lift1DownLeftInternalVariantMirrored": {
+   "variant": "Lift1LayerVariant",
+   "title": "Belt Lift",
+   "tiles": [
+    [
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       -1
+      ],
+      "dir": 1
+     }
+    ],
+    "mirroredId": "Lift1DownLeftInternalVariant"
+   },
+   "note": ""
+  },
+  "Lift1UpBackwardInternalVariant": {
+   "variant": "Lift1LayerVariant",
+   "title": "Belt Lift",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       1
+      ],
+      "dir": 2
+     }
+    ],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "Lift1UpForwardInternalVariant": {
+   "variant": "Lift1LayerVariant",
+   "title": "Belt Lift",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       1
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "Lift1UpLeftInternalVariant": {
+   "variant": "Lift1LayerVariant",
+   "title": "Belt Lift",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       1
+      ],
+      "dir": 3
+     }
+    ],
+    "mirroredId": "Lift1UpLeftInternalVariantMirrored"
+   },
+   "note": ""
+  },
+  "Lift1UpLeftInternalVariantMirrored": {
+   "variant": "Lift1LayerVariant",
+   "title": "Belt Lift",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       1
+      ],
+      "dir": 1
+     }
+    ],
+    "mirroredId": "Lift1UpLeftInternalVariant"
+   },
+   "note": ""
+  },
+  "Lift2DownBackwardInternalVariant": {
+   "variant": "Lift2LayerVariant",
+   "title": "Belt Lift",
+   "tiles": [
+    [
+     0,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       -2
+      ],
+      "dir": 2
+     }
+    ],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "Lift2DownForwardInternalVariant": {
+   "variant": "Lift2LayerVariant",
+   "title": "Belt Lift",
+   "tiles": [
+    [
+     0,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       -2
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "Lift2DownLeftInternalVariant": {
+   "variant": "Lift2LayerVariant",
+   "title": "Belt Lift",
+   "tiles": [
+    [
+     0,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       -2
+      ],
+      "dir": 3
+     }
+    ],
+    "mirroredId": "Lift2DownLeftInternalVariantMirrored"
+   },
+   "note": ""
+  },
+  "Lift2DownLeftInternalVariantMirrored": {
+   "variant": "Lift2LayerVariant",
+   "title": "Belt Lift",
+   "tiles": [
+    [
+     0,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       -2
+      ],
+      "dir": 1
+     }
+    ],
+    "mirroredId": "Lift2DownLeftInternalVariant"
+   },
+   "note": ""
+  },
+  "Lift2UpBackwardInternalVariant": {
+   "variant": "Lift2LayerVariant",
+   "title": "Belt Lift",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     2
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       2
+      ],
+      "dir": 2
+     }
+    ],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "Lift2UpForwardInternalVariant": {
+   "variant": "Lift2LayerVariant",
+   "title": "Belt Lift",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     2
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       2
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "Lift2UpLeftInternalVariant": {
+   "variant": "Lift2LayerVariant",
+   "title": "Belt Lift",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     2
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       2
+      ],
+      "dir": 3
+     }
+    ],
+    "mirroredId": "Lift2UpLeftInternalVariantMirrored"
+   },
+   "note": ""
+  },
+  "Lift2UpLeftInternalVariantMirrored": {
+   "variant": "Lift2LayerVariant",
+   "title": "Belt Lift",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     2
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       2
+      ],
+      "dir": 1
+     }
+    ],
+    "mirroredId": "Lift2UpLeftInternalVariant"
+   },
+   "note": ""
+  },
+  "LogicGateAndInternalVariant": {
+   "variant": "LogicGateAndVariant",
+   "title": "AND Gate",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "LogicGateCompareInternalVariant": {
+   "variant": "LogicGateCompareVariant",
+   "title": "Comparison Gate",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": "C = one byte mode 1 Equal, 2 >=, 3 >, 4 <, 5 <=, 6 !=."
+  },
+  "LogicGateCompareInternalVariantMirrored": {
+   "variant": "LogicGateCompareVariant",
+   "title": "Comparison Gate",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": null,
+   "note": "C = one byte mode 1 Equal, 2 >=, 3 >, 4 <, 5 <=, 6 !=."
+  },
+  "LogicGateIfInternalVariant": {
+   "variant": "LogicGateIfVariant",
+   "title": "Transistor Gate",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "LogicGateIfInternalVariantMirrored"
+   },
+   "note": ""
+  },
+  "LogicGateIfInternalVariantMirrored": {
+   "variant": "LogicGateIfVariant",
+   "title": "Transistor Gate",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "LogicGateIfInternalVariant"
+   },
+   "note": ""
+  },
+  "LogicGateNotInternalVariant": {
+   "variant": "LogicGateNotVariant",
+   "title": "NOT Gate",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "LogicGateOrInternalVariant": {
+   "variant": "LogicGateOrVariant",
+   "title": "OR Gate",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "LogicGateXOrInternalVariant": {
+   "variant": "LogicGateXOrVariant",
+   "title": "XOR Gate",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "Merger2To1LInternalVariant": {
+   "variant": "Merger2To1Variant",
+   "title": "Conveyor Belt",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 3
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": "Merger2To1LInternalVariantMirrored"
+   },
+   "note": "2-to-1 merger; R=0 output East, inputs West + side."
+  },
+  "Merger2To1LInternalVariantMirrored": {
+   "variant": "Merger2To1Variant",
+   "title": "Conveyor Belt",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 1
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": "Merger2To1LInternalVariant"
+   },
+   "note": "Mirrored 2-to-1 merger."
+  },
+  "Merger3To1InternalVariant": {
+   "variant": "Merger3To1Variant",
+   "title": "Conveyor Belt",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 3
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 1
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "MergerTShapeInternalVariant": {
+   "variant": "MergerTShapeVariant",
+   "title": "Conveyor Belt",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 1
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 3
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "MixerDefaultInternalVariant": {
+   "variant": "MixerDefaultVariant",
+   "title": "Color Mixer",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     -1,
+     0
+    ],
+    [
+     1,
+     -1,
+     0
+    ]
+   ],
+   "size": [
+    3,
+    2,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "MixerDefaultInternalVariantMirrored"
+   },
+   "note": "3x2 fluid mixer (mixes two colors + fluid)."
+  },
+  "MixerDefaultInternalVariantMirrored": {
+   "variant": "MixerDefaultVariant",
+   "title": "Color Mixer",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     0
+    ]
+   ],
+   "size": [
+    3,
+    2,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "MixerDefaultInternalVariant"
+   },
+   "note": ""
+  },
+  "PainterDefaultInternalVariant": {
+   "variant": "PainterDefaultVariant",
+   "title": "Painter",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": "PainterDefaultInternalVariantMirrored"
+   },
+   "note": "3x2 footprint, 2 tiles (origin + south). Needs shape belt + fluid pipe + color."
+  },
+  "PainterDefaultInternalVariantMirrored": {
+   "variant": "PainterDefaultVariant",
+   "title": "Painter",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     -1,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": "PainterDefaultInternalVariant"
+   },
+   "note": "Mirrored painter footprint extends north instead of south."
+  },
+  "PinPusherDefaultInternalVariant": {
+   "variant": "PinPusherDefaultVariant",
+   "title": "Pin Pusher",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": null
+   },
+   "note": "Pushes a pin into the shape."
+  },
+  "PipeUpBackwardInternalVariant": {
+   "variant": "Pipe1LayerVariant",
+   "title": "Vertical Pipe",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "PipeUpForwardInternalVariant": {
+   "variant": "Pipe1LayerVariant",
+   "title": "Vertical Pipe",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "PipeUpLeftInternalVariant": {
+   "variant": "Pipe1LayerVariant",
+   "title": "Vertical Pipe",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "PipeUpLeftInternalVariantMirrored"
+   },
+   "note": ""
+  },
+  "PipeUpLeftInternalVariantMirrored": {
+   "variant": "Pipe1LayerVariant",
+   "title": "Vertical Pipe",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "PipeUpLeftInternalVariant"
+   },
+   "note": ""
+  },
+  "Pipe2UpBackwardInternalVariant": {
+   "variant": "Pipe2LayerVariant",
+   "title": "Vertical Pipe",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     2
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "Pipe2UpForwardInternalVariant": {
+   "variant": "Pipe2LayerVariant",
+   "title": "Vertical Pipe",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     2
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "Pipe2UpLeftInternalVariant": {
+   "variant": "Pipe2LayerVariant",
+   "title": "Vertical Pipe",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     2
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "Pipe2UpLeftInternalVariantMirrored"
+   },
+   "note": ""
+  },
+  "Pipe2UpLeftInternalVariantMirrored": {
+   "variant": "Pipe2LayerVariant",
+   "title": "Vertical Pipe",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     2
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "Pipe2UpLeftInternalVariant"
+   },
+   "note": ""
+  },
+  "PipeForwardInternalVariant": {
+   "variant": "PipeDefaultVariant",
+   "title": "Pipe",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": "Pipe straight; R=0 East."
+  },
+  "PipeLeftInternalVariant": {
+   "variant": "PipeDefaultVariant",
+   "title": "Pipe",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "PipeLeftInternalVariantMirrored"
+   },
+   "note": "Pipe turn left."
+  },
+  "PipeLeftInternalVariantMirrored": {
+   "variant": "PipeDefaultVariant",
+   "title": "Pipe",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "PipeLeftInternalVariant"
+   },
+   "note": "Pipe turn right."
+  },
+  "PipeLift": {
+   "variant": "PipeDefaultVariant",
+   "title": "Pipe",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": null,
+   "note": ""
+  },
+  "PipeLiftInverter": {
+   "variant": "PipeDefaultVariant",
+   "title": "Pipe",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": null,
+   "note": ""
+  },
+  "PipeUp": {
+   "variant": "PipeDefaultVariant",
+   "title": "Pipe",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": null,
+   "note": ""
+  },
+  "PipeJunctionInternalVariant": {
+   "variant": "PipeDefaultVariant",
+   "title": "Pipe",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "PipeCrossInternalVariant": {
+   "variant": "PipeDefaultVariant",
+   "title": "Pipe",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "PipeGateDefaultInternalVariant": {
+   "variant": "PipeGateDefaultVariant",
+   "title": "Pipe Gate",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": null,
+   "note": ""
+  },
+  "PipeGateDefaultInternalVariantMirrored": {
+   "variant": "PipeGateDefaultVariant",
+   "title": "Pipe Gate",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": null,
+   "note": ""
+  },
+  "PumpDefaultInternalVariant": {
+   "variant": "PumpDefaultVariant",
+   "title": "Mini Pump",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "RotatorHalfInternalVariant": {
+   "variant": "RotatorHalfVariant",
+   "title": "180° Rotator",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": null
+   },
+   "note": "180 deg rotator."
+  },
+  "RotatorOneQuadCCWInternalVariant": {
+   "variant": "RotatorOneQuadCCWVariant",
+   "title": "Reverse Rotator",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": null
+   },
+   "note": "Rotates each shape quadrant 90 deg CCW."
+  },
+  "RotatorOneQuadInternalVariant": {
+   "variant": "RotatorOneQuadVariant",
+   "title": "Rotator",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": null
+   },
+   "note": "Rotates each shape quadrant 90 deg CW."
+  },
+  "SandboxFluidProducerDefaultInternalVariant": {
+   "variant": "SandboxFluidProducerDefaultVariant",
+   "title": "Fluid Producer",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": "C = 00 empty, or 01 + color code char."
+  },
+  "SandboxItemProducerDefaultInternalVariant": {
+   "variant": "SandboxItemProducerDefaultVariant",
+   "title": "Item Producer",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": null
+   },
+   "note": "C = 00 empty, or 01 01 + int16 len + shape code."
+  },
+  "Splitter1To2LInternalVariant": {
+   "variant": "Splitter1To2Variant",
+   "title": "Conveyor Belt",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 3
+     }
+    ],
+    "mirroredId": "Splitter1To2LInternalVariantMirrored"
+   },
+   "note": "1-to-2 splitter (left curve side), layer-aware. R=0 takes input from West and outputs East + side branch."
+  },
+  "Splitter1To2LInternalVariantMirrored": {
+   "variant": "Splitter1To2Variant",
+   "title": "Conveyor Belt",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 1
+     }
+    ],
+    "mirroredId": "Splitter1To2LInternalVariant"
+   },
+   "note": "Mirrored 1-to-2 splitter."
+  },
+  "Splitter1To3InternalVariant": {
+   "variant": "Splitter1To3Variant",
+   "title": "Conveyor Belt",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 3
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 1
+     }
+    ],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "SplitterOverflowLInternalVariant": {
+   "variant": "SplitterOverflowVariant",
+   "title": "Overflow Splitter",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": null,
+   "note": ""
+  },
+  "SplitterOverflowLInternalVariantMirrored": {
+   "variant": "SplitterOverflowVariant",
+   "title": "Overflow Splitter",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": null,
+   "note": ""
+  },
+  "SplitterTShapeInternalVariant": {
+   "variant": "SplitterTShapeVariant",
+   "title": "Conveyor Belt",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 3
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 1
+     }
+    ],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "StackerDefaultInternalVariant": {
+   "variant": "StackerDefaultVariant",
+   "title": "Bent Stacker",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     },
+     {
+      "pos": [
+       0,
+       0,
+       1
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 3
+     }
+    ],
+    "mirroredId": "StackerDefaultInternalVariantMirrored"
+   },
+   "note": "Bent stacker (outputs to the side)."
+  },
+  "StackerDefaultInternalVariantMirrored": {
+   "variant": "StackerDefaultVariant",
+   "title": "Bent Stacker",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     },
+     {
+      "pos": [
+       0,
+       0,
+       1
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 1
+     }
+    ],
+    "mirroredId": "StackerDefaultInternalVariant"
+   },
+   "note": ""
+  },
+  "StackerStraightInternalVariant": {
+   "variant": "StackerStraightVariant",
+   "title": "Stacker",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     },
+     {
+      "pos": [
+       0,
+       0,
+       1
+      ],
+      "dir": 2
+     }
+    ],
+    "beltOutputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     }
+    ],
+    "mirroredId": null
+   },
+   "note": "Stacker with straight output."
+  },
+  "TrashDefaultInternalVariant": {
+   "variant": "TrashDefaultVariant",
+   "title": "Trash",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 0
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 1
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 2
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "dir": 3
+     }
+    ],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": "Trash: deletes shapes/fluids."
+  },
+  "VirtualAnalyzerDefaultInternalVariant": {
+   "variant": "VirtualAnalyzerDefaultVariant",
+   "title": "Shape Analyzer",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "VirtualAnalyzerDefaultInternalVariantMirrored"
+   },
+   "note": ""
+  },
+  "VirtualAnalyzerDefaultInternalVariantMirrored": {
+   "variant": "VirtualAnalyzerDefaultVariant",
+   "title": "Shape Analyzer",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "VirtualAnalyzerDefaultInternalVariant"
+   },
+   "note": ""
+  },
+  "VirtualCrystalGeneratorDefaultInternalVariant": {
+   "variant": "VirtualCrystalGeneratorDefaultVariant",
+   "title": "Simulated Crystal Generator",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "VirtualCrystalGeneratorDefaultInternalVariantMirrored"
+   },
+   "note": ""
+  },
+  "VirtualCrystalGeneratorDefaultInternalVariantMirrored": {
+   "variant": "VirtualCrystalGeneratorDefaultVariant",
+   "title": "Simulated Crystal Generator",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "VirtualCrystalGeneratorDefaultInternalVariant"
+   },
+   "note": ""
+  },
+  "VirtualHalfCutterDefaultInternalVariant": {
+   "variant": "VirtualHalfCutterDefaultVariant",
+   "title": "Simulated Half Destroyer",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "VirtualHalvesSwapperDefaultInternalVariant": {
+   "variant": "VirtualHalvesSwapperDefaultVariant",
+   "title": "Simulated Swapper",
+   "tiles": [
+    [
+     0,
+     -1,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "VirtualPainterDefaultInternalVariant": {
+   "variant": "VirtualPainterDefaultVariant",
+   "title": "Simulated Painter",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "VirtualPainterDefaultInternalVariantMirrored"
+   },
+   "note": ""
+  },
+  "VirtualPainterDefaultInternalVariantMirrored": {
+   "variant": "VirtualPainterDefaultVariant",
+   "title": "Simulated Painter",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "VirtualPainterDefaultInternalVariant"
+   },
+   "note": ""
+  },
+  "VirtualPinPusherDefaultInternalVariant": {
+   "variant": "VirtualPinPusherDefaultVariant",
+   "title": "Simulated Pin Pusher",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": null,
+   "note": ""
+  },
+  "VirtualRotatorCCWInternalVariant": {
+   "variant": "VirtualRotatorCCWVariant",
+   "title": "Simulated Reverse Rotator",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": null,
+   "note": "Simulated Reverse Rotator (CCW), new in 1.1; 1x1 tile. ID seen in V1137 corpus.",
+   "patched": true
+  },
+  "VirtualRotatorDefaultInternalVariant": {
+   "variant": "VirtualRotatorDefaultVariant",
+   "title": "Simulated Rotator",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "VirtualStackerDefaultInternalVariant": {
+   "variant": "VirtualStackerDefaultVariant",
+   "title": "Simulated Stacker",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "VirtualStackerDefaultInternalVariantMirrored"
+   },
+   "note": ""
+  },
+  "VirtualStackerDefaultInternalVariantMirrored": {
+   "variant": "VirtualStackerDefaultVariant",
+   "title": "Simulated Stacker",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "VirtualStackerDefaultInternalVariant"
+   },
+   "note": ""
+  },
+  "VirtualUnstackerDefaultInternalVariant": {
+   "variant": "VirtualUnstackerDefaultVariant",
+   "title": "Simulated Unstacker",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "VirtualUnstackerDefaultInternalVariantMirrored"
+   },
+   "note": ""
+  },
+  "VirtualUnstackerDefaultInternalVariantMirrored": {
+   "variant": "VirtualUnstackerDefaultVariant",
+   "title": "Simulated Unstacker",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "VirtualUnstackerDefaultInternalVariant"
+   },
+   "note": ""
+  },
+  "WireDefaultBridgeInternalVariant": {
+   "variant": "WireBridgeVariant",
+   "title": "Wire Bridge",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "WireDefaultForwardInternalVariant": {
+   "variant": "WireDefaultVariant",
+   "title": "Wire",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": "Wire Forward: R=0 East, 1 South, 2 West, 3 North."
+  },
+  "WireDefaultLeftInternalVariant": {
+   "variant": "WireDefaultVariant",
+   "title": "Wire",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "WireDefaultLeftInternalVariantMirrored"
+   },
+   "note": "Wire turn left (input West, output North at R=0)."
+  },
+  "WireDefaultLeftInternalVariantMirrored": {
+   "variant": "WireDefaultVariant",
+   "title": "Wire",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "WireDefaultLeftInternalVariant"
+   },
+   "note": "Wire turn right (input West, output South at R=0)."
+  },
+  "WireDefaultJunctionInternalVariant": {
+   "variant": "WireDefaultVariant",
+   "title": "Wire",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "WireDefaultCrossInternalVariant": {
+   "variant": "WireDefaultVariant",
+   "title": "Wire",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "WireDefault1UpBackwardInternalVariant": {
+   "variant": "WireDefaultVariant",
+   "title": "Wire",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "WireDefault1UpForwardInternalVariant": {
+   "variant": "WireDefaultVariant",
+   "title": "Wire",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "WireDefault1UpLeftInternalVariant": {
+   "variant": "WireDefaultVariant",
+   "title": "Wire",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "WireDefault1UpLeftInternalVariantMirrored"
+   },
+   "note": ""
+  },
+  "WireDefault1UpLeftInternalVariantMirrored": {
+   "variant": "WireDefaultVariant",
+   "title": "Wire",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "WireDefault1UpLeftInternalVariant"
+   },
+   "note": ""
+  },
+  "WireDefault2UpBackwardInternalVariant": {
+   "variant": "WireDefaultVariant",
+   "title": "Wire",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     2
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "WireDefault2UpForwardInternalVariant": {
+   "variant": "WireDefaultVariant",
+   "title": "Wire",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     2
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "WireDefault2UpLeftInternalVariant": {
+   "variant": "WireDefaultVariant",
+   "title": "Wire",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     2
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "WireDefault2UpLeftInternalVariantMirrored"
+   },
+   "note": ""
+  },
+  "WireDefault2UpLeftInternalVariantMirrored": {
+   "variant": "WireDefaultVariant",
+   "title": "Wire",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     2
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": "WireDefault2UpLeftInternalVariant"
+   },
+   "note": ""
+  },
+  "WireGlobalTransmitterReceiverInternalVariant": {
+   "variant": "WireGlobalTransmitterReceiverVariant",
+   "title": "Operator Signal Receiver",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     -1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     -1,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     -1,
+     0
+    ],
+    [
+     -1,
+     -1,
+     0
+    ],
+    [
+     1,
+     -1,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     -1,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     -1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     -1,
+     1
+    ],
+    [
+     -1,
+     -1,
+     1
+    ],
+    [
+     1,
+     -1,
+     1
+    ],
+    [
+     0,
+     0,
+     2
+    ],
+    [
+     -1,
+     0,
+     2
+    ],
+    [
+     1,
+     0,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     -1,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     0,
+     -1,
+     2
+    ],
+    [
+     -1,
+     -1,
+     2
+    ],
+    [
+     1,
+     -1,
+     2
+    ]
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": "Operator Signal Receiver: C = channel byte (00 or 01) + 00 00 02."
+  },
+  "WireTransmitterReceiverInternalVariant": {
+   "variant": "WireTransmitterReceiverVariant",
+   "title": "Wireless Receiver",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  },
+  "WireTransmitterSenderInternalVariant": {
+   "variant": "WireTransmitterSenderVariant",
+   "title": "Wireless Sender",
+   "tiles": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "ports": {
+    "beltInputs": [],
+    "beltOutputs": [],
+    "mirroredId": null
+   },
+   "note": ""
+  }
+ }
+}

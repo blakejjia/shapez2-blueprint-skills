@@ -1,0 +1,247 @@
+class BlueprintIcon:
+
+    def __init__(
+        self,
+        type:BlueprintIconType,
+        *,
+        icon:str|None=None,
+        shape:gameObjects.Shape|None=None
+    ) -> None:
+        self.type = type
+        if type == BlueprintIconType.icon:
+            self.icon:str = icon
+        elif type == BlueprintIconType.shape:
+            self.shape:gameObjects.Shape = shape
+
+    @classmethod
+    def decode(cls,raw:str|None) -> typing.Self:
+        if raw is None:
+            return cls(BlueprintIconType.empty)
+        if raw.startswith("icon:"):
+            return cls(BlueprintIconType.icon,icon=raw.removeprefix("icon:"))
+        shapeCode = raw.removeprefix("shape:")
+        validShapeCode, _, shapesConfig = shapeCodes.isShapeCodeValid(shapeCode,None,True)
+        if validShapeCode:
+            return cls(
+                BlueprintIconType.shape,
+                shape=gameObjects.Shape.fromShapeCode(shapeCode,shapesConfig)
+            )
+        return cls(BlueprintIconType.empty)
+
+    def encode(self) -> str|None:
+        if self.type == BlueprintIconType.empty:
+            return None
+        if self.type == BlueprintIconType.icon:
+            return f"icon:{self.icon}"
+        return f"shape:{self.shape.toShapeCode()}"
+
+class BuildingEntry:
+
+    def __init__(
+        self,
+        pos:Pos,
+        rotation:Rotation,
+        type:buildings.BuildingInternalVariant,
+        extra:BuildingExtraData|BuildingExtraDataHolder|None=None
+    ) -> None:
+        self.pos = pos
+        self.rotation = rotation
+        self.type = type
+        if extra is None:
+            extra = blueprintsExtraData.getDefaultEntryExtraData(type.id)
+        if extra is None:
+            self.extra = None
+        elif isinstance(extra,BuildingExtraDataHolder):
+            self.extra = extra
+        else:
+            self.extra = BuildingExtraDataHolder(extra)
+
+    def encode(self) -> dict:
+        toReturn = {
+            "T" : self.type.id
+        }
+        _omitKeyIfDefault(toReturn,"X",self.pos.x)
+        _omitKeyIfDefault(toReturn,"Y",self.pos.y)
+        _omitKeyIfDefault(toReturn,"L",self.pos.z)
+        _omitKeyIfDefault(toReturn,"R",self.rotation.value)
+        _omitKeyIfDefault(toReturn,"C",_encodeEntryExtraData(self.extra,self.type.id))
+        return toReturn
+
+class BuildingBlueprint:
+
+    def __init__(
+        self,
+        entries:list[BuildingEntry],
+        icons:list[BlueprintIcon]|None=None
+    ) -> None:
+        self.entries = entries
+        if icons is None:
+            self.icons = getDefaultBlueprintIcons(BlueprintType.building)
+        else:
+            self.icons = icons
+
+    def toTileDict(self) -> dict[Pos,"TileEntry[BuildingEntry]"]:
+        return _getTileDictFromEntryList(self.entries)
+
+    def getSize(self) -> Size:
+        return _genericGetSize(self)
+
+    def getBuildingCount(self) -> int:
+        return len(self.entries)
+
+    def getBuildingCounts(self) -> dict[buildings.BuildingInternalVariant,int]:
+        return _genericGetCounts(self)
+
+    def getTileCount(self) -> int:
+        return len(self.toTileDict())
+
+    def getValidIcons(self) -> list[BlueprintIcon]:
+        return _genericGetValidIcons(self)
+
+    def encode(self) -> dict:
+        return {
+            "$type" : BlueprintType.building.value,
+            "Icon" : {
+                "Data" : [i.encode() for i in self.icons]
+            },
+            "Entries" : [e.encode() for e in self.entries],
+            "BinaryVersion" : versions.LATEST_GAME_VERSION # encoding always uses the latest format
+        }
+
+class IslandEntry:
+
+    def __init__(
+        self,pos:Pos,
+        rotation:Rotation,
+        type:islands.Island,
+        extra:IslandExtraData|IslandExtraDataHolder|None=None,
+        buildingBP:BuildingBlueprint|None=None
+    ) -> None:
+        self.pos = pos
+        self.rotation = rotation
+        self.type = type
+        self.buildingBP = buildingBP
+        if extra is None:
+            extra = blueprintsExtraData.getDefaultEntryExtraData(type.id)
+        if extra is None:
+            self.extra = None
+        elif isinstance(extra,IslandExtraDataHolder):
+            self.extra = extra
+        else:
+            self.extra = IslandExtraDataHolder(extra)
+
+    def encode(self) -> dict:
+        toReturn:dict[str,typing.Any] = {
+            "T" : self.type.id
+        }
+        _omitKeyIfDefault(toReturn,"X",self.pos.x)
+        _omitKeyIfDefault(toReturn,"Y",self.pos.y)
+        _omitKeyIfDefault(toReturn,"Z",self.pos.z)
+        _omitKeyIfDefault(toReturn,"R",self.rotation.value)
+        _omitKeyIfDefault(toReturn,"S",_encodeEntryExtraData(self.extra,self.type.id))
+        if self.buildingBP is not None:
+            toReturn["B"] = self.buildingBP.encode()
+        return toReturn
+
+class IslandBlueprint:
+
+    def __init__(
+        self,
+        entries:list[IslandEntry],
+        icons:list[BlueprintIcon]|None=None
+    ) -> None:
+        self.entries = entries
+        if icons is None:
+            self.icons = getDefaultBlueprintIcons(BlueprintType.island)
+        else:
+            self.icons = icons
+
+    def toTileDict(self) -> dict[Pos,"TileEntry[IslandEntry]"]:
+        return _getTileDictFromEntryList(self.entries)
+
+    def getSize(self) -> Size:
+        return _genericGetSize(self)
+
+    def getIslandCount(self) -> int:
+        return len(self.entries)
+
+    def getIslandCounts(self) -> dict[islands.Island,int]:
+        return _genericGetCounts(self)
+
+    def getTileCount(self) -> int:
+        return len(self.toTileDict())
+
+    def getValidIcons(self) -> list[BlueprintIcon]:
+        return _genericGetValidIcons(self)
+
+    def encode(self) -> dict:
+        return {
+            "$type" : BlueprintType.island.value,
+            "Icons" : {
+                "Data" : [i.encode() for i in self.icons]
+            },
+            "Entries" : [e.encode() for e in self.entries]
+        }
+
+class Blueprint:
+
+    def __init__(
+        self,
+        blueprint:BuildingBlueprint|IslandBlueprint,
+        majorVersion:int=versions.LATEST_MAJOR_VERSION,
+        version:int=versions.LATEST_GAME_VERSION
+    ) -> None:
+        self.innerBlueprint = blueprint
+        self.majorVersion = majorVersion
+        self.version = version
+        if isinstance(blueprint,BuildingBlueprint):
+            self.type = BlueprintType.building
+            self.buildingBP = blueprint
+            self.islandBP = None
+        else:
+            self.type = BlueprintType.island
+            self.islandBP = blueprint
+            tempBuildingList = []
+            for island in blueprint.entries:
+                if island.buildingBP is None:
+                    continue
+                for building in island.buildingBP.entries:
+                    tempBuildingList.append(BuildingEntry(
+                        Pos(
+                            (island.pos.x*islands.ISLAND_SIZE) + building.pos.x,
+                            (island.pos.y*islands.ISLAND_SIZE) + building.pos.y,
+                            (island.pos.z*islands.ISLAND_SIZE) + building.pos.z
+                        ),
+                        building.rotation,
+                        building.type,
+                        building.extra
+                    ))
+            if tempBuildingList == []:
+                self.buildingBP = None
+            else:
+                self.buildingBP = BuildingBlueprint(tempBuildingList,blueprint.icons)
+
+    def getCost(self) -> int:
+        # bp cost formula : last updated : alpha 15.2
+        # note to self : dnSpy > BuildingBlueprint > ComputeCost() / ComputeTotalCost()
+        if self.buildingBP is None:
+            return 0
+        buildingCount = self.buildingBP.getBuildingCount()
+        if buildingCount <= 1:
+            return 0
+        try:
+            return math.ceil((buildingCount-1) ** 1.3)
+        except OverflowError:
+            raise BlueprintError("Failed to compute blueprint cost")
+
+    def getIslandUnitCost(self) -> int|float:
+        if self.islandBP is None:
+            return 0
+        return sum(island.type.islandUnitCost for island in self.islandBP.entries)
+
+    def encode(self) -> dict:
+        return {
+            "V" : versions.LATEST_GAME_VERSION, # encoding always uses the latest format
+            "BP" : self.innerBlueprint.encode()
+        }
+

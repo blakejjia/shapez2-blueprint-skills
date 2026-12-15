@@ -1,0 +1,1132 @@
+{
+ "V": 1095,
+ "BP": {
+  "$type": "Island",
+  "Icon": {
+   "Data": [
+    "icon:GenericLayerUnlock",
+    "icon:Number3",
+    "icon:layout.Layout_ShapeMiner",
+    "icon:building.Merger2To1Variant"
+   ]
+  },
+  "Entries": [
+   {
+    "X": -1,
+    "Y": -2,
+    "R": 1,
+    "T": "Layout_ShapeMinerExtension"
+   },
+   {
+    "X": -1,
+    "Y": -1,
+    "R": 1,
+    "T": "Layout_ShapeMinerExtension"
+   },
+   {
+    "X": -1,
+    "R": 1,
+    "T": "Layout_ShapeMinerExtension"
+   },
+   {
+    "X": -1,
+    "Y": 1,
+    "R": 1,
+    "T": "Layout_ShapeMiner",
+    "B": {
+     "$type": "Building",
+     "Icon": {
+      "Data": [
+       "icon:Platforms",
+       null,
+       null,
+       "shape:RuRuRuRu"
+      ]
+     },
+     "Entries": [
+      {
+       "X": 5,
+       "Y": 11,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 12,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 13,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 14,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 8,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 7,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 6,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 9,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 6,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 7,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 8,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 9,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 11,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 12,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 13,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 14,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 6,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 7,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 8,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 12,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 13,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 14,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 14,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 16,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 6,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 7,
+       "R": 1,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 12,
+       "R": 1,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 13,
+       "R": 1,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 14,
+       "R": 2,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 11,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 9,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 9,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 9,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 9,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 8,
+       "Y": 15,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 16,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 14,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 12,
+       "Y": 14,
+       "R": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 14,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 15,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 16,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 9,
+       "R": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 9,
+       "R": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 9,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 16,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 11,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 8,
+       "R": 1,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 9,
+       "R": 2,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 9,
+       "Y": 10,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant",
+       "C": "KAAAAAA="
+      },
+      {
+       "X": 9,
+       "Y": 15,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant",
+       "C": "AA=="
+      },
+      {
+       "X": 10,
+       "Y": 10,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant",
+       "C": "KAAAAAA="
+      },
+      {
+       "X": 10,
+       "Y": 15,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant",
+       "C": "AA=="
+      },
+      {
+       "X": 8,
+       "Y": 17,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant",
+       "C": "MgAAAAA="
+      },
+      {
+       "X": 9,
+       "Y": 17,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant",
+       "C": "MgAAAAA="
+      },
+      {
+       "X": 10,
+       "Y": 17,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant",
+       "C": "MgAAAAA="
+      },
+      {
+       "X": 11,
+       "Y": 17,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant",
+       "C": "MgAAAAA="
+      }
+     ],
+     "BinaryVersion": 1095
+    }
+   },
+   {
+    "X": -1,
+    "Y": 2,
+    "R": 1,
+    "T": "Layout_SpaceBeltNode",
+    "C": "FAEBAA=="
+   },
+   {
+    "Y": -2,
+    "R": 1,
+    "T": "Layout_ShapeMinerExtension"
+   },
+   {
+    "Y": -1,
+    "R": 1,
+    "T": "Layout_ShapeMinerExtension"
+   },
+   {
+    "R": 1,
+    "T": "Layout_ShapeMinerExtension"
+   },
+   {
+    "Y": 1,
+    "R": 1,
+    "T": "Layout_ShapeMiner",
+    "B": {
+     "$type": "Building",
+     "Icon": {
+      "Data": [
+       "icon:Platforms",
+       null,
+       null,
+       "shape:RuRuRuRu"
+      ]
+     },
+     "Entries": [
+      {
+       "X": 5,
+       "Y": 11,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 12,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 13,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 14,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 8,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 7,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 6,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 9,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 6,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 7,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 8,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 9,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 11,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 12,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 13,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 14,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 6,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 7,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 8,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 12,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 13,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 14,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 14,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 6,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 7,
+       "R": 1,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 12,
+       "R": 1,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 13,
+       "R": 1,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 14,
+       "R": 2,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 11,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 9,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 9,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 9,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 9,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 8,
+       "Y": 15,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 14,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 12,
+       "Y": 14,
+       "R": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 14,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 15,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 9,
+       "R": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 9,
+       "R": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 9,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 11,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 8,
+       "R": 1,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 9,
+       "R": 2,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 9,
+       "Y": 10,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant",
+       "C": "KAAAAAA="
+      },
+      {
+       "X": 9,
+       "Y": 15,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant",
+       "C": "AA=="
+      },
+      {
+       "X": 10,
+       "Y": 10,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant",
+       "C": "KAAAAAA="
+      },
+      {
+       "X": 10,
+       "Y": 15,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant",
+       "C": "AA=="
+      },
+      {
+       "X": 8,
+       "Y": 16,
+       "R": 1,
+       "T": "Lift1UpForwardInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 17,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant",
+       "C": "MgAAAAA="
+      },
+      {
+       "X": 9,
+       "Y": 16,
+       "R": 1,
+       "T": "Lift1UpForwardInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 17,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant",
+       "C": "MgAAAAA="
+      },
+      {
+       "X": 10,
+       "Y": 16,
+       "R": 1,
+       "T": "Lift1UpForwardInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 17,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant",
+       "C": "MgAAAAA="
+      },
+      {
+       "X": 11,
+       "Y": 16,
+       "R": 1,
+       "T": "Lift1UpForwardInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 17,
+       "L": 1,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant",
+       "C": "MgAAAAA="
+      }
+     ],
+     "BinaryVersion": 1095
+    }
+   },
+   {
+    "Y": 2,
+    "R": 2,
+    "T": "Layout_SpaceBeltNode",
+    "C": "FAMCAQABAQE="
+   },
+   {
+    "X": 1,
+    "Y": -2,
+    "R": 1,
+    "T": "Layout_ShapeMinerExtension"
+   },
+   {
+    "X": 1,
+    "Y": -1,
+    "R": 1,
+    "T": "Layout_ShapeMinerExtension"
+   },
+   {
+    "X": 1,
+    "R": 1,
+    "T": "Layout_ShapeMinerExtension"
+   },
+   {
+    "X": 1,
+    "Y": 1,
+    "R": 1,
+    "T": "Layout_ShapeMiner",
+    "B": {
+     "$type": "Building",
+     "Icon": {
+      "Data": [
+       "icon:Platforms",
+       null,
+       null,
+       "shape:RuRuRuRu"
+      ]
+     },
+     "Entries": [
+      {
+       "X": 5,
+       "Y": 11,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 12,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 13,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 14,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 8,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 7,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 6,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 5,
+       "Y": 9,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 6,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 7,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 8,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 9,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 11,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 12,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 13,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 14,
+       "Y": 14,
+       "R": 2,
+       "T": "ExtractorDefaultInternalVariant"
+      },
+      {
+       "X": 6,
+       "Y": 6,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 7,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 8,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 12,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 13,
+       "R": 1,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 14,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 14,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 6,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 7,
+       "R": 1,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 12,
+       "R": 1,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 13,
+       "R": 1,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 14,
+       "R": 2,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 11,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 6,
+       "Y": 9,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 7,
+       "Y": 9,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 9,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 9,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 8,
+       "Y": 15,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 14,
+       "T": "BeltDefaultLeftInternalVariantMirrored"
+      },
+      {
+       "X": 12,
+       "Y": 14,
+       "R": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 14,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 15,
+       "R": 1,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 12,
+       "Y": 9,
+       "R": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 9,
+       "R": 2,
+       "T": "BeltDefaultForwardInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 9,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 11,
+       "R": 2,
+       "T": "BeltDefaultLeftInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 8,
+       "R": 1,
+       "T": "Merger2To1LInternalVariant"
+      },
+      {
+       "X": 13,
+       "Y": 9,
+       "R": 2,
+       "T": "Merger2To1LInternalVariantMirrored"
+      },
+      {
+       "X": 9,
+       "Y": 10,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant",
+       "C": "KAAAAAA="
+      },
+      {
+       "X": 9,
+       "Y": 15,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant",
+       "C": "AA=="
+      },
+      {
+       "X": 10,
+       "Y": 10,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant",
+       "C": "KAAAAAA="
+      },
+      {
+       "X": 10,
+       "Y": 15,
+       "R": 1,
+       "T": "BeltPortReceiverInternalVariant",
+       "C": "AA=="
+      },
+      {
+       "X": 8,
+       "Y": 16,
+       "R": 1,
+       "T": "Lift2UpForwardInternalVariant"
+      },
+      {
+       "X": 8,
+       "Y": 17,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant",
+       "C": "MgAAAAA="
+      },
+      {
+       "X": 9,
+       "Y": 16,
+       "R": 1,
+       "T": "Lift2UpForwardInternalVariant"
+      },
+      {
+       "X": 9,
+       "Y": 17,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant",
+       "C": "MgAAAAA="
+      },
+      {
+       "X": 10,
+       "Y": 16,
+       "R": 1,
+       "T": "Lift2UpForwardInternalVariant"
+      },
+      {
+       "X": 10,
+       "Y": 17,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant",
+       "C": "MgAAAAA="
+      },
+      {
+       "X": 11,
+       "Y": 16,
+       "R": 1,
+       "T": "Lift2UpForwardInternalVariant"
+      },
+      {
+       "X": 11,
+       "Y": 17,
+       "L": 2,
+       "R": 1,
+       "T": "BeltPortSenderInternalVariant",
+       "C": "MgAAAAA="
+      }
+     ],
+     "BinaryVersion": 1095
+    }
+   },
+   {
+    "X": 1,
+    "Y": 2,
+    "R": 1,
+    "T": "Layout_SpaceBeltNode",
+    "C": "FAEBAg=="
+   }
+  ]
+ }
+}

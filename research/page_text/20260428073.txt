@@ -1,0 +1,77 @@
+Pin pusher tile (1×1) — exit left [unrestricted] | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints Pin pusher tile (1×1) — exit left [unrestricted] Blueprint
+ Pin pusher tile (1×1) — exit left [unrestricted]
+ makoV Uploaded Mar 20, 2026 1.0 386 downloads 
+ Like blueprint Likes
+ 98
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ No screenshot uploaded
+ No image 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-3-H4sIAEFJH2kA/6xbXWvjSBD8L8M9+kEqWfKMH83eQiALJhvCHUdYxFrZFeikIMt3twT/95PxlyJF8kzXEIgdQlV/TM9Mu0t+U09qGYbATK3Wavmmfmt+vWZqqe62RVpu1Ezdfa/Kwz8+pU2qln+pvP17uS7S5qWq/96qWbkriuMvtf2ZvmbLh93xRz3vZ+r3sqnzbNsC39SDWrZmHlvyz9Wu3KRNXpXfwv/C1siqa3q1y4tNXv7wavyPNsxgpv5sX+LZwZXo6MrX1yJvmqwOHyvc35XtuzItntI6T8vmS17XVZ1t1H52JAgvBLegFwjeQVZZ0XzKXtJd0dxnL80YKGIdnbs7GkscPSVk0XX0AF1XdfOQfc/yf7J6DBvIsUYO1T6g9+0L5baQoJMzKUPoiyHpY8fLZVCeuFD0wJ+r+t+03tzYF4lTjQbT/k6bNI47sVcrRxzcd/DiA7xbkhOh5zHp+Zz2XDsXWC9ryYjt6aVOpsEWjhum0k55i+TbKr4wHLBfsvpHVuOxCu/tKuWd5XF0L9eEv1rorxH5ez50IveyOh95Ubc0LCwGTo4OTslY7vBc5nDEOXyCQ+AwulDXnXteH8i37nmtwNwSMnDinLWRy8I1bXoMZnGbxsP+QdhJH2kE/fQV6NxVU67Ppa7HctevPddHXZuo8/rQB+v+yzmCwCYC217MZf2GHdkFTfVlfRZpdyaJJfYSy9xTLFpYnMOubcIP296NC8XwVXq9ermtGvd4pD1d3wuXzo6LQFMRGCKCTq8nK8lOx9cvKKe+z971ie5PGMKcCSHyEcK1HxSGgCEB0RtyR0OnQ2RvMIYiEeZ0vGcUNAJ6GjyxpCekoBjQReL9yOprVm5uTd2oFQvc/dVdpGvVYgR8M9hzlcqiPaMDBm3cc2U6QNmnGEOk2bhnOaSyHFJZDiezbAXWgrM46CAh2kWaWF9NrK92Xt+F9KyJJoA35uoL6ZaPJoBWNo3QpBFb1EKLWmDxeuPImhBjg7e9RGQu6CEewpOdCaNzO7AchlsNQ2RC0wyd01+eh9BDLkOLXNreB8IOPRjgxXcDuaIMw2K4oLJTfwxuffYz9gPSvqHMG9K6pqxrsXVwaw9u6UBlHlTm3j3PAPZ5BtDPM4B+noHxIR4yyBUNSBUNyBUN+FE0IFU0IFc04EvRAKVoQK5ogFc0QCka8KJowJOiAUrRgBdFA54UDZCKBnhFA54UDfCKBjwpGqAUDRCKBjwpGqAUDTCKBlhFA4yiAR+KBlhFA4yiAR+KBlhFAx4UDfhSNMArGuAVDXhSNMAoGpApGrKSMDZ4h/kSyPkSPMyX4GG+BH6+BG6+BHq+BA/zJXiYL4GfL4GfL4GcL4GeL4GeL4GfL4GbL4GdL4GbL4GcL4GaL4GcL4GaL4GdL4GbL4GaL4GaL7mjzw3fvLvv13m53m1/ZvVp49zo9UTYiMCCwIYENpBjjRyq5dCFHJrIoURJMRV1NdvXSUQM4HaE1IeIZgDNENIMActgWALNEixYgoQloAuar8Y5vSMimgE0Q0gzBCyDYQk0S7BgCRKWgD5eiWp8nqlVXqb1r6es3uaHL6wfvlC/3z/v9/8LIMAARWOEOV8/AAA= 
+ Blueprint details
+ Details
+ Tags
+ Processing 3 layers 1×1 footprint Space unlocked USB (unstacked) 
+ Catalog footprint 1×1 
+ Height tier 3 layers 
+ Stage gate Space unlocked 
+ Throughput USB (unstacked) 
+ Legacy milestone Endgame · island (seed) : 1x1 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Foundation_1x1 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ No screenshot uploaded
+ Half-shredder tile (1×1) — exit left [unrestricted] 1.0 
+ Exit Left Unrestricted 
+ beltWalker 284 65 
+ No screenshot uploaded
+ Pin pusher tile (1×1) — exit forward [unrestricted] 1.0 
+ Exit Forward Unrestricted 
+ RotorCore 397 101 
+ No screenshot uploaded
+ Half-shredder tile (1×1) — exit forward [unrestricted] 1.0 
+ Exit Forward Unrestricted 
+ NyxShaper 295 68 
+ No screenshot uploaded
+ Cutter tile (1×1) — forward/right in, left out [unrestricted] 1.0 
+ Cutter Forward Right 
+ makoV 262 68 
+ No screenshot uploaded
+ Clockwise 90° rotator (1×1) — exit left [unrestricted] 1.0 
+ Exit Left Unrestricted 
+ beltWalker 408 104 
+ No screenshot uploaded
+ Counter-clockwise 90° rotator (1×1) — exit left [unrestricted] 1.0 
+ Exit Left Unrestricted 
+ DrPipe 364 92 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

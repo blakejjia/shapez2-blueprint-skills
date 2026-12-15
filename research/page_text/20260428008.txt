@@ -1,0 +1,71 @@
+USB Platforms — Color Mixer | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints USB Platforms — Color Mixer Blueprint
+ USB Platforms — Color Mixer
+ SamEllis Uploaded Feb 23, 2026 1.0 544 downloads 
+ Like blueprint Likes
+ 136
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ Screenshot Full size 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-1-H4sIAHyRwGYA/6yab2/aMBDGv4u1l1EVx/nnSH2xlFXrRCtEt67bVFUG3NZTFlBI2qKK7z4ghYYYgu9CKxWh5ne5O99j3wXeyA2JqM09i8Q9Er2RT/lsIklELqaJSEfEIhfDcbr8R0fkgkR/iFq8jxIxGxf5SXf1cn81zv6J5J4SKy2SpPxTXjcoVDJS6ePJpXqVWUc+iCLJb0SmRJqTu7lFvqR5puR0YfiN9BeeWOT74uaaXRJXfYvfre7zrpeI/GHBTrccmj6JiYz6Rfmr3f2WRI5FfpEoLH04Two16o2zvC+HUj3L7CLNZZaKZO2+Rc4Wl319/Lz8OSVza2WDBmsj/ZXBFqZKd3g7d+jaSHeT3Z6ayPNx9iKyUd3IdhD8CEFQXzdl4ICHolwUxVCUg6LobqorH/IacqmybJzJUQ0tC4t9oD8mO+ANZK+hcvkRvjIgZe+mGpzkK2JZcx87wKbarmU62ldrZ7u1R+nRxLeMpk3x2xsrIPlRHBZssGPJdtuWsW7BmIvDGA6je7AmIdFqadED8tO0a29otA6XKwJ29wiasqt3p8Bt4BgOvNcGq1qqthPNGzScey9hBxiwt6dAvhXpMFfj9EDpU1zpU0hRMFxkrFa8ME1rmIle3KqnW4ed0amMB21UF6AHeWjVndoOv+1t0yK6e/Rokla2ZycxC9Kvu3koSH+THFDJbN2nQbFaeE47vFRwUI/SSPchNDeuPiYYSzHEtI8MFR3b7h9B6xgaKL+GBPrxalSbcM6ttKkMsn0ylHgY9Fhwds9tTf45u7NuptLQNCC+jgdQfBw/hYR4lLdousIWLEd17xzVZ3mgLW9NBSjKM5ZMff39es00BxWgJBNolcKALHgXYTDpuJgtWJNnwxbgY27gog4wDxa6j5ex14QaFJ+HW1u//e7RfvjxYDNMPfSgHe6Zt5q1rPkwqYNbSxc1yej9qPHeBb2Vi5sGPWDHHGrpNhYEfEYK2nFVJWEyYij/2gM82uoxGEOtB4Od+dCH8zaGYtUPE0wvXz/+NJaWDdS9DTsEzK93Uf5wWLgc5j2HOc9hRcfNBRlqyTk4LtnV/YxBnwI6OIzhMBeH2TjMg2EclUiOyiNHpZGjsshRSeQtcujBTmRemXmAUICBQgzkYiCOejTvoSjcxwABigpRlIuiOGbsdqtHcFcMZLJngC6bi87nWMnr+O+AXeXi5+/ZwBmearM1xODZS9wZOK/PQxVfidunZPh4ujB4Z5FYpSKb3chsqpZfj1h+v2M+v5vP/wsgwADB7Nue7iEAAA== 
+ Blueprint details
+ Details
+ Tags
+ Fluid & dyeing 2 layers Platform footprint Space unlocked USB (unstacked) 
+ Catalog footprint Platform 
+ Height tier 2 layers 
+ Stage gate Space unlocked 
+ Throughput USB (unstacked) 
+ Legacy milestone Endgame · island (seed) : Platform 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Layout_Normal_1 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ FSB Platforms — Color Mixer 1.0 
+ FSB Platform Mixer 
+ beltWalker 584 146 
+ FSB Platforms — Painter 1.0 
+ FSB Platform Painter 
+ RotorCore 592 148 
+ USB Platforms — Crystal Generator 1.0 
+ USB Platform Crystal 
+ makoV 536 134 
+ USB Platforms — Cut into Diagonal Corners 1.0 
+ USB Platform Diagonal 
+ RotorCore 528 132 
+ USB Platforms — Swap Diagonal Corners (Cut) 1.0 
+ USB Platform Diagonal 
+ beltWalker 520 130 
+ No screenshot uploaded
+ Color mixer (1×1) — forward and side inputs [unrestricted] 1.0 
+ Mixer Forward Side 
+ RotorCore 361 86 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

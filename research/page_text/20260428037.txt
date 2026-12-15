@@ -1,0 +1,77 @@
+Curved stacker tile (1×1) — down / side-up orientation [3-layer only] | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints Curved stacker tile (1×1) — down / side-up orientation [3-layer only] Blueprint
+ Curved stacker tile (1×1) — down / side-up orientation [3-layer only]
+ QuadStack Uploaded Feb 1, 2026 1.0 146 downloads 
+ Like blueprint Likes
+ 26
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ No screenshot uploaded
+ No image 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-3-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 
+ Blueprint details
+ Details
+ Tags
+ Logistics 3 layers 1×1 footprint Space unlocked USB (unstacked) 
+ Catalog footprint 1×1 
+ Height tier 3 layers 
+ Stage gate Space unlocked 
+ Throughput USB (unstacked) 
+ Legacy milestone Endgame · island (seed) : 1x1 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Foundation_1x1 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ No screenshot uploaded
+ Curved stacker tile (1×1) — down / side-up orientation [2-layer only] 1.0 
+ Down Side-up Orientation 
+ RotorCore 113 17 
+ No screenshot uploaded
+ Clockwise 90° rotator tile (1×1) — exit forward [3-layer only] 1.0 
+ Exit Forward 3-layer 
+ SamEllis 179 26 
+ No screenshot uploaded
+ Stacker module (1×2) — same-side in, exit forward-left [3-layer only] 1.0 
+ Same-side In Exit 
+ NyxShaper 135 23 
+ No screenshot uploaded
+ Stacker module (1×2) — same-side in, exit forward-right [3-layer only] 1.0 
+ Same-side In Exit 
+ beltWalker 124 20 
+ No screenshot uploaded
+ Clockwise 90° rotator (1×1) — exit left [unrestricted] 1.0 
+ Exit Left Unrestricted 
+ beltWalker 408 104 
+ No screenshot uploaded
+ Clockwise 90° rotator (1×1) — exit forward [unrestricted] 1.0 
+ Exit Forward Unrestricted 
+ NyxShaper 419 98 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

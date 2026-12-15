@@ -1,0 +1,113 @@
+20260428001  1095 (430, 247, 342)  1019    FSB Platforms — Stacker
+20260428002  1095 (244, 244, 244)  732     FSB Platforms — Painter
+20260428003  1095 (199, 89, 88)    376     FSB Platforms — Color Mixer
+20260428004  1095 (122, 64, 96)    282     FSB Platforms — Trash
+20260428005  1095 (162, 160, 160)  482     FSB Platforms — Cutter (Make Top)
+20260428006  1095 (93, 92, 92)     277     FSB Platforms — Swap Diagonal Corners
+20260428007  1095 (132, 49, 0)     181     USB Platforms — Stacker
+20260428008  1095 (122, 28, 0)     150     USB Platforms — Color Mixer
+20260428009  1095 (118, 82, 78)    278     USB Platforms — Crystal Generator
+20260428010  1095 (568, 142, 22)   732     USB Platforms — Cut into Diagonal Corners
+20260428011  1095 (532, 184, 102)  818     USB Platforms — Swap Diagonal Corners (Cut)
+20260428012  1095 (91, 60, 0)      151     Belt 1-2 Split Corner (FSB Management — Belt Splitters)
+20260428013  1095 (91, 60, 0)      151     Belt 1-2 Split T (FSB Management — Belt Splitters)
+20260428014  1095 (95, 60, 60)     215     Belt 1-3 Split (FSB Management — Belt Splitters)
+20260428015  1095 (64, 16, 0)      80      Pipe 1-2 Split Corner (FSB Management — Pipe Splitters)
+20260428016  1095 (61, 16, 0)      77      Pipe 1-2 Split T (FSB Management — Pipe Splitters)
+20260428017  1095 (69, 16, 16)     101     Pipe 1-3 Split (FSB Management — Pipe Splitters)
+20260428018  1095 (95, 56, 0)      151     Belt 2-1 Merge Corner (FSB Management — Mergers)
+20260428019  1095 (95, 56, 0)      151     Belt 2-1 Merge T (FSB Management — Mergers)
+20260428020  1095 (103, 56, 56)    215     Belt 3-1 Merge (FSB Management — Mergers)
+20260428021  1095 (60, 16, 0)      76      Pipe 2-1 Merge Corner (FSB Management — Mergers)
+20260428022  1095 (57, 16, 0)      73      Pipe 2-1 Merge T (FSB Management — Mergers)
+20260428023  1095 (69, 16, 16)     101     Pipe 3-1 Merge (FSB Management — Mergers)
+20260428024  1095 (119, 96, 96)    311     FSB Mgmt — Straight Crossing Belt (FSB Management — Straight Crossing)
+20260428025  1095 (99, 76, 76)     251     FSB Mgmt — Straight Crossing Mixed (FSB Management — Straight Crossing)
+20260428026  1095 (83, 57, 55)     195     FSB Mgmt — Straight Crossing Pipe (FSB Management — Straight Crossing)
+20260428027  1095 (141, 128, 128)  397     FSB Mgmt — Turn Crossing Belt (FSB Management — Turn Crossing)
+20260428028  1095 (102, 89, 89)    280     FSB Mgmt — Turn Crossing Mixed (FSB Management — Turn Crossing)
+20260428029  1095 (63, 50, 50)     163     FSB Mgmt — Turn Crossing Pipe (FSB Management — Turn Crossing)
+20260428030  1095 (160, 4, 4)      168     FSB Layouts — Shape Miner
+20260428031  1095 (136, 4, 4)      144     FSB Layouts — Fluid Miner
+20260428032  1122 (259, 210, 0)    469     Stacker module (1×2) — same-side in, exit forward-right [2-layer only]
+20260428033  1122 (259, 210, 0)    469     Stacker module (1×2) — same-side in, exit forward-left [2-layer only]
+20260428034  1122 (173, 101, 0)    274     Curved stacker tile (1×1) — down / side-up orientation [2-layer only]
+20260428035  1122 (266, 233, 207)  706     Stacker module (1×2) — same-side in, exit forward-right [3-layer only]
+20260428036  1122 (266, 233, 207)  706     Stacker module (1×2) — same-side in, exit forward-left [3-layer only]
+20260428037  1122 (159, 142, 112)  413     Curved stacker tile (1×1) — down / side-up orientation [3-layer only]
+20260428038  1122 (406, 333, 278)  1017    Crystal generator tile (1×2) — shape forward, dye from the side [3-layer only]
+20260428039  1122 (124, 146, 160)  430     Overflow tile (1×1) — scrap loop, 12-belt mix, exit forward [3-layer only]
+20260428040  1122 (60, 60, 60)     180     Clockwise 90° rotator tile (1×1) — exit forward [3-layer only]
+20260428041  1122 (345, 345, 345)  1035    Single-quadrant cutter (1×2) — same-side out, below full throughput [special]
+20260428042  1122 (379, 383, 387)  1149    Single-quadrant cutter (1×2) — scrap reclaim, same-side out [special]
+20260428043  1122 (729, 729, 729)  2187    Quad-output cutter tile (1×4) — same-side out [special]
+20260428044  1122 (737, 739, 743)  2219    Quad-output cutter (1×4) — scrap reclaim, same-side out [special]
+20260428045  1122 (336, 336, 336)  1008    Diagonal cutter tile (1×2) — same-side out [special]
+20260428046  1122 (353, 359, 362)  1074    Diagonal cutter (1×2) — scrap reclaim, same-side out [special]
+20260428047  1122 (124, 88, 60)    272     Pure shape miner tile [special]
+20260428048  1122 (578, 585, 326)  1489    Pin production tile (2×2) — 75% conversion [special]
+20260428049  1122 (68, 68, 68)     204     180° rotator (1×1) — exit left [unrestricted]
+20260428050  1122 (60, 60, 60)     180     180° rotator (1×1) — exit forward [unrestricted]
+20260428051  1122 (154, 154, 154)  462     Painter tile (1×1) — shape forward, dye from side [unrestricted]
+20260428052  1122 (179, 179, 179)  537     Painter tile (1×1) — dye forward, shape from side [unrestricted]
+20260428053  1122 (371, 371, 371)  1113    Swapper tile (1×2) — same-side in and out [unrestricted]
+20260428054  1122 (387, 394, 397)  1178    Swapper tile (1×2) — scrap reclaim, same-side in/out [unrestricted]
+20260428055  1122 (93, 93, 93)     279     Fluid tank tile (1×1) [unrestricted]
+20260428056  1122 (161, 161, 161)  483     Cutter tile (1×1) — dual exits [unrestricted]
+20260428057  1122 (164, 164, 164)  492     Cutter tile (1×1) — forward/right in, left out [unrestricted]
+20260428058  1122 (258, 266, 268)  792     Cutter tile (1×2) — scrap reclaim, same-side out [unrestricted]
+20260428059  1122 (84, 84, 84)     252     Half-shredder tile (1×1) — exit left [unrestricted]
+20260428060  1122 (76, 76, 76)     228     Half-shredder tile (1×1) — exit forward [unrestricted]
+20260428061  1122 (192, 12, 16)    220     Hub / recycler tile (1×1) [unrestricted]
+20260428062  1122 (192, 18, 22)    232     Hub / recycler tile (1×1) — throughput benchmark [unrestricted]
+20260428063  1122 (100, 20, 20)    140     Shape miner tile [unrestricted]
+20260428064  1122 (47, 9, 8)       64      Fluid miner tile [unrestricted]
+20260428065  1122 (144, 144, 144)  432     Color mixer (1×1) — dual-side inputs [unrestricted]
+20260428066  1122 (148, 148, 148)  444     Color mixer (1×1) — forward and side inputs [unrestricted]
+20260428067  1122 (43, 47, 47)     137     Overflow tile (1×1) — scrap route, exit left [unrestricted]
+20260428068  1122 (36, 40, 40)     116     Overflow tile (1×1) — scrap route, exit forward [unrestricted]
+20260428069  1122 (1064, 1032, 888) 2984    Vortex hub [unrestricted]
+20260428070  1122 (1128, 1096, 952) 3176    Vortex hub — throughput benchmark [unrestricted]
+20260428071  1122 (68, 68, 68)     204     Counter-clockwise 90° rotator (1×1) — exit left [unrestricted]
+20260428072  1122 (60, 60, 60)     180     Counter-clockwise 90° rotator (1×1) — exit forward [unrestricted]
+20260428073  1122 (84, 84, 84)     252     Pin pusher tile (1×1) — exit left [unrestricted]
+20260428074  1122 (76, 76, 76)     228     Pin pusher tile (1×1) — exit forward [unrestricted]
+20260428075  1122 (68, 68, 68)     204     Clockwise 90° rotator (1×1) — exit left [unrestricted]
+20260428076  1122 (60, 60, 60)     180     Clockwise 90° rotator (1×1) — exit forward [unrestricted]
+
+BUILDING TITLE FREQUENCY
+ 18252 Conveyor Belt
+  5431 Belt Launcher
+  5371 Belt Catcher
+  2573 Pipe
+  1194 90° CW Rotator
+   884 Cutter
+   803 Trash
+   614 Conveyor Lift
+   604 Swapper
+   594 90° CCW Rotator
+   464 Stacker
+   396 Fluid Catcher
+   248 Fluid Launcher
+   204 180° Rotator
+   160 Overflow Splitter
+   156 Belt Reader
+   149 Display
+   144 Painter
+   144 Pin Pusher
+   128 Stacker (Bent)
+   115 Vertical Pipe
+   108 Fluid Tank
+    96 Crystal Generator
+    87 Label
+    80 Color Mixer
+    80 Extractor
+    72 Half Destroyer
+    64 Pump
+    48 Wire
+     5 Signal Producer
+
+INTERNAL VARIANT COUNT 76 of 126
+UNUSED INTERNAL VARIANTS: ['BeltFilterDefaultInternalVariant', 'BeltFilterDefaultInternalVariantMirrored', 'ButtonDefaultInternalVariant', 'ControlledSignalReceiverInternalVariant', 'ControlledSignalReceiverInternalVariantMirrored', 'ControlledSignalTransmitterInternalVariant', 'ControlledSignalTransmitterInternalVariantMirrored', 'LogicGateAndInternalVariant', 'LogicGateCompareInternalVariant', 'LogicGateCompareInternalVariantMirrored', 'LogicGateIfInternalVariant', 'LogicGateIfInternalVariantMirrored', 'LogicGateNotInternalVariant', 'LogicGateOrInternalVariant', 'LogicGateXOrInternalVariant', 'PipeLift', 'PipeLiftInverter', 'PipeUp', 'PipeGateDefaultInternalVariant', 'PipeGateDefaultInternalVariantMirrored', 'SandboxFluidProducerDefaultInternalVariant', 'SandboxItemProducerDefaultInternalVariant', 'VirtualAnalyzerDefaultInternalVariant', 'VirtualAnalyzerDefaultInternalVariantMirrored', 'VirtualCrystalGeneratorDefaultInternalVariant', 'VirtualCrystalGeneratorDefaultInternalVariantMirrored', 'VirtualHalfCutterDefaultInternalVariant', 'VirtualHalvesSwapperDefaultInternalVariant', 'VirtualPainterDefaultInternalVariant', 'VirtualPainterDefaultInternalVariantMirrored', 'VirtualPinPusherDefaultInternalVariant', 'VirtualRotatorDefaultInternalVariant', 'VirtualStackerDefaultInternalVariant', 'VirtualStackerDefaultInternalVariantMirrored', 'VirtualUnstackerDefaultInternalVariant', 'VirtualUnstackerDefaultInternalVariantMirrored', 'WireDefaultBridgeInternalVariant', 'WireDefaultJunctionInternalVariant', 'WireDefaultCrossInternalVariant', 'WireDefault1UpBackwardInternalVariant', 'WireDefault1UpForwardInternalVariant', 'WireDefault1UpLeftInternalVariant', 'WireDefault1UpLeftInternalVariantMirrored', 'WireDefault2UpBackwardInternalVariant', 'WireDefault2UpForwardInternalVariant', 'WireDefault2UpLeftInternalVariant', 'WireDefault2UpLeftInternalVariantMirrored', 'WireGlobalTransmitterReceiverInternalVariant', 'WireTransmitterReceiverInternalVariant', 'WireTransmitterSenderInternalVariant']
+
+UNUSED BUILDING VARIANTS: ['BeltFilterDefaultVariant', 'ButtonDefaultVariant', 'ControlledSignalReceiverVariant', 'ControlledSignalTransmitterVariant', 'LogicGateAndVariant', 'LogicGateCompareVariant', 'LogicGateIfVariant', 'LogicGateNotVariant', 'LogicGateOrVariant', 'LogicGateXOrVariant', 'PipeGateDefaultVariant', 'SandboxFluidProducerDefaultVariant', 'SandboxItemProducerDefaultVariant', 'VirtualAnalyzerDefaultVariant', 'VirtualCrystalGeneratorDefaultVariant', 'VirtualHalfCutterDefaultVariant', 'VirtualHalvesSwapperDefaultVariant', 'VirtualPainterDefaultVariant', 'VirtualPinPusherDefaultVariant', 'VirtualRotatorDefaultVariant', 'VirtualStackerDefaultVariant', 'VirtualUnstackerDefaultVariant', 'WireBridgeVariant', 'WireGlobalTransmitterReceiverVariant', 'WireTransmitterReceiverVariant', 'WireTransmitterSenderVariant']

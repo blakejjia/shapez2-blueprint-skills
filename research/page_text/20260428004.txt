@@ -1,0 +1,70 @@
+FSB Platforms — Trash | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints FSB Platforms — Trash Blueprint
+ FSB Platforms — Trash
+ NyxShaper Uploaded Mar 12, 2026 1.0 576 downloads 
+ Like blueprint Likes
+ 144
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ Screenshot Full size 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-1-H4sIAFXwv2YA/6xcf2/bNhD9LsT+FAqRlGjSQP+IlxUNEBRp2mVbi6BQEqVVocqFLK/IAn/3yfOPyLHU6e5dC8QIyvd493i8O5GqH9WVmuo4pJGaXajpo/qlefieq6k6W5RZdacidXY7r9b/cJo1mZp+VEX7+7TMHubL5sX5fx+f3szrb1n5SauoWpbl5sdm3M2yKO+K6vOL93W2+HKa32fLsrnK6iKrGnW9itRvVVMX+aIlflSXamoi9b6d/IhXzbq2zbasQ9ZdlFlz32IXBwYtvmTf8+nlcvP3aPY/Wx0mkfqr/dBRx5ZZXjYX87q5zG/z4u+8PquavK6ycudFpH5tR52cvHypVtEBTSxC40VYgoxLrTLn7YeYPmJkXpArSDq5UcxIKmYEFTOCiqFcese1xncTxnPsIWCtylhE2t3gloyLebjAg3k2rC98t9hX8/pHVt8NUSRDFOfFfaNP5z+q/yFIf7aFKDYE1Iah/EIxoo+DaIUWsELzrbA9JW1MLNmeGjYeF3gwT4WlP0tl9IhnUlicwgxRrNfZEPedwfcdpETAlQioEkO1krH7IS0wDjPIQVRDC6ihBdTQAmpovhpuoMEfN78b6Osp6ICAPWQ3VImcQE11eG/g8BbHCUSiE9jbDs+VDi48fuPIpNtqjmvdX38+Wf/Zt+9BjGnX10tQxWJUT0rtQ09ILxm+jmpChLEw4YGCRlhBI62gkVZQ0MLNYujxfXLMwwUebLvQKXWelOxQSj4sYCH64n9cht5yJMccYx/gYgErYtSKgBsRUBs8boMXssEST2YCD7ZbNzJOY7i0P18xIh7jsAIc5phj7MNCLKBGLKBGLKBGjKoRcDECrkXApQioEh5XwuNKeFwJL6SEQ9bBQfHsoNzgENkcXgudQE13At2Jw0uqw3ekE8hvTqBiIBz7Y1x+j2+6t2AIhdYCHDHOsT+sEdBEhujpJExCHxmm/SGOjEpGTCUjppIRODyg3mN53jWWZ91iJZ1DWk1EBRZq6xgZptmww2gflRTTHvDI561kYJdR5o3Z8wZg2sCe1QOzesasrluzRsSCI76m4ahvabiD8kWNToNEJxXsEPCkBzyy804G8ip9XzA9jhGPY7bHAXA4AP4GwN3A9tYD3nrAWw946xne2udd86j57PNGmYDq9rUUmGbBeBndAjXIInXTIsXeAhFkgb1mkbxkkTS+fW403ZYKui8SYPJSREHMt71K+6MGIa1k+LwsXRD2tqueEVbPyKpnZNUTs86zLm08787G865emLCE+t5kzIIFFspjqL4NRDiZTI8ZSHeeiAUBtOBpmdgmbCkAGzRug5axwfHeenCslx4c650HHirpT3TkKEcYHMwwOWYg3S0iKgRYhQCrEEAVDna7wXc7ROFwCkAJjSuhcSU0roSWUcIi62CBaLZAPrCIZBaveRau3BbuPixeNi2+Ey2c1SxcHXAbArXwkwGEM+pA/q+Hdv+2BRFBeBowZERKtirlzpGQ/UjJWhEQCRmRUhGOKq6jajuhAhKqSQlzhoQKGC8rdx1SqqzUGSbE8Y5oEHV8QrQnIS4BdY2p41PieEccP6FmJEdNSGQA2aSEOkNCTZEJNUOSAeQc7KiACTGyd+9BZjd5OTB+c9Q4ezv7/fbbq3+y7hcZJDSO05NZkb+bfb2xb5rsjw8PN+a25bqO1KyosvrhKq8XxfpbTtZf07JaXa9W/wogwABIMyfDtUUAAA== 
+ Blueprint details
+ Details
+ Tags
+ Processing 3 layers Platform footprint Space unlocked FSB (full space belt) 
+ Catalog footprint Platform 
+ Height tier 3 layers 
+ Stage gate Space unlocked 
+ Throughput FSB (full space belt) 
+ Legacy milestone Endgame · island (seed) : Platform 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Layout_Normal_1 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ FSB Platforms — Stacker 1.0 
+ FSB Platform Stacker 
+ makoV 600 151 
+ FSB Platforms — Cutter (Make Top) 1.0 
+ FSB Platform Cutter 
+ QuadStack 568 142 
+ FSB Platforms — Swap Diagonal Corners 1.0 
+ FSB Platform Diagonal 
+ PaperMill 560 140 
+ FSB Platforms — Painter 1.0 
+ FSB Platform Painter 
+ RotorCore 592 148 
+ FSB Platforms — Color Mixer 1.0 
+ FSB Platform Mixer 
+ beltWalker 584 146 
+ USB Platforms — Stacker 1.0 
+ USB Platform Stacker 
+ DrPipe 552 138 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

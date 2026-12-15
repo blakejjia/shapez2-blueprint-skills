@@ -1,0 +1,70 @@
+FSB Mgmt — Turn Crossing Belt (FSB Management — Turn Crossing) | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints FSB Mgmt — Turn Crossing Belt (FSB Management — Turn Crossing) Blueprint
+ FSB Mgmt — Turn Crossing Belt (FSB Management — Turn Crossing)
+ beltWalker Uploaded Nov 21, 2025 1.0 392 downloads 
+ Like blueprint Likes
+ 98
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ Screenshot Full size 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-1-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 
+ Blueprint details
+ Details
+ Tags
+ Logistics 2 layers Platform footprint Space unlocked FSB (full space belt) 
+ Catalog footprint Platform 
+ Height tier 2 layers 
+ Stage gate Space unlocked 
+ Throughput FSB (full space belt) 
+ Legacy milestone Endgame · island (seed) : Platform 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Layout_Normal_1 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ FSB Mgmt — Straight Crossing Belt (FSB Management — Straight Crossing) 1.0 
+ FSB Belt Mgmt 
+ SamEllis 416 104 
+ FSB Mgmt — Turn Crossing Mixed (FSB Management — Turn Crossing) 1.0 
+ FSB Mgmt Crossing 
+ NyxShaper 384 96 
+ FSB Mgmt — Turn Crossing Pipe (FSB Management — Turn Crossing) 1.0 
+ FSB Pipe Mgmt 
+ QuadStack 376 94 
+ FSB Mgmt — Straight Crossing Mixed (FSB Management — Straight Crossing) 1.0 
+ FSB Mgmt Crossing 
+ makoV 408 102 
+ FSB Mgmt — Straight Crossing Pipe (FSB Management — Straight Crossing) 1.0 
+ FSB Pipe Mgmt 
+ RotorCore 400 100 
+ Belt 1-2 Split Corner (FSB Management — Belt Splitters) 1.0 
+ Belt Split Corner 
+ NyxShaper 512 128 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

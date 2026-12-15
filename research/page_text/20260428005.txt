@@ -1,0 +1,70 @@
+FSB Platforms — Cutter (Make Top) | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints FSB Platforms — Cutter (Make Top) Blueprint
+ FSB Platforms — Cutter (Make Top)
+ QuadStack Uploaded Feb 19, 2026 1.0 568 downloads 
+ Like blueprint Likes
+ 142
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ Screenshot Full size 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-1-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 
+ Blueprint details
+ Details
+ Tags
+ Processing 3 layers Platform footprint Space unlocked FSB (full space belt) 
+ Catalog footprint Platform 
+ Height tier 3 layers 
+ Stage gate Space unlocked 
+ Throughput FSB (full space belt) 
+ Legacy milestone Endgame · island (seed) : Platform 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Layout_Normal_1 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ FSB Platforms — Stacker 1.0 
+ FSB Platform Stacker 
+ makoV 600 151 
+ FSB Platforms — Trash 1.0 
+ FSB Platform Trash 
+ NyxShaper 576 144 
+ FSB Platforms — Swap Diagonal Corners 1.0 
+ FSB Platform Diagonal 
+ PaperMill 560 140 
+ FSB Platforms — Painter 1.0 
+ FSB Platform Painter 
+ RotorCore 592 148 
+ FSB Platforms — Color Mixer 1.0 
+ FSB Platform Mixer 
+ beltWalker 584 146 
+ USB Platforms — Stacker 1.0 
+ USB Platform Stacker 
+ DrPipe 552 138 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

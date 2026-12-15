@@ -1,0 +1,77 @@
+Stacker module (1×2) — same-side in, exit forward-right [2-layer only] | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints Stacker module (1×2) — same-side in, exit forward-right [2-layer only] Blueprint
+ Stacker module (1×2) — same-side in, exit forward-right [2-layer only]
+ SamEllis Uploaded Mar 12, 2026 1.0 91 downloads 
+ Like blueprint Likes
+ 11
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ No screenshot uploaded
+ No image 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-3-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 
+ Blueprint details
+ Details
+ Tags
+ Logistics 2 layers 1x2 footprint Space unlocked USB (unstacked) 
+ Catalog footprint 1x2 
+ Height tier 2 layers 
+ Stage gate Space unlocked 
+ Throughput USB (unstacked) 
+ Legacy milestone Endgame · island (seed) : 1x2 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Foundation_1x2 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ No screenshot uploaded
+ Stacker module (1×2) — same-side in, exit forward-left [2-layer only] 1.0 
+ Same-side In Exit 
+ makoV 102 14 
+ No screenshot uploaded
+ Stacker module (1×2) — same-side in, exit forward-right [3-layer only] 1.0 
+ Same-side In Exit 
+ beltWalker 124 20 
+ No screenshot uploaded
+ Stacker module (1×2) — same-side in, exit forward-left [3-layer only] 1.0 
+ Same-side In Exit 
+ NyxShaper 135 23 
+ No screenshot uploaded
+ Swapper tile (1×2) — scrap reclaim, same-side in/out [unrestricted] 1.0 
+ Swap Scrap Reclaim 
+ PaperMill 281 59 
+ No screenshot uploaded
+ Swapper tile (1×2) — same-side in and out [unrestricted] 1.0 
+ Swap Same-side In 
+ QuadStack 270 56 
+ No screenshot uploaded
+ Curved stacker tile (1×1) — down / side-up orientation [2-layer only] 1.0 
+ Down Side-up Orientation 
+ RotorCore 113 17 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

@@ -1,0 +1,381 @@
+=== BUILDINGS ===
+BeltDefaultVariant | Conveyor Belt
+    BeltDefaultForwardInternalVariant tiles=[(0, 0, 0)]
+    BeltDefaultLeftInternalVariant tiles=[(0, 0, 0)]
+    BeltDefaultLeftInternalVariantMirrored tiles=[(0, 0, 0)]
+BeltFilterDefaultVariant | Belt Filter
+    BeltFilterDefaultInternalVariant tiles=[(0, 0, 0)]
+    BeltFilterDefaultInternalVariantMirrored tiles=[(0, 0, 0)]
+BeltPortReceiverVariant | Belt Catcher
+    BeltPortReceiverInternalVariant tiles=[(0, 0, 0)]
+BeltPortSenderVariant | Belt Launcher
+    BeltPortSenderInternalVariant tiles=[(0, 0, 0)]
+BeltReaderDefaultVariant | Belt Reader
+    BeltReaderDefaultInternalVariant tiles=[(0, 0, 0)]
+    BeltReaderDefaultInternalVariantMirrored tiles=[(0, 0, 0)]
+ButtonDefaultVariant | Button
+    ButtonDefaultInternalVariant tiles=[(0, 0, 0)]
+ConstantSignalDefaultVariant | Signal Producer
+    ConstantSignalDefaultInternalVariant tiles=[(0, 0, 0)]
+ControlledSignalReceiverVariant | Global Signal Receiver
+    ControlledSignalReceiverInternalVariant tiles=[(0, 0, 0), (-1, 0, 0), (1, 0, 0), (0, 1, 0), (-1, 1, 0), (1, 1, 0), (0, -1, 0), (-1, -1, 0), (1, -1, 0), (0, 0, 1), (-1, 0, 1), (1, 0, 1), (0, 1, 1), (-1, 1, 1), (1, 1, 1), (0, -1, 1), (-1, -1, 1), (1, -1, 1), (0, 0, 2), (-1, 0, 2), (1, 0, 2), (0, 1, 2), (-1, 1, 2), (1, 1, 2), (0, -1, 2), (-1, -1, 2), (1, -1, 2)]
+    ControlledSignalReceiverInternalVariantMirrored tiles=[(0, 0, 0), (-1, 0, 0), (1, 0, 0), (0, -1, 0), (-1, -1, 0), (1, -1, 0), (0, 1, 0), (-1, 1, 0), (1, 1, 0), (0, 0, 1), (-1, 0, 1), (1, 0, 1), (0, -1, 1), (-1, -1, 1), (1, -1, 1), (0, 1, 1), (-1, 1, 1), (1, 1, 1), (0, 0, 2), (-1, 0, 2), (1, 0, 2), (0, -1, 2), (-1, -1, 2), (1, -1, 2), (0, 1, 2), (-1, 1, 2), (1, 1, 2)]
+ControlledSignalTransmitterVariant | Global Signal Transmitter
+    ControlledSignalTransmitterInternalVariant tiles=[(0, 0, 0), (-1, 0, 0), (1, 0, 0), (0, 1, 0), (-1, 1, 0), (1, 1, 0), (0, -1, 0), (-1, -1, 0), (1, -1, 0), (0, 0, 1), (-1, 0, 1), (1, 0, 1), (0, 1, 1), (-1, 1, 1), (1, 1, 1), (0, -1, 1), (-1, -1, 1), (1, -1, 1), (0, 0, 2), (-1, 0, 2), (1, 0, 2), (0, 1, 2), (-1, 1, 2), (1, 1, 2), (0, -1, 2), (-1, -1, 2), (1, -1, 2)]
+    ControlledSignalTransmitterInternalVariantMirrored tiles=[(0, 0, 0), (-1, 0, 0), (1, 0, 0), (0, -1, 0), (-1, -1, 0), (1, -1, 0), (0, 1, 0), (-1, 1, 0), (1, 1, 0), (0, 0, 1), (-1, 0, 1), (1, 0, 1), (0, -1, 1), (-1, -1, 1), (1, -1, 1), (0, 1, 1), (-1, 1, 1), (1, 1, 1), (0, 0, 2), (-1, 0, 2), (1, 0, 2), (0, -1, 2), (-1, -1, 2), (1, -1, 2), (0, 1, 2), (-1, 1, 2), (1, 1, 2)]
+CrystalGeneratorDefaultVariant | Crystal Generator
+    CrystalGeneratorDefaultInternalVariant tiles=[(0, 0, 0), (0, 0, 1), (0, 1, 0)]
+    CrystalGeneratorDefaultInternalVariantMirrored tiles=[(0, 0, 0), (0, 0, 1), (0, -1, 0)]
+CutterDefaultVariant | Cutter
+    CutterDefaultInternalVariant tiles=[(0, 0, 0), (0, -1, 0)]
+    CutterDefaultInternalVariantMirrored tiles=[(0, 0, 0), (0, 1, 0)]
+CutterHalfVariant | Half Destroyer
+    CutterHalfInternalVariant tiles=[(0, 0, 0)]
+DisplayDefaultVariant | Display
+    DisplayDefaultInternalVariant tiles=[(0, 0, 0)]
+ExtractorDefaultVariant | Extractor
+    ExtractorDefaultInternalVariant tiles=[(0, 0, 0)]
+FluidPortReceiverVariant | Fluid Catcher
+    FluidPortReceiverInternalVariant tiles=[(0, 0, 0)]
+FluidPortSenderVariant | Fluid Launcher
+    FluidPortSenderInternalVariant tiles=[(0, 0, 0)]
+FluidStorageDefaultVariant | Fluid Tank
+    FluidStorageDefaultInternalVariant tiles=[(-1, 0, 0), (-1, -1, 0), (0, 0, 0), (0, -1, 0)]
+    FluidStorageDefaultInternalVariantMirrored tiles=[(-1, 0, 0), (-1, 1, 0), (0, 0, 0), (0, 1, 0)]
+HalvesSwapperDefaultVariant | Swapper
+    HalvesSwapperDefaultInternalVariant tiles=[(0, -1, 0), (0, 0, 0)]
+LabelDefaultVariant | Label
+    LabelDefaultInternalVariant tiles=[(-1, 0, 0), (0, 0, 0), (1, 0, 0), (-2, 0, 0), (2, 0, 0)]
+Lift1LayerVariant | Conveyor Lift
+    Lift1DownBackwardInternalVariant tiles=[(0, 0, -1), (0, 0, 0)]
+    Lift1DownForwardInternalVariant tiles=[(0, 0, -1), (0, 0, 0)]
+    Lift1DownLeftInternalVariant tiles=[(0, 0, -1), (0, 0, 0)]
+    Lift1DownLeftInternalVariantMirrored tiles=[(0, 0, -1), (0, 0, 0)]
+    Lift1UpBackwardInternalVariant tiles=[(0, 0, 0), (0, 0, 1)]
+    Lift1UpForwardInternalVariant tiles=[(0, 0, 0), (0, 0, 1)]
+    Lift1UpLeftInternalVariant tiles=[(0, 0, 0), (0, 0, 1)]
+    Lift1UpLeftInternalVariantMirrored tiles=[(0, 0, 0), (0, 0, 1)]
+Lift2LayerVariant | Conveyor Lift
+    Lift2DownBackwardInternalVariant tiles=[(0, 0, -2), (0, 0, -1), (0, 0, 0)]
+    Lift2DownForwardInternalVariant tiles=[(0, 0, -2), (0, 0, -1), (0, 0, 0)]
+    Lift2DownLeftInternalVariant tiles=[(0, 0, -2), (0, 0, -1), (0, 0, 0)]
+    Lift2DownLeftInternalVariantMirrored tiles=[(0, 0, -2), (0, 0, -1), (0, 0, 0)]
+    Lift2UpBackwardInternalVariant tiles=[(0, 0, 0), (0, 0, 1), (0, 0, 2)]
+    Lift2UpForwardInternalVariant tiles=[(0, 0, 0), (0, 0, 1), (0, 0, 2)]
+    Lift2UpLeftInternalVariant tiles=[(0, 0, 0), (0, 0, 1), (0, 0, 2)]
+    Lift2UpLeftInternalVariantMirrored tiles=[(0, 0, 0), (0, 0, 1), (0, 0, 2)]
+LogicGateAndVariant | AND Gate
+    LogicGateAndInternalVariant tiles=[(0, 0, 0)]
+LogicGateCompareVariant | Comparison
+    LogicGateCompareInternalVariant tiles=[(0, 0, 0)]
+    LogicGateCompareInternalVariantMirrored tiles=[(0, 0, 0)]
+LogicGateIfVariant | Gate
+    LogicGateIfInternalVariant tiles=[(0, 0, 0)]
+    LogicGateIfInternalVariantMirrored tiles=[(0, 0, 0)]
+LogicGateNotVariant | NOT Gate
+    LogicGateNotInternalVariant tiles=[(0, 0, 0)]
+LogicGateOrVariant | OR Gate
+    LogicGateOrInternalVariant tiles=[(0, 0, 0)]
+LogicGateXOrVariant | XOR Gate
+    LogicGateXOrInternalVariant tiles=[(0, 0, 0)]
+Merger2To1Variant | Conveyor Belt
+    Merger2To1LInternalVariant tiles=[(0, 0, 0)]
+    Merger2To1LInternalVariantMirrored tiles=[(0, 0, 0)]
+Merger3To1Variant | Conveyor Belt
+    Merger3To1InternalVariant tiles=[(0, 0, 0)]
+MergerTShapeVariant | Conveyor Belt
+    MergerTShapeInternalVariant tiles=[(0, 0, 0)]
+MixerDefaultVariant | Color Mixer
+    MixerDefaultInternalVariant tiles=[(0, 0, 0), (1, 0, 0), (2, 0, 0), (0, -1, 0), (1, -1, 0)]
+    MixerDefaultInternalVariantMirrored tiles=[(0, 0, 0), (1, 0, 0), (2, 0, 0), (0, 1, 0), (1, 1, 0)]
+PainterDefaultVariant | Painter
+    PainterDefaultInternalVariant tiles=[(0, 0, 0), (0, 1, 0)]
+    PainterDefaultInternalVariantMirrored tiles=[(0, 0, 0), (0, -1, 0)]
+PinPusherDefaultVariant | Pin Pusher
+    PinPusherDefaultInternalVariant tiles=[(0, 0, 0)]
+Pipe1LayerVariant | Vertical Pipe
+    PipeUpBackwardInternalVariant tiles=[(0, 0, 0), (0, 0, 1)]
+    PipeUpForwardInternalVariant tiles=[(0, 0, 0), (0, 0, 1)]
+    PipeUpLeftInternalVariant tiles=[(0, 0, 0), (0, 0, 1)]
+    PipeUpLeftInternalVariantMirrored tiles=[(0, 0, 0), (0, 0, 1)]
+Pipe2LayerVariant | Vertical Pipe
+    Pipe2UpBackwardInternalVariant tiles=[(0, 0, 0), (0, 0, 1), (0, 0, 2)]
+    Pipe2UpForwardInternalVariant tiles=[(0, 0, 0), (0, 0, 1), (0, 0, 2)]
+    Pipe2UpLeftInternalVariant tiles=[(0, 0, 0), (0, 0, 1), (0, 0, 2)]
+    Pipe2UpLeftInternalVariantMirrored tiles=[(0, 0, 0), (0, 0, 1), (0, 0, 2)]
+PipeDefaultVariant | Pipe
+    PipeForwardInternalVariant tiles=[(0, 0, 0)]
+    PipeLeftInternalVariant tiles=[(0, 0, 0)]
+    PipeLeftInternalVariantMirrored tiles=[(0, 0, 0)]
+    PipeLift tiles=[(0, 0, 0)]
+    PipeLiftInverter tiles=[(0, 0, 0)]
+    PipeUp tiles=[(0, 0, 0)]
+    PipeJunctionInternalVariant tiles=[(0, 0, 0)]
+    PipeCrossInternalVariant tiles=[(0, 0, 0)]
+PipeGateDefaultVariant | Pipe Gate
+    PipeGateDefaultInternalVariant tiles=[(0, 0, 0)]
+    PipeGateDefaultInternalVariantMirrored tiles=[(0, 0, 0)]
+PumpDefaultVariant | Pump
+    PumpDefaultInternalVariant tiles=[(0, 0, 0)]
+RotatorHalfVariant | 180° Rotator
+    RotatorHalfInternalVariant tiles=[(0, 0, 0)]
+RotatorOneQuadCCWVariant | 90° CCW Rotator
+    RotatorOneQuadCCWInternalVariant tiles=[(0, 0, 0)]
+RotatorOneQuadVariant | 90° CW Rotator
+    RotatorOneQuadInternalVariant tiles=[(0, 0, 0)]
+SandboxFluidProducerDefaultVariant | Fluid Producer
+    SandboxFluidProducerDefaultInternalVariant tiles=[(0, 0, 0)]
+SandboxItemProducerDefaultVariant | Item Producer
+    SandboxItemProducerDefaultInternalVariant tiles=[(0, 0, 0)]
+Splitter1To2Variant | Conveyor Belt
+    Splitter1To2LInternalVariant tiles=[(0, 0, 0)]
+    Splitter1To2LInternalVariantMirrored tiles=[(0, 0, 0)]
+Splitter1To3Variant | Conveyor Belt
+    Splitter1To3InternalVariant tiles=[(0, 0, 0)]
+SplitterOverflowVariant | Overflow Splitter
+    SplitterOverflowLInternalVariant tiles=[(0, 0, 0)]
+    SplitterOverflowLInternalVariantMirrored tiles=[(0, 0, 0)]
+SplitterTShapeVariant | Conveyor Belt
+    SplitterTShapeInternalVariant tiles=[(0, 0, 0)]
+StackerDefaultVariant | Stacker (Bent)
+    StackerDefaultInternalVariant tiles=[(0, 0, 0), (0, 0, 1)]
+    StackerDefaultInternalVariantMirrored tiles=[(0, 0, 0), (0, 0, 1)]
+StackerStraightVariant | Stacker
+    StackerStraightInternalVariant tiles=[(0, 0, 0), (0, 0, 1)]
+TrashDefaultVariant | Trash
+    TrashDefaultInternalVariant tiles=[(0, 0, 0)]
+VirtualAnalyzerDefaultVariant | Shape Analyzer
+    VirtualAnalyzerDefaultInternalVariant tiles=[(0, 0, 0)]
+    VirtualAnalyzerDefaultInternalVariantMirrored tiles=[(0, 0, 0)]
+VirtualCrystalGeneratorDefaultVariant | Simulated Crystal Generator
+    VirtualCrystalGeneratorDefaultInternalVariant tiles=[(0, 0, 0)]
+    VirtualCrystalGeneratorDefaultInternalVariantMirrored tiles=[(0, 0, 0)]
+VirtualHalfCutterDefaultVariant | Simulated Half Destroyer
+    VirtualHalfCutterDefaultInternalVariant tiles=[(0, 0, 0)]
+VirtualHalvesSwapperDefaultVariant | Simulated Swapper
+    VirtualHalvesSwapperDefaultInternalVariant tiles=[(0, -1, 0), (0, 0, 0)]
+VirtualPainterDefaultVariant | Simulated Painter
+    VirtualPainterDefaultInternalVariant tiles=[(0, 0, 0)]
+    VirtualPainterDefaultInternalVariantMirrored tiles=[(0, 0, 0)]
+VirtualPinPusherDefaultVariant | Simulated Pin Pusher
+    VirtualPinPusherDefaultInternalVariant tiles=[(0, 0, 0)]
+VirtualRotatorDefaultVariant | Simulated Rotator
+    VirtualRotatorDefaultInternalVariant tiles=[(0, 0, 0)]
+VirtualStackerDefaultVariant | Simulated Stacker
+    VirtualStackerDefaultInternalVariant tiles=[(0, 0, 0)]
+    VirtualStackerDefaultInternalVariantMirrored tiles=[(0, 0, 0)]
+VirtualUnstackerDefaultVariant | Simulated Unstacker
+    VirtualUnstackerDefaultInternalVariant tiles=[(0, 0, 0)]
+    VirtualUnstackerDefaultInternalVariantMirrored tiles=[(0, 0, 0)]
+WireBridgeVariant | Wire Bridge
+    WireDefaultBridgeInternalVariant tiles=[(0, 0, 0)]
+WireDefaultVariant | Wire
+    WireDefaultForwardInternalVariant tiles=[(0, 0, 0)]
+    WireDefaultLeftInternalVariant tiles=[(0, 0, 0)]
+    WireDefaultLeftInternalVariantMirrored tiles=[(0, 0, 0)]
+    WireDefaultJunctionInternalVariant tiles=[(0, 0, 0)]
+    WireDefaultCrossInternalVariant tiles=[(0, 0, 0)]
+    WireDefault1UpBackwardInternalVariant tiles=[(0, 0, 0), (0, 0, 1)]
+    WireDefault1UpForwardInternalVariant tiles=[(0, 0, 0), (0, 0, 1)]
+    WireDefault1UpLeftInternalVariant tiles=[(0, 0, 0), (0, 0, 1)]
+    WireDefault1UpLeftInternalVariantMirrored tiles=[(0, 0, 0), (0, 0, 1)]
+    WireDefault2UpBackwardInternalVariant tiles=[(0, 0, 0), (0, 0, 1), (0, 0, 2)]
+    WireDefault2UpForwardInternalVariant tiles=[(0, 0, 0), (0, 0, 1), (0, 0, 2)]
+    WireDefault2UpLeftInternalVariant tiles=[(0, 0, 0), (0, 0, 1), (0, 0, 2)]
+    WireDefault2UpLeftInternalVariantMirrored tiles=[(0, 0, 0), (0, 0, 1), (0, 0, 2)]
+WireGlobalTransmitterReceiverVariant | Operator Signal Receiver
+    WireGlobalTransmitterReceiverInternalVariant tiles=[(0, 0, 0), (-1, 0, 0), (1, 0, 0), (0, 1, 0), (-1, 1, 0), (1, 1, 0), (0, -1, 0), (-1, -1, 0), (1, -1, 0), (0, 0, 1), (-1, 0, 1), (1, 0, 1), (0, 1, 1), (-1, 1, 1), (1, 1, 1), (0, -1, 1), (-1, -1, 1), (1, -1, 1), (0, 0, 2), (-1, 0, 2), (1, 0, 2), (0, 1, 2), (-1, 1, 2), (1, 1, 2), (0, -1, 2), (-1, -1, 2), (1, -1, 2)]
+WireTransmitterReceiverVariant | Signal Receiver
+    WireTransmitterReceiverInternalVariant tiles=[(0, 0, 0)]
+WireTransmitterSenderVariant | Signal Transmitter
+    WireTransmitterSenderInternalVariant tiles=[(0, 0, 0)]
+
+=== ISLANDS ===
+GROUP ShapeMinerExtractorsGroup | Shape Miner
+    Layout_ShapeMiner | Shape Miner | tiles=1 | cost=2
+GROUP ShapeMinerChainsGroup | Shape Miner Extension
+    Layout_ShapeMinerExtension | Shape Miner Extension | tiles=1 | cost=2
+GROUP FluidMinerExtractorsGroup | Fluid Miner
+    Layout_FluidMiner | Fluid Miner | tiles=1 | cost=2
+GROUP FluidMinerChainsGroup | Fluid Miner Extension
+    Layout_FluidMinerExtension | Fluid Miner Extension | tiles=1 | cost=2
+GROUP FoundationGroup_1x1 | 1x1 Foundation
+    Foundation_1x1 | 1x1 Foundation | tiles=1 | cost=1
+    Foundation_1x1_Flipped | 1x1 Foundation (Mirrored) | tiles=1 | cost=1
+GROUP FoundationGroup_1x2 | 1x2 Foundation
+    Foundation_1x2 | 1x2 Foundation | tiles=2 | cost=2
+    Foundation_1x2_Flipped | 1x2 Foundation (Mirrored) | tiles=2 | cost=2
+GROUP FoundationGroup_1x3 | 1x3 Foundation
+    Foundation_1x3 | 1x3 Foundation | tiles=3 | cost=3
+    Foundation_1x3_Flipped | 1x3 Foundation (Mirrored) | tiles=3 | cost=3
+GROUP FoundationGroup_1x4 | 1x4 Foundation
+    Foundation_1x4 | 1x4 Foundation | tiles=4 | cost=4
+    Foundation_1x4_Flipped | 1x4 Foundation (Mirrored) | tiles=4 | cost=4
+GROUP FoundationGroup_2x2 | 2x2 Foundation
+    Foundation_2x2 | 2x2 Foundation | tiles=4 | cost=4
+    Foundation_2x2_Flipped | 2x2 Foundation (Mirrored) | tiles=4 | cost=4
+GROUP FoundationGroup_2x3 | 2x3 Foundation
+    Foundation_2x3 | 2x3 Foundation | tiles=6 | cost=6
+    Foundation_2x3_Flipped | 2x3 Foundation (Mirrored) | tiles=6 | cost=6
+GROUP FoundationGroup_2x4 | 2x4 Foundation
+    Foundation_2x4 | 2x4 Foundation | tiles=8 | cost=8
+    Foundation_2x4_Flipped | 2x4 Foundation (Mirrored) | tiles=8 | cost=8
+GROUP FoundationGroup_3x3 | 3x3 Foundation
+    Foundation_3x3 | 3x3 Foundation | tiles=9 | cost=9
+    Foundation_3x3_Flipped | 3x3 Foundation (Mirrored) | tiles=9 | cost=9
+GROUP FoundationGroup_T4 | T4 Foundation
+    Foundation_T4 | T4 Foundation | tiles=4 | cost=4
+    Foundation_T4_Flipped | T4 Foundation (Mirrored) | tiles=4 | cost=4
+GROUP FoundationGroup_L3 | L3 Foundation
+    Foundation_L3 | L3 Foundation | tiles=3 | cost=3
+    Foundation_L3_Flipped | L3 Foundation (Mirrored) | tiles=3 | cost=3
+GROUP FoundationGroup_L4 | L4 Foundation
+    Foundation_L4 | L4 Foundation | tiles=4 | cost=4
+    Foundation_L4_Flipped | L4 Foundation (Mirrored) | tiles=4 | cost=4
+GROUP FoundationGroup_S4 | S4 Foundation
+    Foundation_S4 | S4 Foundation | tiles=4 | cost=4
+    Foundation_S4_Flipped | S4 Foundation (Mirrored) | tiles=4 | cost=4
+GROUP FoundationGroup_C5 | C5 Foundation
+    Foundation_C5 | C5 Foundation | tiles=5 | cost=5
+    Foundation_C5_Flipped | C5 Foundation (Mirrored) | tiles=5 | cost=5
+GROUP RailLiftUp1X1X2Group | Rail Up 1 Floor
+    Layout_RailLiftUp1X1X2 | Rail | tiles=2 | cost=0
+GROUP RailLiftDown1X1X2Group | Rail Down 1 Floor
+    Layout_RailLiftDown1X1X2 | Rail | tiles=2 | cost=0
+GROUP RailLiftUp1X1X3Group | Rail Up 2 Floors
+    Layout_RailLiftUp1X1X3 | Rail | tiles=3 | cost=0
+GROUP RailLiftDown1X1X3Group | Rail Down 2 Floors
+    Layout_RailLiftDown1X1X3 | Rail | tiles=3 | cost=0
+GROUP TrainLaunchersGroup | Train Launcher
+    Layout_TrainLauncher | Train Launcher | tiles=1 | cost=0
+GROUP TrainCatchersGroup | Train Catcher
+    Layout_TrainCatcher | Train Catcher | tiles=1 | cost=0
+GROUP TrainShapeLoadersGroup | Shape Loader
+    Layout_TrainLoader_Shapes | Shape Loader | tiles=2 | cost=2
+    Layout_TrainLoader_Shapes_Flipped | Shape Loader (Mirrored) | tiles=2 | cost=2
+GROUP TrainShapeUnloadersGroup | Shape Unloader
+    Layout_TrainUnloader_Shapes | Shape Unloader | tiles=2 | cost=2
+    Layout_TrainUnloader_Shapes_Flipped | Shape Unloader (Mirrored) | tiles=2 | cost=2
+GROUP TrainShapeTransferGroup | Shape Wagon Transfer
+    Layout_TrainTransfer_Shape | Shape Wagon Transfer | tiles=2 | cost=2
+    Layout_TrainTransfer_Shape_Flipped | Shape Wagon Transfer (Mirrored) | tiles=2 | cost=2
+GROUP TrainFluidLoadersGroup | Fluid Loader
+    Layout_TrainLoader_Fluids | Fluid Loader | tiles=2 | cost=2
+    Layout_TrainLoader_Fluids_Flipped | Fluid Loader (Mirrored) | tiles=2 | cost=2
+GROUP TrainFluidUnloadersGroup | Fluid Unloader
+    Layout_TrainUnloader_Fluids | Fluid Unloader | tiles=2 | cost=2
+    Layout_TrainUnloader_Fluids_Flipped | Fluid Unloader (Mirrored) | tiles=2 | cost=2
+GROUP TrainFluidTransferGroup | Fluid Wagon Transfer
+    Layout_TrainTransfer_Fluid | Fluid Wagon Transfer | tiles=2 | cost=2
+    Layout_TrainTransfer_Fluid_Flipped | Fluid Wagon Transfer (Mirrored) | tiles=2 | cost=2
+GROUP TrainQuickStationsGroup | Quick Stop
+    Layout_TrainQuickStation | Quick Stop | tiles=1 | cost=0
+GROUP TrainWaitStationsGroup | Wait Stop
+    Layout_TrainWaitStation | Wait Stop | tiles=1 | cost=0
+GROUP ShapeCargoFactoriesGroup | Shape Wagon
+    Layout_TrainShapeWagonExtension | Shape Wagon | tiles=1 | cost=3
+GROUP FluidCargoFactoriesGroup | Fluid Wagon
+    Layout_TrainFluidWagonExtension | Fluid Wagon | tiles=1 | cost=3
+GROUP FillerCargoFactoriesGroup | Filler Wagon
+    Layout_TrainFillerWagonExtension | Filler Wagon | tiles=1 | cost=1
+GROUP TrainTwistersGroup | Rail Twister
+    Layout_TrainTwister | Rail Twister | tiles=5 | cost=0
+GROUP TrainLoopsGroup | Rail Loop
+    Layout_TrainRollerCoasterLoop | Rail Loop | tiles=4 | cost=0
+    Layout_TrainRollerCoasterLoop_Flipped | Rail Loop (Mirrored) | tiles=4 | cost=0
+GROUP RailLiftUp2X1X2Group | Long Rail Up
+    Layout_RailLiftUp2X1X2 | Long Rail Up | tiles=2 | cost=0
+GROUP RailLiftDown2X1X2Group | Long Rail Down
+    Layout_RailLiftDown2X1X2 | Long Rail Down | tiles=2 | cost=0
+GROUP HUB | Vortex
+    Layout_HUB | Vortex | tiles=18 | cost=0
+GROUP SpaceBeltsGroup | Space Belt
+    SpaceBelt_Forward | Space Belt | tiles=1 | cost=0.5
+    SpaceBelt_LeftTurn | Space Belt | tiles=1 | cost=0.5
+    SpaceBelt_RightTurn | Space Belt | tiles=1 | cost=0.5
+    SpaceBelt_LeftFwdSplitter | Space Belt | tiles=1 | cost=0.5
+    SpaceBelt_RightFwdSplitter | Space Belt | tiles=1 | cost=0.5
+    SpaceBelt_YSplitter | Space Belt | tiles=1 | cost=0.5
+    SpaceBelt_TripleSplitter | Space Belt | tiles=1 | cost=0.5
+    SpaceBelt_RightFwdMerger | Space Belt | tiles=1 | cost=0.5
+    SpaceBelt_LeftFwdMerger | Space Belt | tiles=1 | cost=0.5
+    SpaceBelt_YMerger | Space Belt | tiles=1 | cost=0.5
+    SpaceBelt_TripleMerger | Space Belt | tiles=1 | cost=0.5
+    SpaceBelt_Lift1UpForward | Space Belt | tiles=2 | cost=0.5
+    SpaceBelt_Lift1UpLeft | Space Belt | tiles=2 | cost=0.5
+    SpaceBelt_Lift1UpRight | Space Belt | tiles=2 | cost=0.5
+    SpaceBelt_Lift1UpBackward | Space Belt | tiles=2 | cost=0.5
+    SpaceBelt_Lift1DownForward | Space Belt | tiles=2 | cost=0.5
+    SpaceBelt_Lift1DownLeft | Space Belt | tiles=2 | cost=0.5
+    SpaceBelt_Lift1DownRight | Space Belt | tiles=2 | cost=0.5
+    SpaceBelt_Lift1DownBackward | Space Belt | tiles=2 | cost=0.5
+    SpaceBelt_Lift2UpForward | Space Belt | tiles=3 | cost=0.5
+    SpaceBelt_Lift2UpLeft | Space Belt | tiles=3 | cost=0.5
+    SpaceBelt_Lift2UpRight | Space Belt | tiles=3 | cost=0.5
+    SpaceBelt_Lift2UpBackward | Space Belt | tiles=3 | cost=0.5
+    SpaceBelt_Lift2DownForward | Space Belt | tiles=3 | cost=0.5
+    SpaceBelt_Lift2DownLeft | Space Belt | tiles=3 | cost=0.5
+    SpaceBelt_Lift2DownRight | Space Belt | tiles=3 | cost=0.5
+    SpaceBelt_Lift2DownBackward | Space Belt | tiles=3 | cost=0.5
+GROUP SpacePipesGroup | Space Pipe
+    SpacePipe_Forward | Space Pipe | tiles=1 | cost=0.5
+    SpacePipe_LeftTurn | Space Pipe | tiles=1 | cost=0.5
+    SpacePipe_RightTurn | Space Pipe | tiles=1 | cost=0.5
+    SpacePipe_LeftFwdSplitter | Space Pipe | tiles=1 | cost=0.5
+    SpacePipe_RightFwdSplitter | Space Pipe | tiles=1 | cost=0.5
+    SpacePipe_YSplitter | Space Pipe | tiles=1 | cost=0.5
+    SpacePipe_TripleSplitter | Space Pipe | tiles=1 | cost=0.5
+    SpacePipe_RightFwdMerger | Space Pipe | tiles=1 | cost=0.5
+    SpacePipe_LeftFwdMerger | Space Pipe | tiles=1 | cost=0.5
+    SpacePipe_YMerger | Space Pipe | tiles=1 | cost=0.5
+    SpacePipe_TripleMerger | Space Pipe | tiles=1 | cost=0.5
+    SpacePipe_Lift1UpForward | Space Pipe | tiles=2 | cost=0.5
+    SpacePipe_Lift1UpLeft | Space Pipe | tiles=2 | cost=0.5
+    SpacePipe_Lift1UpRight | Space Pipe | tiles=2 | cost=0.5
+    SpacePipe_Lift1UpBackward | Space Pipe | tiles=2 | cost=0.5
+    SpacePipe_Lift1DownForward | Space Pipe | tiles=2 | cost=0.5
+    SpacePipe_Lift1DownLeft | Space Pipe | tiles=2 | cost=0.5
+    SpacePipe_Lift1DownRight | Space Pipe | tiles=2 | cost=0.5
+    SpacePipe_Lift1DownBackward | Space Pipe | tiles=2 | cost=0.5
+    SpacePipe_Lift2UpForward | Space Pipe | tiles=3 | cost=0.5
+    SpacePipe_Lift2UpLeft | Space Pipe | tiles=3 | cost=0.5
+    SpacePipe_Lift2UpRight | Space Pipe | tiles=3 | cost=0.5
+    SpacePipe_Lift2UpBackward | Space Pipe | tiles=3 | cost=0.5
+    SpacePipe_Lift2DownForward | Space Pipe | tiles=3 | cost=0.5
+    SpacePipe_Lift2DownLeft | Space Pipe | tiles=3 | cost=0.5
+    SpacePipe_Lift2DownRight | Space Pipe | tiles=3 | cost=0.5
+    SpacePipe_Lift2DownBackward | Space Pipe | tiles=3 | cost=0.5
+GROUP RedRailGroup | Red Rail Configurator
+    Rail_Forward | Rail | tiles=1 | cost=0
+    Rail_LeftTurn | Rail | tiles=1 | cost=0
+    Rail_RightTurn | Rail | tiles=1 | cost=0
+    Rail_LeftFwdSplitter | Rail | tiles=1 | cost=0
+    Rail_RightFwdSplitter | Rail | tiles=1 | cost=0
+    Rail_YSplitter | Rail | tiles=1 | cost=0
+    Rail_YSplitterFlipped | Rail | tiles=1 | cost=0
+    Rail_TripleSplitter | Rail | tiles=1 | cost=0
+    Rail_TripleSplitterFlipped | Rail | tiles=1 | cost=0
+    Rail_RightFwdMerger | Rail | tiles=1 | cost=0
+    Rail_LeftFwdMerger | Rail | tiles=1 | cost=0
+    Rail_YMerger | Rail | tiles=1 | cost=0
+    Rail_TripleMerger | Rail | tiles=1 | cost=0
+GROUP RedTrainProducerGroup | Red Locomotive
+    Layout_TrainProducer_Red | Red Locomotive | tiles=2 | cost=5
+GROUP BlueTrainProducerGroup | Blue Locomotive
+    Layout_TrainProducer_Blue | Blue Locomotive | tiles=2 | cost=5
+GROUP GreenTrainProducerGroup | Green Locomotive
+    Layout_TrainProducer_Green | Green Locomotive | tiles=2 | cost=5
+GROUP WhiteTrainProducerGroup | White Locomotive
+    Layout_TrainProducer_White | White Locomotive | tiles=2 | cost=5
+GROUP CyanTrainProducerGroup | Cyan Locomotive
+    Layout_TrainProducer_Cyan | Cyan Locomotive | tiles=2 | cost=5
+GROUP MagentaTrainProducerGroup | Magenta Locomotive
+    Layout_TrainProducer_Magenta | Magenta Locomotive | tiles=2 | cost=5
+GROUP YellowTrainProducerGroup | Yellow Locomotive
+    Layout_TrainProducer_Yellow | Yellow Locomotive | tiles=2 | cost=5
+GROUP BlueRailGroup | Blue Rail Configurator
+GROUP CyanRailGroup | Cyan Rail Configurator
+GROUP GreenRailGroup | Green Rail Configurator
+GROUP MagentaRailGroup | Magenta Rail Configurator
+GROUP WhiteRailGroup | White Rail Configurator
+GROUP YellowRailGroup | Yellow Rail Configurator

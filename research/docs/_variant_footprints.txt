@@ -1,0 +1,126 @@
+| `RotatorHalfInternalVariant` | 180° Rotator | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `RotatorOneQuadCCWInternalVariant` | 90° CCW Rotator | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `RotatorOneQuadInternalVariant` | 90° CW Rotator | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `LogicGateAndInternalVariant` | AND Gate | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `BeltPortReceiverInternalVariant` | Belt Catcher | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `BeltFilterDefaultInternalVariant` | Belt Filter | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `BeltFilterDefaultInternalVariantMirrored` | Belt Filter | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `BeltPortSenderInternalVariant` | Belt Launcher | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `BeltReaderDefaultInternalVariant` | Belt Reader | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `BeltReaderDefaultInternalVariantMirrored` | Belt Reader | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `ButtonDefaultInternalVariant` | Button | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `MixerDefaultInternalVariant` | Color Mixer | 3x2x1 | 5 | `((0, 0, 0), (1, 0, 0), (2, 0, 0), (0, -1, 0), (1, -1, 0))` |
+| `MixerDefaultInternalVariantMirrored` | Color Mixer | 3x2x1 | 5 | `((0, 0, 0), (1, 0, 0), (2, 0, 0), (0, 1, 0), (1, 1, 0))` |
+| `LogicGateCompareInternalVariant` | Comparison | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `LogicGateCompareInternalVariantMirrored` | Comparison | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `BeltDefaultForwardInternalVariant` | Conveyor Belt | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `BeltDefaultLeftInternalVariant` | Conveyor Belt | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `BeltDefaultLeftInternalVariantMirrored` | Conveyor Belt | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `Merger2To1LInternalVariant` | Conveyor Belt | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `Merger2To1LInternalVariantMirrored` | Conveyor Belt | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `Merger3To1InternalVariant` | Conveyor Belt | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `MergerTShapeInternalVariant` | Conveyor Belt | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `Splitter1To2LInternalVariant` | Conveyor Belt | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `Splitter1To2LInternalVariantMirrored` | Conveyor Belt | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `Splitter1To3InternalVariant` | Conveyor Belt | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `SplitterTShapeInternalVariant` | Conveyor Belt | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `Lift1DownBackwardInternalVariant` | Conveyor Lift | 1x1x2 | 2 | `((0, 0, -1), (0, 0, 0))` |
+| `Lift1DownForwardInternalVariant` | Conveyor Lift | 1x1x2 | 2 | `((0, 0, -1), (0, 0, 0))` |
+| `Lift1DownLeftInternalVariant` | Conveyor Lift | 1x1x2 | 2 | `((0, 0, -1), (0, 0, 0))` |
+| `Lift1DownLeftInternalVariantMirrored` | Conveyor Lift | 1x1x2 | 2 | `((0, 0, -1), (0, 0, 0))` |
+| `Lift1UpBackwardInternalVariant` | Conveyor Lift | 1x1x2 | 2 | `((0, 0, 0), (0, 0, 1))` |
+| `Lift1UpForwardInternalVariant` | Conveyor Lift | 1x1x2 | 2 | `((0, 0, 0), (0, 0, 1))` |
+| `Lift1UpLeftInternalVariant` | Conveyor Lift | 1x1x2 | 2 | `((0, 0, 0), (0, 0, 1))` |
+| `Lift1UpLeftInternalVariantMirrored` | Conveyor Lift | 1x1x2 | 2 | `((0, 0, 0), (0, 0, 1))` |
+| `Lift2DownBackwardInternalVariant` | Conveyor Lift | 1x1x3 | 3 | `((0, 0, -2), (0, 0, -1), (0, 0, 0))` |
+| `Lift2DownForwardInternalVariant` | Conveyor Lift | 1x1x3 | 3 | `((0, 0, -2), (0, 0, -1), (0, 0, 0))` |
+| `Lift2DownLeftInternalVariant` | Conveyor Lift | 1x1x3 | 3 | `((0, 0, -2), (0, 0, -1), (0, 0, 0))` |
+| `Lift2DownLeftInternalVariantMirrored` | Conveyor Lift | 1x1x3 | 3 | `((0, 0, -2), (0, 0, -1), (0, 0, 0))` |
+| `Lift2UpBackwardInternalVariant` | Conveyor Lift | 1x1x3 | 3 | `((0, 0, 0), (0, 0, 1), (0, 0, 2))` |
+| `Lift2UpForwardInternalVariant` | Conveyor Lift | 1x1x3 | 3 | `((0, 0, 0), (0, 0, 1), (0, 0, 2))` |
+| `Lift2UpLeftInternalVariant` | Conveyor Lift | 1x1x3 | 3 | `((0, 0, 0), (0, 0, 1), (0, 0, 2))` |
+| `Lift2UpLeftInternalVariantMirrored` | Conveyor Lift | 1x1x3 | 3 | `((0, 0, 0), (0, 0, 1), (0, 0, 2))` |
+| `CrystalGeneratorDefaultInternalVariant` | Crystal Generator | 1x2x2 | 3 | `((0, 0, 0), (0, 0, 1), (0, 1, 0))` |
+| `CrystalGeneratorDefaultInternalVariantMirrored` | Crystal Generator | 1x2x2 | 3 | `((0, 0, 0), (0, 0, 1), (0, -1, 0))` |
+| `CutterDefaultInternalVariant` | Cutter | 1x2x1 | 2 | `((0, 0, 0), (0, -1, 0))` |
+| `CutterDefaultInternalVariantMirrored` | Cutter | 1x2x1 | 2 | `((0, 0, 0), (0, 1, 0))` |
+| `DisplayDefaultInternalVariant` | Display | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `ExtractorDefaultInternalVariant` | Extractor | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `FluidPortReceiverInternalVariant` | Fluid Catcher | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `FluidPortSenderInternalVariant` | Fluid Launcher | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `SandboxFluidProducerDefaultInternalVariant` | Fluid Producer | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `FluidStorageDefaultInternalVariant` | Fluid Tank | 2x2x1 | 4 | `((-1, 0, 0), (-1, -1, 0), (0, 0, 0), (0, -1, 0))` |
+| `FluidStorageDefaultInternalVariantMirrored` | Fluid Tank | 2x2x1 | 4 | `((-1, 0, 0), (-1, 1, 0), (0, 0, 0), (0, 1, 0))` |
+| `LogicGateIfInternalVariant` | Gate | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `LogicGateIfInternalVariantMirrored` | Gate | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `ControlledSignalReceiverInternalVariant` | Global Signal Receiver | 3x3x3 | 27 | `((0, 0, 0), (-1, 0, 0), (1, 0, 0), (0, 1, 0), (-1, 1, 0), (1, 1, 0), (0, -1, 0), (-1, -1, 0), (1, -1, 0), (0, 0, 1), (-1, 0, 1), (1, 0, 1), (0, 1, 1), (-1, 1, 1), (1, 1, 1), (0, -1, 1), (-1, -1, 1), (1, -1, 1), (0, 0, 2), (-1, 0, 2), (1, 0, 2), (0, 1, 2), (-1, 1, 2), (1, 1, 2), (0, -1, 2), (-1, -1, 2), (1, -1, 2))` |
+| `ControlledSignalReceiverInternalVariantMirrored` | Global Signal Receiver | 3x3x3 | 27 | `((0, 0, 0), (-1, 0, 0), (1, 0, 0), (0, -1, 0), (-1, -1, 0), (1, -1, 0), (0, 1, 0), (-1, 1, 0), (1, 1, 0), (0, 0, 1), (-1, 0, 1), (1, 0, 1), (0, -1, 1), (-1, -1, 1), (1, -1, 1), (0, 1, 1), (-1, 1, 1), (1, 1, 1), (0, 0, 2), (-1, 0, 2), (1, 0, 2), (0, -1, 2), (-1, -1, 2), (1, -1, 2), (0, 1, 2), (-1, 1, 2), (1, 1, 2))` |
+| `ControlledSignalTransmitterInternalVariant` | Global Signal Transmitter | 3x3x3 | 27 | `((0, 0, 0), (-1, 0, 0), (1, 0, 0), (0, 1, 0), (-1, 1, 0), (1, 1, 0), (0, -1, 0), (-1, -1, 0), (1, -1, 0), (0, 0, 1), (-1, 0, 1), (1, 0, 1), (0, 1, 1), (-1, 1, 1), (1, 1, 1), (0, -1, 1), (-1, -1, 1), (1, -1, 1), (0, 0, 2), (-1, 0, 2), (1, 0, 2), (0, 1, 2), (-1, 1, 2), (1, 1, 2), (0, -1, 2), (-1, -1, 2), (1, -1, 2))` |
+| `ControlledSignalTransmitterInternalVariantMirrored` | Global Signal Transmitter | 3x3x3 | 27 | `((0, 0, 0), (-1, 0, 0), (1, 0, 0), (0, -1, 0), (-1, -1, 0), (1, -1, 0), (0, 1, 0), (-1, 1, 0), (1, 1, 0), (0, 0, 1), (-1, 0, 1), (1, 0, 1), (0, -1, 1), (-1, -1, 1), (1, -1, 1), (0, 1, 1), (-1, 1, 1), (1, 1, 1), (0, 0, 2), (-1, 0, 2), (1, 0, 2), (0, -1, 2), (-1, -1, 2), (1, -1, 2), (0, 1, 2), (-1, 1, 2), (1, 1, 2))` |
+| `CutterHalfInternalVariant` | Half Destroyer | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `SandboxItemProducerDefaultInternalVariant` | Item Producer | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `LabelDefaultInternalVariant` | Label | 5x1x1 | 5 | `((-1, 0, 0), (0, 0, 0), (1, 0, 0), (-2, 0, 0), (2, 0, 0))` |
+| `LogicGateNotInternalVariant` | NOT Gate | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `LogicGateOrInternalVariant` | OR Gate | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `WireGlobalTransmitterReceiverInternalVariant` | Operator Signal Receiver | 3x3x3 | 27 | `((0, 0, 0), (-1, 0, 0), (1, 0, 0), (0, 1, 0), (-1, 1, 0), (1, 1, 0), (0, -1, 0), (-1, -1, 0), (1, -1, 0), (0, 0, 1), (-1, 0, 1), (1, 0, 1), (0, 1, 1), (-1, 1, 1), (1, 1, 1), (0, -1, 1), (-1, -1, 1), (1, -1, 1), (0, 0, 2), (-1, 0, 2), (1, 0, 2), (0, 1, 2), (-1, 1, 2), (1, 1, 2), (0, -1, 2), (-1, -1, 2), (1, -1, 2))` |
+| `SplitterOverflowLInternalVariant` | Overflow Splitter | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `SplitterOverflowLInternalVariantMirrored` | Overflow Splitter | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `PainterDefaultInternalVariant` | Painter | 1x2x1 | 2 | `((0, 0, 0), (0, 1, 0))` |
+| `PainterDefaultInternalVariantMirrored` | Painter | 1x2x1 | 2 | `((0, 0, 0), (0, -1, 0))` |
+| `PinPusherDefaultInternalVariant` | Pin Pusher | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `PipeCrossInternalVariant` | Pipe | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `PipeForwardInternalVariant` | Pipe | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `PipeJunctionInternalVariant` | Pipe | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `PipeLeftInternalVariant` | Pipe | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `PipeLeftInternalVariantMirrored` | Pipe | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `PipeLift` | Pipe | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `PipeLiftInverter` | Pipe | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `PipeUp` | Pipe | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `PipeGateDefaultInternalVariant` | Pipe Gate | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `PipeGateDefaultInternalVariantMirrored` | Pipe Gate | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `PumpDefaultInternalVariant` | Pump | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `VirtualAnalyzerDefaultInternalVariant` | Shape Analyzer | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `VirtualAnalyzerDefaultInternalVariantMirrored` | Shape Analyzer | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `ConstantSignalDefaultInternalVariant` | Signal Producer | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `WireTransmitterReceiverInternalVariant` | Signal Receiver | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `WireTransmitterSenderInternalVariant` | Signal Transmitter | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `VirtualCrystalGeneratorDefaultInternalVariant` | Simulated Crystal Generator | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `VirtualCrystalGeneratorDefaultInternalVariantMirrored` | Simulated Crystal Generator | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `VirtualHalfCutterDefaultInternalVariant` | Simulated Half Destroyer | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `VirtualPainterDefaultInternalVariant` | Simulated Painter | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `VirtualPainterDefaultInternalVariantMirrored` | Simulated Painter | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `VirtualPinPusherDefaultInternalVariant` | Simulated Pin Pusher | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `VirtualRotatorDefaultInternalVariant` | Simulated Rotator | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `VirtualStackerDefaultInternalVariant` | Simulated Stacker | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `VirtualStackerDefaultInternalVariantMirrored` | Simulated Stacker | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `VirtualHalvesSwapperDefaultInternalVariant` | Simulated Swapper | 1x2x1 | 2 | `((0, -1, 0), (0, 0, 0))` |
+| `VirtualUnstackerDefaultInternalVariant` | Simulated Unstacker | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `VirtualUnstackerDefaultInternalVariantMirrored` | Simulated Unstacker | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `StackerStraightInternalVariant` | Stacker | 1x1x2 | 2 | `((0, 0, 0), (0, 0, 1))` |
+| `StackerDefaultInternalVariant` | Stacker (Bent) | 1x1x2 | 2 | `((0, 0, 0), (0, 0, 1))` |
+| `StackerDefaultInternalVariantMirrored` | Stacker (Bent) | 1x1x2 | 2 | `((0, 0, 0), (0, 0, 1))` |
+| `HalvesSwapperDefaultInternalVariant` | Swapper | 1x2x1 | 2 | `((0, -1, 0), (0, 0, 0))` |
+| `TrashDefaultInternalVariant` | Trash | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `Pipe2UpBackwardInternalVariant` | Vertical Pipe | 1x1x3 | 3 | `((0, 0, 0), (0, 0, 1), (0, 0, 2))` |
+| `Pipe2UpForwardInternalVariant` | Vertical Pipe | 1x1x3 | 3 | `((0, 0, 0), (0, 0, 1), (0, 0, 2))` |
+| `Pipe2UpLeftInternalVariant` | Vertical Pipe | 1x1x3 | 3 | `((0, 0, 0), (0, 0, 1), (0, 0, 2))` |
+| `Pipe2UpLeftInternalVariantMirrored` | Vertical Pipe | 1x1x3 | 3 | `((0, 0, 0), (0, 0, 1), (0, 0, 2))` |
+| `PipeUpBackwardInternalVariant` | Vertical Pipe | 1x1x2 | 2 | `((0, 0, 0), (0, 0, 1))` |
+| `PipeUpForwardInternalVariant` | Vertical Pipe | 1x1x2 | 2 | `((0, 0, 0), (0, 0, 1))` |
+| `PipeUpLeftInternalVariant` | Vertical Pipe | 1x1x2 | 2 | `((0, 0, 0), (0, 0, 1))` |
+| `PipeUpLeftInternalVariantMirrored` | Vertical Pipe | 1x1x2 | 2 | `((0, 0, 0), (0, 0, 1))` |
+| `WireDefault1UpBackwardInternalVariant` | Wire | 1x1x2 | 2 | `((0, 0, 0), (0, 0, 1))` |
+| `WireDefault1UpForwardInternalVariant` | Wire | 1x1x2 | 2 | `((0, 0, 0), (0, 0, 1))` |
+| `WireDefault1UpLeftInternalVariant` | Wire | 1x1x2 | 2 | `((0, 0, 0), (0, 0, 1))` |
+| `WireDefault1UpLeftInternalVariantMirrored` | Wire | 1x1x2 | 2 | `((0, 0, 0), (0, 0, 1))` |
+| `WireDefault2UpBackwardInternalVariant` | Wire | 1x1x3 | 3 | `((0, 0, 0), (0, 0, 1), (0, 0, 2))` |
+| `WireDefault2UpForwardInternalVariant` | Wire | 1x1x3 | 3 | `((0, 0, 0), (0, 0, 1), (0, 0, 2))` |
+| `WireDefault2UpLeftInternalVariant` | Wire | 1x1x3 | 3 | `((0, 0, 0), (0, 0, 1), (0, 0, 2))` |
+| `WireDefault2UpLeftInternalVariantMirrored` | Wire | 1x1x3 | 3 | `((0, 0, 0), (0, 0, 1), (0, 0, 2))` |
+| `WireDefaultCrossInternalVariant` | Wire | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `WireDefaultForwardInternalVariant` | Wire | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `WireDefaultJunctionInternalVariant` | Wire | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `WireDefaultLeftInternalVariant` | Wire | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `WireDefaultLeftInternalVariantMirrored` | Wire | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `WireDefaultBridgeInternalVariant` | Wire Bridge | 1x1x1 | 1 | `((0, 0, 0),)` |
+| `LogicGateXOrInternalVariant` | XOR Gate | 1x1x1 | 1 | `((0, 0, 0),)` |

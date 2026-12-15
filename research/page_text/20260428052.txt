@@ -1,0 +1,76 @@
+Painter tile (1×1) — dye forward, shape from side [unrestricted] | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints Painter tile (1×1) — dye forward, shape from side [unrestricted] Blueprint
+ Painter tile (1×1) — dye forward, shape from side [unrestricted]
+ NyxShaper Uploaded Nov 17, 2025 1.0 259 downloads 
+ Like blueprint Likes
+ 53
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ No screenshot uploaded
+ No image 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-3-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ieLqK0Awryd9FExJdKX6mD6VS9cax6eaMdW+zpbSM1nqM1Hj++bkJDjh3F5j/bTcXyP+6Ihw2j1Ajf5j39eykLeJYBKQeh7Jrn7gMpQKZD9vGWsjKNQBNN4RIHCCEDhBCJwgBE4QAicIgRMEzwlC5ATBc4LgOUEInCAUThAkJwieE4TACULhBKFxglA5QYicIChOEBQnCI0ThMYJQucEMQonCI0ThMoJYhxOEDInCIEThMAJQuEEoXOC0DhBiJwgBE4Q43CCGIUTxEicIHhOEBonCIUThMgJYiROECInCJkThMgJgucEoXCCUDhBSJwgRuAEMRIniLE4QSicIEROEBonCJUThMAJQuQEoXCCoDlBcJwgOE4QHCcIOycIihMEywlC4QShcIJQOEGwnCAEThAsJwiFEwTPCULiBCFyghiJE4TICYLnBEFzglA4QbCcIFhOEBoniHE4QYzDCULnBKFzglA4QWicIFROEBonCJETxEicIBROEBInCI4ThMQJQucEIXGCEDlByJwgxuIEoXKCEDlBaJwgNE4QIicIkROEyAliFE4QEicIiROEzAlC5gQhcIKQOEGInCAkThDjcILQOEEInCAYThAUJ4gxOEHInCDG4AQxDicIjROEyAlC4wQhcYIgOUHwnCBkThAsJwieE8Q4nCA0ThA6JwiVE4TICULnBKFygtA5QeicIDROEConiBE4QfCcIEbgBDEWJwidE4TICULmBDECJwiNE4TICULmBKFxgrYBPEyim+V6sf3+udo+LzfrgxuB19eH19f/BBBgANMftMEvgQAA 
+ Blueprint details
+ Details
+ Tags
+ Fluid & dyeing 3 layers 1×1 footprint Space unlocked USB (unstacked) 
+ Catalog footprint 1×1 
+ Height tier 3 layers 
+ Stage gate Space unlocked 
+ Throughput USB (unstacked) 
+ Legacy milestone Endgame · island (seed) : 1x1 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Foundation_1x1 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ No screenshot uploaded
+ Painter tile (1×1) — shape forward, dye from side [unrestricted] 1.0 
+ Painter Shape Forward 
+ beltWalker 248 50 
+ No screenshot uploaded
+ Color mixer (1×1) — forward and side inputs [unrestricted] 1.0 
+ Mixer Forward Side 
+ RotorCore 361 86 
+ No screenshot uploaded
+ Crystal generator tile (1×2) — shape forward, dye from the side [3-layer only] 1.0 
+ Crystal Shape Forward 
+ PaperMill 157 29 
+ No screenshot uploaded
+ Color mixer (1×1) — dual-side inputs [unrestricted] 1.0 
+ Mixer Dual-side Inputs 
+ makoV 350 83 
+ No screenshot uploaded
+ Fluid tank tile (1×1) [unrestricted] 1.0 
+ Fluid Tank Tile 
+ DrPipe 292 62 
+ FSB Platforms — Painter 1.0 
+ FSB Platform Painter 
+ RotorCore 592 148 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

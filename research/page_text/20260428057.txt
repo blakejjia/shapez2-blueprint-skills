@@ -1,0 +1,77 @@
+Cutter tile (1×1) — forward/right in, left out [unrestricted] | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints Cutter tile (1×1) — forward/right in, left out [unrestricted] Blueprint
+ Cutter tile (1×1) — forward/right in, left out [unrestricted]
+ makoV Uploaded Mar 8, 2026 1.0 262 downloads 
+ Like blueprint Likes
+ 68
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ No screenshot uploaded
+ No image 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-3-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 
+ Blueprint details
+ Details
+ Tags
+ Processing 3 layers 1×1 footprint Space unlocked USB (unstacked) 
+ Catalog footprint 1×1 
+ Height tier 3 layers 
+ Stage gate Space unlocked 
+ Throughput USB (unstacked) 
+ Legacy milestone Endgame · island (seed) : 1x1 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Foundation_1x1 × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ No screenshot uploaded
+ Cutter tile (1×2) — scrap reclaim, same-side out [unrestricted] 1.0 
+ Cutter Scrap Reclaim 
+ RotorCore 273 62 
+ No screenshot uploaded
+ Pin pusher tile (1×1) — exit forward [unrestricted] 1.0 
+ Exit Forward Unrestricted 
+ RotorCore 397 101 
+ No screenshot uploaded
+ Pin pusher tile (1×1) — exit left [unrestricted] 1.0 
+ Exit Left Unrestricted 
+ makoV 386 98 
+ No screenshot uploaded
+ Cutter tile (1×1) — dual exits [unrestricted] 1.0 
+ Cutter Dual Exits 
+ SamEllis 303 65 
+ No screenshot uploaded
+ Half-shredder tile (1×1) — exit forward [unrestricted] 1.0 
+ Exit Forward Unrestricted 
+ NyxShaper 295 68 
+ No screenshot uploaded
+ Half-shredder tile (1×1) — exit left [unrestricted] 1.0 
+ Exit Left Unrestricted 
+ beltWalker 284 65 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.

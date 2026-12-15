@@ -1,0 +1,198 @@
+| `BeltDefaultVariant` | Conveyor Belt | `BeltDefaultForwardInternalVariant`<br>`BeltDefaultLeftInternalVariant`<br>`BeltDefaultLeftInternalVariantMirrored` |
+| `BeltFilterDefaultVariant` | Belt Filter | `BeltFilterDefaultInternalVariant`<br>`BeltFilterDefaultInternalVariantMirrored` |
+| `BeltPortReceiverVariant` | Belt Catcher | `BeltPortReceiverInternalVariant` |
+| `BeltPortSenderVariant` | Belt Launcher | `BeltPortSenderInternalVariant` |
+| `BeltReaderDefaultVariant` | Belt Reader | `BeltReaderDefaultInternalVariant`<br>`BeltReaderDefaultInternalVariantMirrored` |
+| `ButtonDefaultVariant` | Button | `ButtonDefaultInternalVariant` |
+| `ConstantSignalDefaultVariant` | Signal Producer | `ConstantSignalDefaultInternalVariant` |
+| `ControlledSignalReceiverVariant` | Global Signal Receiver | `ControlledSignalReceiverInternalVariant`<br>`ControlledSignalReceiverInternalVariantMirrored` |
+| `ControlledSignalTransmitterVariant` | Global Signal Transmitter | `ControlledSignalTransmitterInternalVariant`<br>`ControlledSignalTransmitterInternalVariantMirrored` |
+| `CrystalGeneratorDefaultVariant` | Crystal Generator | `CrystalGeneratorDefaultInternalVariant`<br>`CrystalGeneratorDefaultInternalVariantMirrored` |
+| `CutterDefaultVariant` | Cutter | `CutterDefaultInternalVariant`<br>`CutterDefaultInternalVariantMirrored` |
+| `CutterHalfVariant` | Half Destroyer | `CutterHalfInternalVariant` |
+| `DisplayDefaultVariant` | Display | `DisplayDefaultInternalVariant` |
+| `ExtractorDefaultVariant` | Extractor | `ExtractorDefaultInternalVariant` |
+| `FluidPortReceiverVariant` | Fluid Catcher | `FluidPortReceiverInternalVariant` |
+| `FluidPortSenderVariant` | Fluid Launcher | `FluidPortSenderInternalVariant` |
+| `FluidStorageDefaultVariant` | Fluid Tank | `FluidStorageDefaultInternalVariant`<br>`FluidStorageDefaultInternalVariantMirrored` |
+| `HalvesSwapperDefaultVariant` | Swapper | `HalvesSwapperDefaultInternalVariant` |
+| `LabelDefaultVariant` | Label | `LabelDefaultInternalVariant` |
+| `Lift1LayerVariant` | Conveyor Lift | `Lift1DownBackwardInternalVariant`<br>`Lift1DownForwardInternalVariant`<br>`Lift1DownLeftInternalVariant`<br>`Lift1DownLeftInternalVariantMirrored`<br>`Lift1UpBackwardInternalVariant`<br>`Lift1UpForwardInternalVariant`<br>`Lift1UpLeftInternalVariant`<br>`Lift1UpLeftInternalVariantMirrored` |
+| `Lift2LayerVariant` | Conveyor Lift | `Lift2DownBackwardInternalVariant`<br>`Lift2DownForwardInternalVariant`<br>`Lift2DownLeftInternalVariant`<br>`Lift2DownLeftInternalVariantMirrored`<br>`Lift2UpBackwardInternalVariant`<br>`Lift2UpForwardInternalVariant`<br>`Lift2UpLeftInternalVariant`<br>`Lift2UpLeftInternalVariantMirrored` |
+| `LogicGateAndVariant` | AND Gate | `LogicGateAndInternalVariant` |
+| `LogicGateCompareVariant` | Comparison | `LogicGateCompareInternalVariant`<br>`LogicGateCompareInternalVariantMirrored` |
+| `LogicGateIfVariant` | Gate | `LogicGateIfInternalVariant`<br>`LogicGateIfInternalVariantMirrored` |
+| `LogicGateNotVariant` | NOT Gate | `LogicGateNotInternalVariant` |
+| `LogicGateOrVariant` | OR Gate | `LogicGateOrInternalVariant` |
+| `LogicGateXOrVariant` | XOR Gate | `LogicGateXOrInternalVariant` |
+| `Merger2To1Variant` | Conveyor Belt | `Merger2To1LInternalVariant`<br>`Merger2To1LInternalVariantMirrored` |
+| `Merger3To1Variant` | Conveyor Belt | `Merger3To1InternalVariant` |
+| `MergerTShapeVariant` | Conveyor Belt | `MergerTShapeInternalVariant` |
+| `MixerDefaultVariant` | Color Mixer | `MixerDefaultInternalVariant`<br>`MixerDefaultInternalVariantMirrored` |
+| `PainterDefaultVariant` | Painter | `PainterDefaultInternalVariant`<br>`PainterDefaultInternalVariantMirrored` |
+| `PinPusherDefaultVariant` | Pin Pusher | `PinPusherDefaultInternalVariant` |
+| `Pipe1LayerVariant` | Vertical Pipe | `PipeUpBackwardInternalVariant`<br>`PipeUpForwardInternalVariant`<br>`PipeUpLeftInternalVariant`<br>`PipeUpLeftInternalVariantMirrored` |
+| `Pipe2LayerVariant` | Vertical Pipe | `Pipe2UpBackwardInternalVariant`<br>`Pipe2UpForwardInternalVariant`<br>`Pipe2UpLeftInternalVariant`<br>`Pipe2UpLeftInternalVariantMirrored` |
+| `PipeDefaultVariant` | Pipe | `PipeForwardInternalVariant`<br>`PipeLeftInternalVariant`<br>`PipeLeftInternalVariantMirrored`<br>`PipeLift`<br>`PipeLiftInverter`<br>`PipeUp`<br>`PipeJunctionInternalVariant`<br>`PipeCrossInternalVariant` |
+| `PipeGateDefaultVariant` | Pipe Gate | `PipeGateDefaultInternalVariant`<br>`PipeGateDefaultInternalVariantMirrored` |
+| `PumpDefaultVariant` | Pump | `PumpDefaultInternalVariant` |
+| `RotatorHalfVariant` | 180° Rotator | `RotatorHalfInternalVariant` |
+| `RotatorOneQuadCCWVariant` | 90° CCW Rotator | `RotatorOneQuadCCWInternalVariant` |
+| `RotatorOneQuadVariant` | 90° CW Rotator | `RotatorOneQuadInternalVariant` |
+| `SandboxFluidProducerDefaultVariant` | Fluid Producer | `SandboxFluidProducerDefaultInternalVariant` |
+| `SandboxItemProducerDefaultVariant` | Item Producer | `SandboxItemProducerDefaultInternalVariant` |
+| `Splitter1To2Variant` | Conveyor Belt | `Splitter1To2LInternalVariant`<br>`Splitter1To2LInternalVariantMirrored` |
+| `Splitter1To3Variant` | Conveyor Belt | `Splitter1To3InternalVariant` |
+| `SplitterOverflowVariant` | Overflow Splitter | `SplitterOverflowLInternalVariant`<br>`SplitterOverflowLInternalVariantMirrored` |
+| `SplitterTShapeVariant` | Conveyor Belt | `SplitterTShapeInternalVariant` |
+| `StackerDefaultVariant` | Stacker (Bent) | `StackerDefaultInternalVariant`<br>`StackerDefaultInternalVariantMirrored` |
+| `StackerStraightVariant` | Stacker | `StackerStraightInternalVariant` |
+| `TrashDefaultVariant` | Trash | `TrashDefaultInternalVariant` |
+| `VirtualAnalyzerDefaultVariant` | Shape Analyzer | `VirtualAnalyzerDefaultInternalVariant`<br>`VirtualAnalyzerDefaultInternalVariantMirrored` |
+| `VirtualCrystalGeneratorDefaultVariant` | Simulated Crystal Generator | `VirtualCrystalGeneratorDefaultInternalVariant`<br>`VirtualCrystalGeneratorDefaultInternalVariantMirrored` |
+| `VirtualHalfCutterDefaultVariant` | Simulated Half Destroyer | `VirtualHalfCutterDefaultInternalVariant` |
+| `VirtualHalvesSwapperDefaultVariant` | Simulated Swapper | `VirtualHalvesSwapperDefaultInternalVariant` |
+| `VirtualPainterDefaultVariant` | Simulated Painter | `VirtualPainterDefaultInternalVariant`<br>`VirtualPainterDefaultInternalVariantMirrored` |
+| `VirtualPinPusherDefaultVariant` | Simulated Pin Pusher | `VirtualPinPusherDefaultInternalVariant` |
+| `VirtualRotatorDefaultVariant` | Simulated Rotator | `VirtualRotatorDefaultInternalVariant` |
+| `VirtualStackerDefaultVariant` | Simulated Stacker | `VirtualStackerDefaultInternalVariant`<br>`VirtualStackerDefaultInternalVariantMirrored` |
+| `VirtualUnstackerDefaultVariant` | Simulated Unstacker | `VirtualUnstackerDefaultInternalVariant`<br>`VirtualUnstackerDefaultInternalVariantMirrored` |
+| `WireBridgeVariant` | Wire Bridge | `WireDefaultBridgeInternalVariant` |
+| `WireDefaultVariant` | Wire | `WireDefaultForwardInternalVariant`<br>`WireDefaultLeftInternalVariant`<br>`WireDefaultLeftInternalVariantMirrored`<br>`WireDefaultJunctionInternalVariant`<br>`WireDefaultCrossInternalVariant`<br>`WireDefault1UpBackwardInternalVariant`<br>`WireDefault1UpForwardInternalVariant`<br>`WireDefault1UpLeftInternalVariant`<br>`WireDefault1UpLeftInternalVariantMirrored`<br>`WireDefault2UpBackwardInternalVariant`<br>`WireDefault2UpForwardInternalVariant`<br>`WireDefault2UpLeftInternalVariant`<br>`WireDefault2UpLeftInternalVariantMirrored` |
+| `WireGlobalTransmitterReceiverVariant` | Operator Signal Receiver | `WireGlobalTransmitterReceiverInternalVariant` |
+| `WireTransmitterReceiverVariant` | Signal Receiver | `WireTransmitterReceiverInternalVariant` |
+| `WireTransmitterSenderVariant` | Signal Transmitter | `WireTransmitterSenderInternalVariant` |
+ISLANDS
+| `Layout_ShapeMiner` | Shape Miner | 1 | 2 | Shape Miner |
+| `Layout_ShapeMinerExtension` | Shape Miner Extension | 1 | 2 | Shape Miner Extension |
+| `Layout_FluidMiner` | Fluid Miner | 1 | 2 | Fluid Miner |
+| `Layout_FluidMinerExtension` | Fluid Miner Extension | 1 | 2 | Fluid Miner Extension |
+| `Foundation_1x1` | 1x1 Foundation | 1 | 1 | 1x1 Foundation |
+| `Foundation_1x1_Flipped` | 1x1 Foundation (Mirrored) | 1 | 1 | 1x1 Foundation |
+| `Foundation_1x2` | 1x2 Foundation | 2 | 2 | 1x2 Foundation |
+| `Foundation_1x2_Flipped` | 1x2 Foundation (Mirrored) | 2 | 2 | 1x2 Foundation |
+| `Foundation_1x3` | 1x3 Foundation | 3 | 3 | 1x3 Foundation |
+| `Foundation_1x3_Flipped` | 1x3 Foundation (Mirrored) | 3 | 3 | 1x3 Foundation |
+| `Foundation_1x4` | 1x4 Foundation | 4 | 4 | 1x4 Foundation |
+| `Foundation_1x4_Flipped` | 1x4 Foundation (Mirrored) | 4 | 4 | 1x4 Foundation |
+| `Foundation_2x2` | 2x2 Foundation | 4 | 4 | 2x2 Foundation |
+| `Foundation_2x2_Flipped` | 2x2 Foundation (Mirrored) | 4 | 4 | 2x2 Foundation |
+| `Foundation_2x3` | 2x3 Foundation | 6 | 6 | 2x3 Foundation |
+| `Foundation_2x3_Flipped` | 2x3 Foundation (Mirrored) | 6 | 6 | 2x3 Foundation |
+| `Foundation_2x4` | 2x4 Foundation | 8 | 8 | 2x4 Foundation |
+| `Foundation_2x4_Flipped` | 2x4 Foundation (Mirrored) | 8 | 8 | 2x4 Foundation |
+| `Foundation_3x3` | 3x3 Foundation | 9 | 9 | 3x3 Foundation |
+| `Foundation_3x3_Flipped` | 3x3 Foundation (Mirrored) | 9 | 9 | 3x3 Foundation |
+| `Foundation_T4` | T4 Foundation | 4 | 4 | T4 Foundation |
+| `Foundation_T4_Flipped` | T4 Foundation (Mirrored) | 4 | 4 | T4 Foundation |
+| `Foundation_L3` | L3 Foundation | 3 | 3 | L3 Foundation |
+| `Foundation_L3_Flipped` | L3 Foundation (Mirrored) | 3 | 3 | L3 Foundation |
+| `Foundation_L4` | L4 Foundation | 4 | 4 | L4 Foundation |
+| `Foundation_L4_Flipped` | L4 Foundation (Mirrored) | 4 | 4 | L4 Foundation |
+| `Foundation_S4` | S4 Foundation | 4 | 4 | S4 Foundation |
+| `Foundation_S4_Flipped` | S4 Foundation (Mirrored) | 4 | 4 | S4 Foundation |
+| `Foundation_C5` | C5 Foundation | 5 | 5 | C5 Foundation |
+| `Foundation_C5_Flipped` | C5 Foundation (Mirrored) | 5 | 5 | C5 Foundation |
+| `Layout_RailLiftUp1X1X2` | Rail | 2 | 0 | Rail Up 1 Floor |
+| `Layout_RailLiftDown1X1X2` | Rail | 2 | 0 | Rail Down 1 Floor |
+| `Layout_RailLiftUp1X1X3` | Rail | 3 | 0 | Rail Up 2 Floors |
+| `Layout_RailLiftDown1X1X3` | Rail | 3 | 0 | Rail Down 2 Floors |
+| `Layout_TrainLauncher` | Train Launcher | 1 | 0 | Train Launcher |
+| `Layout_TrainCatcher` | Train Catcher | 1 | 0 | Train Catcher |
+| `Layout_TrainLoader_Shapes` | Shape Loader | 2 | 2 | Shape Loader |
+| `Layout_TrainLoader_Shapes_Flipped` | Shape Loader (Mirrored) | 2 | 2 | Shape Loader |
+| `Layout_TrainUnloader_Shapes` | Shape Unloader | 2 | 2 | Shape Unloader |
+| `Layout_TrainUnloader_Shapes_Flipped` | Shape Unloader (Mirrored) | 2 | 2 | Shape Unloader |
+| `Layout_TrainTransfer_Shape` | Shape Wagon Transfer | 2 | 2 | Shape Wagon Transfer |
+| `Layout_TrainTransfer_Shape_Flipped` | Shape Wagon Transfer (Mirrored) | 2 | 2 | Shape Wagon Transfer |
+| `Layout_TrainLoader_Fluids` | Fluid Loader | 2 | 2 | Fluid Loader |
+| `Layout_TrainLoader_Fluids_Flipped` | Fluid Loader (Mirrored) | 2 | 2 | Fluid Loader |
+| `Layout_TrainUnloader_Fluids` | Fluid Unloader | 2 | 2 | Fluid Unloader |
+| `Layout_TrainUnloader_Fluids_Flipped` | Fluid Unloader (Mirrored) | 2 | 2 | Fluid Unloader |
+| `Layout_TrainTransfer_Fluid` | Fluid Wagon Transfer | 2 | 2 | Fluid Wagon Transfer |
+| `Layout_TrainTransfer_Fluid_Flipped` | Fluid Wagon Transfer (Mirrored) | 2 | 2 | Fluid Wagon Transfer |
+| `Layout_TrainQuickStation` | Quick Stop | 1 | 0 | Quick Stop |
+| `Layout_TrainWaitStation` | Wait Stop | 1 | 0 | Wait Stop |
+| `Layout_TrainShapeWagonExtension` | Shape Wagon | 1 | 3 | Shape Wagon |
+| `Layout_TrainFluidWagonExtension` | Fluid Wagon | 1 | 3 | Fluid Wagon |
+| `Layout_TrainFillerWagonExtension` | Filler Wagon | 1 | 1 | Filler Wagon |
+| `Layout_TrainTwister` | Rail Twister | 5 | 0 | Rail Twister |
+| `Layout_TrainRollerCoasterLoop` | Rail Loop | 4 | 0 | Rail Loop |
+| `Layout_TrainRollerCoasterLoop_Flipped` | Rail Loop (Mirrored) | 4 | 0 | Rail Loop |
+| `Layout_RailLiftUp2X1X2` | Long Rail Up | 2 | 0 | Long Rail Up |
+| `Layout_RailLiftDown2X1X2` | Long Rail Down | 2 | 0 | Long Rail Down |
+| `Layout_HUB` | Vortex | 18 | 0 | Vortex |
+| `SpaceBelt_Forward` | Space Belt | 1 | 0.5 | Space Belt |
+| `SpaceBelt_LeftTurn` | Space Belt | 1 | 0.5 | Space Belt |
+| `SpaceBelt_RightTurn` | Space Belt | 1 | 0.5 | Space Belt |
+| `SpaceBelt_LeftFwdSplitter` | Space Belt | 1 | 0.5 | Space Belt |
+| `SpaceBelt_RightFwdSplitter` | Space Belt | 1 | 0.5 | Space Belt |
+| `SpaceBelt_YSplitter` | Space Belt | 1 | 0.5 | Space Belt |
+| `SpaceBelt_TripleSplitter` | Space Belt | 1 | 0.5 | Space Belt |
+| `SpaceBelt_RightFwdMerger` | Space Belt | 1 | 0.5 | Space Belt |
+| `SpaceBelt_LeftFwdMerger` | Space Belt | 1 | 0.5 | Space Belt |
+| `SpaceBelt_YMerger` | Space Belt | 1 | 0.5 | Space Belt |
+| `SpaceBelt_TripleMerger` | Space Belt | 1 | 0.5 | Space Belt |
+| `SpaceBelt_Lift1UpForward` | Space Belt | 2 | 0.5 | Space Belt |
+| `SpaceBelt_Lift1UpLeft` | Space Belt | 2 | 0.5 | Space Belt |
+| `SpaceBelt_Lift1UpRight` | Space Belt | 2 | 0.5 | Space Belt |
+| `SpaceBelt_Lift1UpBackward` | Space Belt | 2 | 0.5 | Space Belt |
+| `SpaceBelt_Lift1DownForward` | Space Belt | 2 | 0.5 | Space Belt |
+| `SpaceBelt_Lift1DownLeft` | Space Belt | 2 | 0.5 | Space Belt |
+| `SpaceBelt_Lift1DownRight` | Space Belt | 2 | 0.5 | Space Belt |
+| `SpaceBelt_Lift1DownBackward` | Space Belt | 2 | 0.5 | Space Belt |
+| `SpaceBelt_Lift2UpForward` | Space Belt | 3 | 0.5 | Space Belt |
+| `SpaceBelt_Lift2UpLeft` | Space Belt | 3 | 0.5 | Space Belt |
+| `SpaceBelt_Lift2UpRight` | Space Belt | 3 | 0.5 | Space Belt |
+| `SpaceBelt_Lift2UpBackward` | Space Belt | 3 | 0.5 | Space Belt |
+| `SpaceBelt_Lift2DownForward` | Space Belt | 3 | 0.5 | Space Belt |
+| `SpaceBelt_Lift2DownLeft` | Space Belt | 3 | 0.5 | Space Belt |
+| `SpaceBelt_Lift2DownRight` | Space Belt | 3 | 0.5 | Space Belt |
+| `SpaceBelt_Lift2DownBackward` | Space Belt | 3 | 0.5 | Space Belt |
+| `SpacePipe_Forward` | Space Pipe | 1 | 0.5 | Space Pipe |
+| `SpacePipe_LeftTurn` | Space Pipe | 1 | 0.5 | Space Pipe |
+| `SpacePipe_RightTurn` | Space Pipe | 1 | 0.5 | Space Pipe |
+| `SpacePipe_LeftFwdSplitter` | Space Pipe | 1 | 0.5 | Space Pipe |
+| `SpacePipe_RightFwdSplitter` | Space Pipe | 1 | 0.5 | Space Pipe |
+| `SpacePipe_YSplitter` | Space Pipe | 1 | 0.5 | Space Pipe |
+| `SpacePipe_TripleSplitter` | Space Pipe | 1 | 0.5 | Space Pipe |
+| `SpacePipe_RightFwdMerger` | Space Pipe | 1 | 0.5 | Space Pipe |
+| `SpacePipe_LeftFwdMerger` | Space Pipe | 1 | 0.5 | Space Pipe |
+| `SpacePipe_YMerger` | Space Pipe | 1 | 0.5 | Space Pipe |
+| `SpacePipe_TripleMerger` | Space Pipe | 1 | 0.5 | Space Pipe |
+| `SpacePipe_Lift1UpForward` | Space Pipe | 2 | 0.5 | Space Pipe |
+| `SpacePipe_Lift1UpLeft` | Space Pipe | 2 | 0.5 | Space Pipe |
+| `SpacePipe_Lift1UpRight` | Space Pipe | 2 | 0.5 | Space Pipe |
+| `SpacePipe_Lift1UpBackward` | Space Pipe | 2 | 0.5 | Space Pipe |
+| `SpacePipe_Lift1DownForward` | Space Pipe | 2 | 0.5 | Space Pipe |
+| `SpacePipe_Lift1DownLeft` | Space Pipe | 2 | 0.5 | Space Pipe |
+| `SpacePipe_Lift1DownRight` | Space Pipe | 2 | 0.5 | Space Pipe |
+| `SpacePipe_Lift1DownBackward` | Space Pipe | 2 | 0.5 | Space Pipe |
+| `SpacePipe_Lift2UpForward` | Space Pipe | 3 | 0.5 | Space Pipe |
+| `SpacePipe_Lift2UpLeft` | Space Pipe | 3 | 0.5 | Space Pipe |
+| `SpacePipe_Lift2UpRight` | Space Pipe | 3 | 0.5 | Space Pipe |
+| `SpacePipe_Lift2UpBackward` | Space Pipe | 3 | 0.5 | Space Pipe |
+| `SpacePipe_Lift2DownForward` | Space Pipe | 3 | 0.5 | Space Pipe |
+| `SpacePipe_Lift2DownLeft` | Space Pipe | 3 | 0.5 | Space Pipe |
+| `SpacePipe_Lift2DownRight` | Space Pipe | 3 | 0.5 | Space Pipe |
+| `SpacePipe_Lift2DownBackward` | Space Pipe | 3 | 0.5 | Space Pipe |
+| `Rail_Forward` | Rail | 1 | 0 | Red Rail Configurator |
+| `Rail_LeftTurn` | Rail | 1 | 0 | Red Rail Configurator |
+| `Rail_RightTurn` | Rail | 1 | 0 | Red Rail Configurator |
+| `Rail_LeftFwdSplitter` | Rail | 1 | 0 | Red Rail Configurator |
+| `Rail_RightFwdSplitter` | Rail | 1 | 0 | Red Rail Configurator |
+| `Rail_YSplitter` | Rail | 1 | 0 | Red Rail Configurator |
+| `Rail_YSplitterFlipped` | Rail | 1 | 0 | Red Rail Configurator |
+| `Rail_TripleSplitter` | Rail | 1 | 0 | Red Rail Configurator |
+| `Rail_TripleSplitterFlipped` | Rail | 1 | 0 | Red Rail Configurator |
+| `Rail_RightFwdMerger` | Rail | 1 | 0 | Red Rail Configurator |
+| `Rail_LeftFwdMerger` | Rail | 1 | 0 | Red Rail Configurator |
+| `Rail_YMerger` | Rail | 1 | 0 | Red Rail Configurator |
+| `Rail_TripleMerger` | Rail | 1 | 0 | Red Rail Configurator |
+| `Layout_TrainProducer_Red` | Red Locomotive | 2 | 5 | Red Locomotive |
+| `Layout_TrainProducer_Blue` | Blue Locomotive | 2 | 5 | Blue Locomotive |
+| `Layout_TrainProducer_Green` | Green Locomotive | 2 | 5 | Green Locomotive |
+| `Layout_TrainProducer_White` | White Locomotive | 2 | 5 | White Locomotive |
+| `Layout_TrainProducer_Cyan` | Cyan Locomotive | 2 | 5 | Cyan Locomotive |
+| `Layout_TrainProducer_Magenta` | Magenta Locomotive | 2 | 5 | Magenta Locomotive |
+| `Layout_TrainProducer_Yellow` | Yellow Locomotive | 2 | 5 | Yellow Locomotive |

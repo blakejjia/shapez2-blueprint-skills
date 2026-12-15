@@ -1,0 +1,77 @@
+Single-quadrant cutter (1×2) — same-side out, below full throughput [special] | Shapez2Hub 
+ Shapez2 Hub Home Guide FAQ Blueprints Series Leaderboard Submit English Français Deutsch Español Português 中文 日本語 
+ Home Blueprints Single-quadrant cutter (1×2) — same-side out, below full throughput [special] Blueprint
+ Single-quadrant cutter (1×2) — same-side out, below full throughput [special]
+ makoV Uploaded Feb 24, 2026 1.0 190 downloads 
+ Like blueprint Likes
+ 29
+ Screenshot & interactive preview
+ Thumbnail · 2D / 3D layout
+ Thumbnail and interactive layout Jump to blueprint string ↓ 
+ No screenshot uploaded
+ No image 
+ Preview 2D 3D 
+ Drag · scroll · orbit 
+ Drag to rotate · scroll to zoom · right-drag to pan
+ Blueprint code
+ One-line SHAPEZ2 export — scroll sideways. Interactive layout stays in Preview above.
+ Copy Download More 
+ SHAPEZ2-3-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 
+ Blueprint details
+ Details
+ Tags
+ Processing 3 layers 1x2 footprint Space unlocked USB (unstacked) 
+ Catalog footprint 1x2 
+ Height tier 3 layers 
+ Stage gate Space unlocked 
+ Throughput USB (unstacked) 
+ Legacy milestone Endgame · island (seed) : 1x2 
+ Parsed from code
+ Structures 1 1 instances 
+ Types 1 unique ids 
+ Wires 0 circuit mesh 
+ Layers 1 L 0 
+ Footprint span 1×1 cells(X×Y) 
+ BOM rows 1 in bill 
+ Bill of materials
+ Building Count 
+ Foundation_1x2_Flipped × 1 
+ Related blueprints
+ Same taxonomy & overlapping tags 
+ No screenshot uploaded
+ Diagonal cutter (1×2) — scrap reclaim, same-side out [special] 1.0 
+ Diagonal Cutter Scrap 
+ PaperMill 193 44 
+ No screenshot uploaded
+ Single-quadrant cutter (1×2) — scrap reclaim, same-side out [special] 1.0 
+ Cutter Scrap Reclaim 
+ RotorCore 201 32 
+ No screenshot uploaded
+ Diagonal cutter tile (1×2) — same-side out [special] 1.0 
+ Diagonal Cutter Same-side 
+ QuadStack 182 41 
+ No screenshot uploaded
+ Quad-output cutter tile (1×4) — same-side out [special] 1.0 
+ Cutter Same-side Out 
+ beltWalker 212 35 
+ No screenshot uploaded
+ Quad-output cutter (1×4) — scrap reclaim, same-side out [special] 1.0 
+ Cutter Scrap Reclaim 
+ NyxShaper 171 38 
+ No screenshot uploaded
+ Cutter tile (1×2) — scrap reclaim, same-side out [unrestricted] 1.0 
+ Cutter Scrap Reclaim 
+ RotorCore 273 62 
+ Shapez2 Hub A community catalog for Shapez 2 factory blueprints: browse shared layouts, copy strings, and publish your own. Built for players who want a single place to discover and track builds.
+ Explore
+ Home 
+ Blueprints 
+ Leaderboard 
+ Submit 
+ Project
+ About 
+ FAQ 
+ Privacy 
+ Terms 
+ © 2026 Shapez2 Hub. Community content is provided by users. This site is an independent fan project and is not affiliated with or endorsed by the publishers of Shapez 2.
+ Made for the factory-building community.
