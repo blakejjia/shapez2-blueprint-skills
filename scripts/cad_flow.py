@@ -53,7 +53,7 @@ def capacity(t):
     return MACHINES.get(t, {}).get("max") or 180
 
 
-def solve(g, rate, fluid=None):
+def solve(g, rate, fluid=None, *, unused_swaps=()):
     # Variables 0..N-1 are machine cycles/min. Additional variables carry belt flows.
     groups = defaultdict(list)
     for v, (i, a, j, b) in enumerate(g.edges, len(g.entries)):
@@ -89,6 +89,10 @@ def solve(g, rate, fluid=None):
                 # Splitters share an input budget. Paired machines consume/produce
                 # one unit at EVERY port for each machine cycle.
                 bins = [groups[i, side, k] for k in range(len(ps))]
+                # A swapper can produce only one nonempty half combination.
+                # The verifier separately proves that every unused face is empty.
+                if side and t.startswith("HalvesSwapper"):
+                    bins = [vs for k, vs in enumerate(bins) if (i, k) not in unused_swaps]
                 if t.startswith(("Merger", "Splitter", "Trash")):
                     bins = [[v for group in bins for v in group]]
                 for vs in bins:

@@ -1,0 +1,85 @@
+{
+  "platform": "Foundation_2x4",
+  "layers": [
+    0,
+    1
+  ],
+  "rate": 180,
+  "inputs": [
+    {
+      "side": "N",
+      "lanes": 16,
+      "shape": [
+        "CrCrCrCr",
+        "CrCrCrCr",
+        "CrCrCrCr",
+        "CrCrCrCr",
+        "RgRgRgRg",
+        "RgRgRgRg",
+        "RgRgRgRg",
+        "RgRgRgRg",
+        "SbSbSbSb",
+        "SbSbSbSb",
+        "SbSbSbSb",
+        "SbSbSbSb",
+        "WyWyWyWy",
+        "WyWyWyWy",
+        "WyWyWyWy",
+        "WyWyWyWy"
+      ]
+    },
+    {
+      "side": "W",
+      "lanes": 8,
+      "shape": [
+        "RuRuRuRu",
+        "RuRuRuRu",
+        "RuRuRuRu",
+        "RuRuRuRu",
+        "CuCuCuCu",
+        "CuCuCuCu",
+        "CuCuCuCu",
+        "CuCuCuCu"
+      ]
+    },
+    {
+      "side": "E",
+      "lanes": 8,
+      "shape": [
+        "ScScScSc",
+        "ScScScSc",
+        "ScScScSc",
+        "ScScScSc",
+        "WmWmWmWm",
+        "WmWmWmWm",
+        "WmWmWmWm",
+        "WmWmWmWm"
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "side": "S",
+      "lanes": 16,
+      "shape": [
+        "CrCrCrCr:RuRuRuRu",
+        "CrCrCrCr:RuRuRuRu",
+        "CrCrCrCr:RuRuRuRu",
+        "CrCrCrCr:RuRuRuRu",
+        "RgRgRgRg:CuCuCuCu",
+        "RgRgRgRg:CuCuCuCu",
+        "RgRgRgRg:CuCuCuCu",
+        "RgRgRgRg:CuCuCuCu",
+        "SbSbSbSb:WmWmWmWm",
+        "SbSbSbSb:WmWmWmWm",
+        "SbSbSbSb:WmWmWmWm",
+        "SbSbSbSb:WmWmWmWm",
+        "WyWyWyWy:ScScScSc",
+        "WyWyWyWy:ScScScSc",
+        "WyWyWyWy:ScScScSc",
+        "WyWyWyWy:ScScScSc"
+      ]
+    }
+  ],
+  "operation": "stack"
+}

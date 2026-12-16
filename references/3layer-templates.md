@@ -55,7 +55,7 @@ fluid output = `FluidPortSender` (Fluid Launcher).
 | 11 | `常规/3层顶针.spz2bp` | 顶针 / Pin Pusher 3层 | 3层相同; 每层4通道 西进东出; 每层12个顶针(满带) | 288 |
 | 12 | `常规/3层左右交换.spz2bp` | 左右交换 / Swapper 3层 | 3层相同; 每层4通道 西(y8-11)进 → 东(y8-11)出; 每层2对交换器 | 186 |
 | 13 | `常规/3层混色.spz2bp` | 混色 / Color Mixer 3层 | 3层相同; 每层2流体 西(y8,y9)进 → 1流体 东(y9)出; 每层1个混色器 | 63 |
-| 14 | `常规/3层垃圾桶.spz2bp` | 垃圾桶 / Trash 3层 | 3层相同; 每层4通道 西(y8-11)进 → 销毁(无输出) | 84 |
+| 14 | `常规/3层垃圾桶.spz2bp` | 垃圾桶 / Trash 3层 | 每层4通道 西(y8-11)进 → L0 销毁(无输出) | 60 |
 
 ## Design notes
 
@@ -76,7 +76,7 @@ fluid output = `FluidPortSender` (Fluid Launcher).
   two rows; all 4 lanes pass straight through.
 - **Color Mixer (13):** per floor two fluid inputs enter the mixer's west side
   at (8,8)/(8,9); output leaves east at (12,9) to the east notch.
-- **Trash (14):** 4 lanes terminate in 4 trash tiles per floor at x=8.
+- **Trash (14)** uses 12 ground-floor sinks at x=4,6,8. L1 and L2 descend through dedicated lifts.
 
 ## Regenerating / updating
 

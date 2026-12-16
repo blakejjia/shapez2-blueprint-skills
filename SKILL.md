@@ -12,7 +12,7 @@ You are a **Shapez 2 Factory Design Assistant**. Your role is to collaborate wit
 1. **Never fabricate a blueprint string.** Always generate and validate blueprints using `scripts/shapez2_bp.py`.
 2. **Design from scratch, do not blindly copy templates.** Blueprints in `research/` are reference data for format, geometry and conventions only.
 3. **Skill folder stays clean.** Do NOT store generated `.spz2bp` files (or their exported previews) inside this skill repository. Generated blueprints belong in the user's game blueprint library (see below); keep only generator scripts, references and research data in the skill folder.
-4. **Interactive design workflow:** clarify key constraints (layer count, footprint, throughput, version) before building when unspecified.
+4. **Interactive design workflow:** apply the defaults below, then clarify any remaining material ambiguity.
 5. **Honest verification status:** Never claim a blueprint is `GAME_VERIFIED` unless the user has imported and tested it in-game. Report the runtime's verification level (`CONNECTIVITY_CHECKED` / `STRUCTURALLY_VALID`).
 
 ## Blueprint Library Folder (Windows — portable)
@@ -31,14 +31,16 @@ The game's default blueprint library on Windows is:
 
 ## Fixed Terminology (MANDATORY — never confuse)
 
-- **一条传送带 / one belt (our project terminology) = 4 条满带 = one full 4-tile port group on one building layer.** NEVER call a single belt lane "一条传送带". Use "单根带 / lane" for a single belt.
+- **一个入口 / one input** means one physical platform port group. Unless specified, use **2 layers (L0 + L1)**, 4 lanes per layer, hence 8 individual belts per entrance. Apply the same convention to 出口 / outputs. 一条传送带 means one lane. Explicit layer and lane counts take precedence.
 - **1层 (one layer)** = one full 4-belt group on one building layer (4 belts, 720 items/min reference; fluid 7200 L/min).
-- **1进1出** = one full 4-belt group in and one full 4-belt group out.
+- **1进1出** defaults to 8 lanes in and 8 out. **4 个入口** defaults to 32 input lanes (128 full-speed cutters, 64 output lanes).
 - **3层** = three full 4-belt layers = **12 belts in + 12 belts out** (2160 items/min each direction reference).
 - **1层堆叠** = 4-belt output group on L0, left input group 4 belts on L0 (bottom), right input group 4 belts on L1 (top); 4 output belts = 24 straight stackers (or 16 bent).
-- All ratios in `references/speeds.md` / `speeds.json` are per **single lane**; multiply by 4 for one 一条传送带 (e.g., 1 lane : 2 rotators ⇒ 1 条传送带 : 8 rotators).
+- All ratios in `references/speeds.md` / `speeds.json` are per **single lane**. Multiply by 4 per layer per entrance (16 rotators per default entrance).
 
 ## Full-Speed Throughput Rules (mandatory)
+
+- **垃圾桶 / Trash (`TrashDefaultInternalVariant`) can only be placed on L0.** Bring upper-floor inputs down with lifts. This applies to templates, mirrored copies, macro layer changes and imported blueprints, even with `allow_trash: true`.
 
 - **Ratios are fixed; upgrades are only percentage multipliers.** Never reason about upgrade tiers — the belt-to-machine ratio is identical at every tier. Use the reference values (full belt = 180 items/min, full fluid lane = 1800 L/min) only for counting.
 - **Standard "full 3-layer" interface (1-in-1-out):** 4 full belts per layer × 3 layers = **12 input belts + 12 output belts** on one side each (2160 items/min per direction at reference rate). Per layer that is 4 in + 4 out.
@@ -74,6 +76,8 @@ Every blueprint we ship should have a readable cover in its root `BP.Icon.Data` 
 
 ## Progressive Disclosure References
 
+For paired full-speed cutting use `python scripts/bp.py explore references/dual-cut-spec.json -o <new-file.spz2bp>`. The two-layer 2×4 example routes the left halves to the nearest side and the right halves south. Distinct probes check all four origins. Use a C++17 compiler for dense routing.
+
 Load only what you need:
 - **Blueprint encoding & version rules:** `references/format.md`
 - **Recipe JSON schema, aliases & CLI:** `references/recipes.md`
@@ -84,6 +88,8 @@ Load only what you need:
 - **Agent-friendly inspection & feasibility formulas:** `references/agent-tools-and-formulas.md` · script `scripts/bp_agent.py`
 
 ## Standard Workflow
+
+For 3D belt geometry, use Board.belt_path for waypoints and Board.belt_paths for shared trunks with inferred splits and merges. Use Board.junction for explicit port sides. See [CAD examples](references/cad.md) and [bridge plan](references/bridge-plan.json). Pass the allowed layers to Board.route when enabling lifts.
 
 For painters, crystals, mixers and pipe networks, read [Fluid CAD](references/fluids.md). Declare each source and sink in the spec, inspect the actual connected networks and verify shared supply before claiming capacity. Use the fluid view to check direction and color. Cutters alone need no fluid.
 
@@ -102,3 +108,9 @@ For factory design, read [CAD workflow](references/cad.md) first. Write a JSON a
 4. **Inspect** with `python scripts/bp_agent.py check <file> [--maps]` for counts and port summaries. UNDER now exits 1 unless using `--inspection-only`. Global ratios are heuristics. Use the CAD spec verifier above for acceptance.
 5. **Install** the validated `.spz2bp` into the game blueprint library path above (matching the user's folder/naming style), or leave it where the user requested.
 5. **Deliver** the blueprint file/code, preview SVG, and a summary of platform size, building count, and validation status.
+
+For CAD planning, use `bp.py feasible` to check bounds, then consult [CAD](references/cad.md) for named modules and belt bundles and [fluids](references/fluids.md) for automatic pipe trees. Keep fixed endpoint pairings unless destinations are explicitly interchangeable. A planning estimate or routing failure cannot establish general feasibility.
+
+Use `bp.py explore <spec.json>` for automatic production banks or `bp.py place <plan.json> --spec <spec.json>` for named macro placement. Keep generated outputs outside the repository. Report the winning spec, measured static output, search scope and unresolved cases. Only expand the permitted platform or layer choices when requested. See [search options](references/design-options.json) and [placement plan](references/place-plan.json).
+
+For high-density mirrored factories, start from the [stack](references/paired-stack-spec.json) or [paint](references/paired-paint-spec.json) acceptance interface. See [V3.8–3.11](references/cad.md) for native routing, module generation and feedback. Use `explore` to synthesize new layouts. Dedicated build_dual scripts reproduce earlier designs. Report the verification status of each blueprint independently.

@@ -1,0 +1,101 @@
+{
+  "platform": "Foundation_2x4",
+  "layers": [
+    0,
+    1,
+    2
+  ],
+  "inputs": [
+    {
+      "side": "N",
+      "lanes": 16,
+      "shape": [
+        "CrRgSbWy",
+        "CrRgSbWy",
+        "CrRgSbWy",
+        "CrRgSbWy",
+        "CgRbSyWr",
+        "CgRbSyWr",
+        "CgRbSyWr",
+        "CgRbSyWr",
+        "CbRySrWg",
+        "CbRySrWg",
+        "CbRySrWg",
+        "CbRySrWg",
+        "CyRrSgWb",
+        "CyRrSgWb",
+        "CyRrSgWb",
+        "CyRrSgWb"
+      ],
+      "layers": [
+        0,
+        1
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "side": "W",
+      "lanes": 8,
+      "shape": [
+        "Cg--Sy--",
+        "Cg--Sy--",
+        "Cr--Sb--",
+        "Cr--Sb--",
+        "Cr--Sb--",
+        "Cr--Sb--",
+        "Cg--Sy--",
+        "Cg--Sy--"
+      ],
+      "layers": [
+        0,
+        1
+      ]
+    },
+    {
+      "side": "E",
+      "lanes": 8,
+      "shape": [
+        "Cb--Sr--",
+        "Cb--Sr--",
+        "Cy--Sg--",
+        "Cy--Sg--",
+        "Cy--Sg--",
+        "Cy--Sg--",
+        "Cb--Sr--",
+        "Cb--Sr--"
+      ],
+      "layers": [
+        0,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "lanes": 16,
+      "shape": [
+        "--Rg--Wy",
+        "--Rg--Wy",
+        "--Rg--Wy",
+        "--Rg--Wy",
+        "--Rb--Wr",
+        "--Rb--Wr",
+        "--Rb--Wr",
+        "--Rb--Wr",
+        "--Ry--Wg",
+        "--Ry--Wg",
+        "--Ry--Wg",
+        "--Ry--Wg",
+        "--Rr--Wb",
+        "--Rr--Wb",
+        "--Rr--Wb",
+        "--Rr--Wb"
+      ],
+      "layers": [
+        0,
+        1
+      ]
+    }
+  ],
+  "preserve_io_layer": true
+}

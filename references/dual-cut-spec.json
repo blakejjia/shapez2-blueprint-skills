@@ -1,0 +1,84 @@
+{
+  "platform": "Foundation_2x4",
+  "layers": [
+    0,
+    1
+  ],
+  "operation": "cut",
+  "inputs": [
+    {
+      "side": "N",
+      "lanes": 16,
+      "shape": [
+        "CrRgSbWy",
+        "CrRgSbWy",
+        "CrRgSbWy",
+        "CrRgSbWy",
+        "CgRbSyWr",
+        "CgRbSyWr",
+        "CgRbSyWr",
+        "CgRbSyWr",
+        "CbRySrWg",
+        "CbRySrWg",
+        "CbRySrWg",
+        "CbRySrWg",
+        "CyRrSgWb",
+        "CyRrSgWb",
+        "CyRrSgWb",
+        "CyRrSgWb"
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "side": "W",
+      "lanes": 8,
+      "shape": [
+        "----SyWr",
+        "----SyWr",
+        "----SbWy",
+        "----SbWy",
+        "----SbWy",
+        "----SbWy",
+        "----SyWr",
+        "----SyWr"
+      ]
+    },
+    {
+      "side": "E",
+      "lanes": 8,
+      "shape": [
+        "----SrWg",
+        "----SrWg",
+        "----SgWb",
+        "----SgWb",
+        "----SgWb",
+        "----SgWb",
+        "----SrWg",
+        "----SrWg"
+      ]
+    },
+    {
+      "side": "S",
+      "lanes": 16,
+      "shape": [
+        "CrRg----",
+        "CrRg----",
+        "CrRg----",
+        "CrRg----",
+        "CgRb----",
+        "CgRb----",
+        "CgRb----",
+        "CgRb----",
+        "CbRy----",
+        "CbRy----",
+        "CbRy----",
+        "CbRy----",
+        "CyRr----",
+        "CyRr----",
+        "CyRr----",
+        "CyRr----"
+      ]
+    }
+  ]
+}

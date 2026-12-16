@@ -469,7 +469,7 @@ Destroys shapes. Also works as decoration.
 
 | Internal variant ID | Size (x×y×z) | Tiles (x,y,z) | Ports | Notes |
 | --- | --- | --- | --- | --- |
-| `TrashDefaultInternalVariant` | 1×1×1 | (0,0,0) | in(0,0,0)→0, in(0,0,0)→1, in(0,0,0)→2, in(0,0,0)→3 | Trash: deletes shapes/fluids. |
+| `TrashDefaultInternalVariant` | 1×1×1 | (0,0,0) | in(0,0,0)→0, in(0,0,0)→1, in(0,0,0)→2, in(0,0,0)→3 | L0 only. Bring upper belts down before disposal. |
 
 ## Extraction
 

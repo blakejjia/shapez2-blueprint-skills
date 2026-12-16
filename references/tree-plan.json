@@ -1,0 +1,192 @@
+{
+ "platform": "Foundation_1x1",
+ "items": [
+  {
+   "op": "place",
+   "id": "A",
+   "type": "input",
+   "at": [
+    2,
+    8,
+    0
+   ]
+  },
+  {
+   "op": "place",
+   "id": "B",
+   "type": "input",
+   "at": [
+    2,
+    11,
+    0
+   ]
+  },
+  {
+   "op": "place",
+   "id": "P",
+   "type": "painter",
+   "at": [
+    10,
+    8,
+    0
+   ]
+  },
+  {
+   "op": "place",
+   "id": "Q",
+   "type": "PainterDefaultInternalVariantMirrored",
+   "at": [
+    10,
+    11,
+    0
+   ]
+  },
+  {
+   "op": "place",
+   "id": "X",
+   "type": "output",
+   "at": [
+    17,
+    8,
+    0
+   ]
+  },
+  {
+   "op": "place",
+   "id": "Y",
+   "type": "output",
+   "at": [
+    17,
+    11,
+    0
+   ]
+  },
+  {
+   "op": "place",
+   "id": "red",
+   "type": "fluid_in",
+   "at": [
+    2,
+    9,
+    0
+   ]
+  },
+  {
+   "op": "route",
+   "from": "A",
+   "to": "P"
+  },
+  {
+   "op": "route",
+   "from": "P",
+   "to": "X"
+  },
+  {
+   "op": "route",
+   "from": "B",
+   "to": "Q"
+  },
+  {
+   "op": "route",
+   "from": "Q",
+   "to": "Y"
+  },
+  {
+   "op": "place",
+   "id": "A1",
+   "type": "input",
+   "at": [
+    2,
+    8,
+    1
+   ]
+  },
+  {
+   "op": "place",
+   "id": "B1",
+   "type": "input",
+   "at": [
+    2,
+    11,
+    1
+   ]
+  },
+  {
+   "op": "place",
+   "id": "P1",
+   "type": "painter",
+   "at": [
+    10,
+    8,
+    1
+   ]
+  },
+  {
+   "op": "place",
+   "id": "Q1",
+   "type": "PainterDefaultInternalVariantMirrored",
+   "at": [
+    10,
+    11,
+    1
+   ]
+  },
+  {
+   "op": "place",
+   "id": "X1",
+   "type": "output",
+   "at": [
+    17,
+    8,
+    1
+   ]
+  },
+  {
+   "op": "place",
+   "id": "Y1",
+   "type": "output",
+   "at": [
+    17,
+    11,
+    1
+   ]
+  },
+  {
+   "op": "route",
+   "from": "A1",
+   "to": "P1"
+  },
+  {
+   "op": "route",
+   "from": "P1",
+   "to": "X1"
+  },
+  {
+   "op": "route",
+   "from": "B1",
+   "to": "Q1"
+  },
+  {
+   "op": "route",
+   "from": "Q1",
+   "to": "Y1"
+  },
+  {
+   "op": "pipe_tree",
+   "sources": [
+    "red"
+   ],
+   "consumers": [
+    "P",
+    "Q",
+    "P1",
+    "Q1"
+   ],
+   "layers": [
+    0,
+    1
+   ],
+   "allow_vertical": true
+  }
+ ]
+}

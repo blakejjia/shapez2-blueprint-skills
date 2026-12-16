@@ -1,0 +1,154 @@
+{
+  "platform": "Foundation_1x2",
+  "layers": [
+    0,
+    1
+  ],
+  "inputs": [
+    {
+      "side": "N",
+      "lanes": 8
+    }
+  ],
+  "outputs": [
+    {
+      "side": "S",
+      "lanes": 8
+    }
+  ],
+  "rate": 180,
+  "operation": "paint",
+  "color": "r",
+  "preserve_layer": false,
+  "fluids": [
+    {
+      "at": [
+        2,
+        8,
+        0
+      ],
+      "color": "r"
+    },
+    {
+      "at": [
+        2,
+        9,
+        0
+      ],
+      "color": "r"
+    },
+    {
+      "at": [
+        2,
+        10,
+        0
+      ],
+      "color": "r"
+    },
+    {
+      "at": [
+        2,
+        11,
+        0
+      ],
+      "color": "r"
+    },
+    {
+      "at": [
+        37,
+        8,
+        0
+      ],
+      "color": "r"
+    },
+    {
+      "at": [
+        37,
+        9,
+        0
+      ],
+      "color": "r"
+    },
+    {
+      "at": [
+        37,
+        10,
+        0
+      ],
+      "color": "r"
+    },
+    {
+      "at": [
+        37,
+        11,
+        0
+      ],
+      "color": "r"
+    },
+    {
+      "at": [
+        2,
+        8,
+        1
+      ],
+      "color": "r"
+    },
+    {
+      "at": [
+        2,
+        9,
+        1
+      ],
+      "color": "r"
+    },
+    {
+      "at": [
+        2,
+        10,
+        1
+      ],
+      "color": "r"
+    },
+    {
+      "at": [
+        2,
+        11,
+        1
+      ],
+      "color": "r"
+    },
+    {
+      "at": [
+        37,
+        8,
+        1
+      ],
+      "color": "r"
+    },
+    {
+      "at": [
+        37,
+        9,
+        1
+      ],
+      "color": "r"
+    },
+    {
+      "at": [
+        37,
+        10,
+        1
+      ],
+      "color": "r"
+    },
+    {
+      "at": [
+        37,
+        11,
+        1
+      ],
+      "color": "r"
+    }
+  ],
+  "preserve_io_layer": true
+}

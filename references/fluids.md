@@ -29,3 +29,17 @@ python scripts/bp.py view $f --spec $s -o "$d/pipe.html"
 - 按仓库建筑几何、样本和 Wiki 建模，未做游戏实测。水晶机按侧格后向入口，混色机按两个后向入口和前向出口。其他端口朝向、特殊管件、泵、阀、罐、跨平台输送和换色暂态需另行核实。流量为静态可行值，错误颜色和缺失规格时不可据此交付。
 
 规则参考 [Pipe](https://shapez2.wiki.gg/wiki/Pipe)、[Painter](https://shapez2.wiki.gg/wiki/Painter)、[Crystal Generator](https://shapez2.wiki.gg/wiki/Crystal_Generator)、[Color Mixer](https://shapez2.wiki.gg/wiki/Color_Mixer) 和 [Fluids](https://shapez2.wiki.gg/wiki/Fluids)。
+
+## Automatic fluid trees
+
+Use [tree-plan.json](tree-plan.json) with [tree-spec.json](tree-spec.json). Two mirrored painter pairs share one receiver. Build with the spec so routing sees the layer policies and declared colors.
+
+```json
+{"op":"pipe_tree","sources":["red"],"consumers":["P","Q","P1","Q1"],"layers":[0,1],"allow_vertical":true}
+```
+
+List every non-pipe terminal in this volume, including already connected painters. A painter exposes all equivalent faces. Use separate trees for mixer inputs `{"id":"M","socket":"a"}` and `{"id":"M","socket":"b"}`. The mixed output uses `{"id":"M","socket":"mix"}` as a source. Module fluid names identify a volume, so any equivalent face may be used. Point-to-point `pipe` still selects a specific socket index.
+
+Python `board.pipe_tree([src], [painter, (mixer, "a")], layers=[0,1], allow_vertical=True)` returns changed IDs, including upgrades. Vertical routing defaults off. Set `allow_fluid_layer_sharing=False` to keep terminal levels together while allowing detours. Strict layer isolation also disables vertical routing. Repeated calls can return an empty list. A failed search raises ValueError and leaves the board unchanged. Only planar pipes in requested components can gain new faces.
+
+Rates and colors belong in the spec. Run build, verify, fluid and view as above. A connected tree can still fail supply, mixing, shape or belt checks. The example needs 1800 L/min for 180 items/min. Halving the source gives 90 items/min and FLUID_LIMIT.

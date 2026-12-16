@@ -1,3 +1,6 @@
+# local CodeBuddy project-level skill entry (not part of the skill source)
+.codebuddy/
+
 # local Python environment (not part of the research corpus)
 .venv/
 

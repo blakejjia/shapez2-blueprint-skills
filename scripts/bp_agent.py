@@ -93,9 +93,7 @@ def _rotate_rect_cells(rects, r: int):
     for ax, ay, aw, ah in rects:
         for x in range(ax, ax + aw):
             for y in range(ay, ay + ah):
-                if r:
-                    x, y = bp.rotate_around_center_cw(x, y, r)
-                cells.append((x, y))
+                cells.append(bp.rotate_around_center_cw(x, y, r))
     return cells
 
 
@@ -218,16 +216,14 @@ def blueprint_report(root: dict[str, Any], cat, maps: bool = False, only_layers:
             "entries": sum(layer_types[L].values()),
             "machines": dict(sorted(layer_types[L].items())),
         }
-    speed_by_id: dict[str, dict[str, Any]] = {}
-    for m in speeds.get("item_machines", []):
-        for iid in m.get("internal_ids", []):
-            speed_by_id[iid] = m
-    # simple per-machine ratio checks
+    # One ratio per speed family. Keep individual variants for inspection.
     in_lanes = in_total
     out_lanes = out_total
-    for iid, cnt in global_type_counts.items():
-        m = speed_by_id.get(iid)
-        if not m or cnt == 0:
+    for m in speeds.get("item_machines", []):
+        variants = {iid: global_type_counts[iid] for iid in m.get("internal_ids", [])
+                    if global_type_counts[iid]}
+        cnt = sum(variants.values())
+        if not cnt:
             continue
         ratio = m.get("machines_per_full_belt")
         if not ratio:
@@ -246,7 +242,9 @@ def blueprint_report(root: dict[str, Any], cat, maps: bool = False, only_layers:
         if ex is not None:
             status = "OK" if cnt == ex else ("UNDER" if cnt < ex else "OVER")
             report["speed_checks"].append({
-                "machine": (m.get("titles") or [iid])[0], "internal_id": iid, "count": cnt,
+                "machine": (m.get("titles") or [m["id"]])[0], "family": m["id"],
+                "internal_id": next(iter(variants)) if len(variants) == 1 else None,
+                "variants": variants, "count": cnt,
                 "expected_for_full_speed": ex, "basis": basis, "status": status,
                 "note": "ratio is per single 180/min lane; 一条传送带/group = 4 lanes",
             })
@@ -380,17 +378,22 @@ def format_markdown(rep: dict[str, Any]) -> str:
 
 
 def estimate(platform: str, in_lanes: int, out_lanes: int, machine: str | None = None, layers: int = 1, cat=None) -> dict[str, Any]:
+    if layers not in (1, 2, 3) or min(in_lanes, out_lanes) < 0:
+        raise ValueError("Expected 1-3 layers and nonnegative lane counts")
     cat = cat or bp.get_catalog()
     info = cat.island(platform)
     if not info:
         raise SystemExit(f"unknown platform: {platform}")
     cells, side_counts, bounds = _platform_notches(info, 0)
     area_per_layer = len(cells)
+    total_area = area_per_layer * layers
     port_capacity_per_layer_side = max(side_counts.values()) if side_counts else 0
     res: dict[str, Any] = {
         "platform": platform,
         "chunks": len(info.get("tiles", [])),
         "build_area_cells_per_layer": area_per_layer,
+        "layers": layers,
+        "build_area_cells_total": total_area,
         "notch_ports_per_layer_by_side": dict(side_counts),
         "max_lanes_per_side_per_layer": port_capacity_per_layer_side,
         "max_lanes_per_side_for_layers": port_capacity_per_layer_side * layers,
@@ -441,8 +444,8 @@ def estimate(platform: str, in_lanes: int, out_lanes: int, machine: str | None =
                 "required_full_speed_machines": needed,
                 "tiles_per_machine": tiles, "vertical_height": height,
                 "machine_tile_area": machine_area,
-                "raw_area_utilization": round(machine_area / area_per_layer, 3) if machine_area else None,
-                "fit_estimate": "likely fits" if (machine_area and machine_area / area_per_layer <= 0.35) else ("tight / needs routing space" if machine_area and machine_area / area_per_layer <= 0.65 else "likely too small - use larger platform"),
+                "raw_area_utilization": round(machine_area / total_area, 3) if machine_area and total_area else None,
+                "fit_estimate": "INSUFFICIENT_AREA" if machine_area and machine_area > total_area else "UNKNOWN",
             }
     return res
 
@@ -462,7 +465,7 @@ def main(argv=None) -> int:
     pe.add_argument("--out-groups", type=int, default=None)
     pe.add_argument("--in-lanes", type=int, default=None)
     pe.add_argument("--out-lanes", type=int, default=None)
-    pe.add_argument("--layers", type=int, default=1)
+    pe.add_argument("--layers", type=int, choices=(1, 2, 3), default=1)
     pe.add_argument("--machine", default=None)
     args = ap.parse_args(argv)
     cat = bp.get_catalog()

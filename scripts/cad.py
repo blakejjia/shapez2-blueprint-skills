@@ -5,6 +5,7 @@ from copy import deepcopy
 from heapq import heappop, heappush
 
 import bp_agent as agent
+import cad_geometry as geometry
 from bp_agent import DIR_VEC, bp
 
 CAT = bp.get_catalog()
@@ -123,6 +124,8 @@ class Board:
             raise ValueError(t)
         e = {"T": t, "X": p[0], "Y": p[1], "L": p[2], "R": bp.parse_direction(d)}
         conflicts = [self.cell(q) for q in tiles(e) if not self.free(q)]
+        if error := bp.layer_violation(t, p[2]):
+            conflicts.append({"pos": p, **error})
         return {"allowed": not conflicts, "entry": e, "conflicts": conflicts}
 
     def place(self, t, p, d=0):
@@ -171,14 +174,54 @@ class Board:
             self.refresh()
             raise
 
-    def route(self, a, b, out=0, inp=0, lifts=False):
+    def belt_path(self, points, *, entry=None, exit=None):
+        path = {"points": points}
+        if entry is not None:
+            path["entry"] = entry
+        if exit is not None:
+            path["exit"] = exit
+        return self.belt_paths([path])
+
+    def belt_paths(self, paths):
+        """Compile one network, sharing trunks and inferring junctions atomically."""
+        return self.paste(geometry.compile_paths(paths))
+
+    def junction(self, at, inputs, outputs):
+        """Inputs and outputs are outward-facing sides of the cell."""
+        part = geometry.match(
+            geometry.point(at),
+            list(map(bp.parse_direction, inputs)),
+            list(map(bp.parse_direction, outputs)),
+        )
+        return self.paste([part])[0]
+
+    def pipe_tree(self, sources, consumers, **options):
+        from cad_tree import grow
+
+        return grow(self, sources, consumers, **options)
+
+    def macro(self, module, **options):
+        from cad_macro import instantiate
+
+        return instantiate(self, module, **options)
+
+    def bundle(self, nets, **options):
+        from cad_bundle import bundle
+
+        return bundle(self, nets, **options)
+
+    def route(self, a, b, out=0, inp=0, lifts=False, layers=None, *, penalty=None):
         if not self.area:
             raise ValueError("Routing requires a bounded platform")
         src, d = ports(self.entries[a])[1][out]
         dst, face = ports(self.entries[b])[0][inp]
+        allowed = set(range(3) if layers is None else layers)
+        if not allowed <= {0, 1, 2} or not {src[2], dst[2]} <= allowed:
+            raise ValueError("Route endpoints must be on allowed layers 0..2")
         goal = (dst, (face + 2) % 4)
         start = (step(src, d), d)
         best = {start: 0}
+        used = {start: frozenset()}
         prev = {}
         queue = [(0, 0, start)]
         while queue:
@@ -194,26 +237,26 @@ class Board:
             p, d = state
             if not self.free(p):
                 continue
-            moves = [(BELT, 0, 0, 1), (LEFT, -1, 0, 2), (LEFT + "Mirrored", 1, 0, 2)]
-            if lifts:
-                for dz in (-2, -1, 1, 2):
-                    moves.append(
-                        (
-                            f"Lift{abs(dz)}{'Up' if dz > 0 else 'Down'}ForwardInternalVariant",
-                            0,
-                            dz,
-                            8,
-                        )
-                    )
-            for t, turn, dz, w in moves:
-                r = self.probe(t, p, d)
+            for t, rotation, nd, dz, w in geometry.catalog()[1][d]:
+                if dz and (
+                    not lifts
+                    or p[2] + dz not in allowed
+                    or (abs(dz) == 2 and 1 not in allowed)
+                ):
+                    continue
+                r = self.probe(t, p, rotation)
                 if not r["allowed"]:
                     continue
-                nd = (d + turn) % 4
                 q = step((p[0], p[1], p[2] + dz), nd)
                 nxt = q, nd
+                if penalty:
+                    w += sum(penalty.get(cell, 0) for cell in tiles(r["entry"]))
                 if cost + w >= best.get(nxt, float("inf")):
                     continue
+                footprint = tiles(r["entry"])
+                if not used[state].isdisjoint(footprint) or q in used[state]:
+                    continue
+                used[nxt] = used[state].union(footprint)
                 best[nxt] = cost + w
                 prev[nxt] = state, r["entry"]
                 heappush(

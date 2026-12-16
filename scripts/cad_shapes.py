@@ -71,7 +71,7 @@ def process(t, args, n, color):
         return transform("east" if n == 1 else "west", a)
     if t.startswith("HalvesSwapper"):
         return transform("swap", args[n], args[1 - n])
-    if t.startswith("StackerStraight"):
+    if t.startswith(("StackerStraight", "StackerDefault")):
         return transform("stack", a, args[1])
     for prefix, op in [
         ("Painter", "paint"),

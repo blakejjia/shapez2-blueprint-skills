@@ -246,9 +246,12 @@ def build_trash():
     for L in (0, 1, 2):
         for y in range(8, 12):
             p.place("BeltPortReceiverInternalVariant", 2, y, l=L, direction=0)
-            for x in range(3, 8):
+            sink = 4 + 2 * L
+            for x in range(3, sink - int(L > 0)):
                 p.place("BeltDefaultForwardInternalVariant", x, y, l=L, direction=0)
-            p.place("TrashDefaultInternalVariant", 8, y, l=L, direction=0)
+            if L:
+                p.place(f"Lift{L}DownForwardInternalVariant", sink - 1, y, l=L)
+            p.place("TrashDefaultInternalVariant", sink, y, l=0)
     return ib
 
 
@@ -285,7 +288,7 @@ TEMPLATES = [
     ("13", "常规/3层混色.spz2bp", "混色 / Color Mixer 3层", build_mixer,
      "1x1, 3层相同; 每层2流体 西(y8,y9)进 -> 1流体 东(y9)出; 每层1个混色器"),
     ("14", "常规/3层垃圾桶.spz2bp", "垃圾桶 / Trash 3层", build_trash,
-     "1x1, 3层相同; 每层4通道 西(y8-11)进 -> 销毁(无输出)"),
+     "1x1, 每层4通道 西(y8-11)进，上层降至 L0 销毁(无输出)"),
 ]
 
 

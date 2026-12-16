@@ -1,0 +1,8 @@
+﻿{
+  "platform":"Foundation_1x1",
+  "layers":[0,1],
+  "inputs":[{"side":"W","lanes":1,"layers":[0]}],
+  "outputs":[{"side":"E","lanes":1,"layers":[0]}],
+  "operation":"identity",
+  "preserve_io_layer":true
+}

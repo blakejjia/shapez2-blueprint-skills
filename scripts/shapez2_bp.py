@@ -507,7 +507,18 @@ def get_catalog() -> Catalog:
 # Builder & Platform API
 # ---------------------------------------------------------------------------
 
+GROUND_ONLY = frozenset({"TrashDefaultInternalVariant"})
+
+
+def layer_violation(t, layer):
+    if t in GROUND_ONLY and layer != 0:
+        return {"code": "GROUND_ONLY", "type": t, "layer": layer, "required_layer": 0}
+    return None
+
+
 def _make_building_entry(t: str, x: int, y: int, l: int, r: int, c: str | None = None) -> dict[str, Any]:
+    if error := layer_violation(t, l):
+        raise ValueError(error)
     entry: dict[str, Any] = {"T": t}
     if x != 0:
         entry["X"] = x
@@ -846,6 +857,8 @@ def _validate_building_entries(
             continue
         if not t or (cat.internal_variants and t not in cat.internal_variants):
             errors.append({"code": "UNKNOWN_BUILDING", "platform": platform_idx, "entry": idx, "type": t})
+        if error := layer_violation(t, l):
+            errors.append({**error, "platform": platform_idx, "entry": idx, "pos": [x, y, l]})
         if target_version <= 1122 and t in V1137_ONLY_BUILDINGS:
             errors.append({"code": "V1122_INCOMPATIBLE_BUILDING", "platform": platform_idx, "entry": idx, "type": t})
         if target_version <= 1122 and t == "ConstantSignalDefaultInternalVariant" and "C" in e:

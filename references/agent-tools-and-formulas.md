@@ -40,7 +40,7 @@ Reports:
 - platform chunk count, build-area cells/layer, notch ports per side/layer;
 - whether requested input/output lanes fit on one side across available layers;
 - required full-speed machine count from the speed ratios;
-- machine tiles per machine, vertical height, raw machine tile area, raw area utilization and a heuristic fit estimate.
+- machine footprint and height, total buildable cells across the requested layers, and an area-only lower bound. Lane counts are totals across layers.
 
 ## Formulas for feasibility / estimation
 
@@ -82,11 +82,11 @@ Reports:
 - Allowed origin layers for a building on an L-layer platform: L in [0, L−h_z]; e.g. Stacker h_z=2 on 3-layer platform can start at L0 or L1 only; two stackers cannot overlap the same xy,z tiles.
 - Layer total cells: A_layer × usable_layers_set; sum of machine tile areas per layer must be <= A_layer minus routing reserve.
 
-### Area / fit heuristic
+### Area lower bound
 - Machine tile area S = required_count × tiles_per_machine (catalog tiles count).
 - Raw utilization u = S / (A_layer × effective_layers).
-- Heuristic: u <= 0.35 likely fits comfortably; 0.35 < u <= 0.65 tight and depends on routing; u > 0.65 likely too small — use a larger platform or reduce interface lanes.
-- This is only a **necessary-condition heuristic**; port capacity and vertical constraints are also necessary. A real layout still needs routing and validation.
+- `fit_estimate` is `INSUFFICIENT_AREA` when machines alone exceed the total area, otherwise `UNKNOWN`. No routing or packing is implied. `fits_ports_per_side` compares each direction independently against the largest side and excludes fluid ports.
+- The check report counts each speed family once. Inspect `speed_checks[].variants` for counts by internal ID. Mixed variants have a null `internal_id`. Verify actual transformations and flows separately.
 
 ### Sufficient / constructive checks (what our tools actually prove)
 - shapez2_bp.validate_blueprint: structural validity — known IDs, overlaps, rotated build areas, layer range, V1122 compatibility.

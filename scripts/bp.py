@@ -16,15 +16,121 @@ def read(path):
     return json.loads(Path(path).read_text(encoding="utf-8-sig"))
 
 
-def build(plan):
+def build(plan, spec=None):
+    if "variables" in plan or "window" in plan:
+        raise ValueError("Use place to resolve placement variables and windows")
+    spec = spec or {}
     b = Board(platform=plan["platform"])
     names = {}
-    for item in plan["items"]:
+    exposed = {}
+
+    def route_layers(item):
+        layers = item.get("layers", spec.get("layers", [0, 1, 2]))
+        if not set(layers) <= set(spec.get("layers", [0, 1, 2])):
+            raise ValueError("Route outside spec layers")
+        return layers
+
+    def endpoint(row, source):
+        name = row["from" if source else "to"]
+        if name in exposed:
+            port = exposed[name]
+            if port["kind"] != ("out" if source else "in"):
+                raise ValueError(name)
+            if "rate" in row and not 0 < row["rate"] <= port.get("capacity", 180):
+                raise ValueError(f"Port capacity exceeded at {name}")
+            if "shape" in row and "shape" in port and row["shape"] != port["shape"]:
+                raise ValueError(f"Shape mismatch at {name}")
+            return port["ref"]
+        return names[name], row.get("out" if source else "in", 0)
+
+    def connection(row):
+        a = exposed.get(row["from"], {})
+        c = exposed.get(row["to"], {})
+        if "shape" in a and "shape" in c and a["shape"] != c["shape"]:
+            raise ValueError("Incompatible belt contracts")
+        return (*endpoint(row, True), *endpoint(row, False))
+
+    def fluid_ref(r):
+        if isinstance(r, str):
+            if r in exposed:
+                if exposed[r]["kind"] != "fluid":
+                    raise ValueError(r)
+                return exposed[r]["ref"]
+            return names[r]
+        return names[r["id"]], r["socket"]
+
+    instances = set()
+    for item in plan["items"] + plan.get("nets", []):
         op = item["op"]
         if op == "place":
-            if item["id"] in names:
+            if item["id"] in names or item["id"] in exposed or item["id"] in instances:
                 raise ValueError("Duplicate id")
             names[item["id"]] = b.place(item["type"], item["at"], item.get("dir", 0))
+        elif op == "belt_path":
+            b.belt_path(item["points"], entry=item.get("entry"), exit=item.get("exit"))
+        elif op == "belt_paths":
+            b.belt_paths(item["paths"])
+        elif op == "junction":
+            if item["id"] in names or item["id"] in exposed or item["id"] in instances:
+                raise ValueError("Duplicate id")
+            names[item["id"]] = b.junction(item["at"], item["inputs"], item["outputs"])
+        elif op == "macro":
+            if item["id"] in instances or item["id"] in names or item["id"] in exposed:
+                raise ValueError("Duplicate macro id")
+            instances.add(item["id"])
+            instance = b.macro(
+                plan["modules"][item["module"]],
+                **{
+                    k: item[k]
+                    for k in ("offset", "rotation", "mirror", "layers")
+                    if k in item
+                },
+            )
+            for key, port in instance["ports"].items():
+                name = item["id"] + "." + key
+                if name in names or name in exposed:
+                    raise ValueError(name)
+                exposed[name] = port
+        elif op == "bundle":
+            if item.get("exchange"):
+                # All pairings must satisfy the same declared contracts.
+                for src in item["nets"]:
+                    for dst in item["nets"]:
+                        connection({**src, "to": dst["to"], "in": dst.get("in", 0)})
+            b.bundle(
+                [connection(row) for row in item["nets"]],
+                layers=route_layers(item),
+                lifts=item.get("lifts", False)
+                and not spec.get("preserve_layer")
+                and spec.get("allow_internal_lifts", True),
+                exchange=item.get("exchange", False),
+                attempts=item.get("attempts", 12),
+                backend=item.get("backend", "python"),
+                router=item.get("router"),
+            )
+        elif op == "pipe_tree":
+            sources = [fluid_ref(r) for r in item["sources"]]
+            consumers = [fluid_ref(r) for r in item["consumers"]]
+            positions = {
+                pos(b.entries[r if isinstance(r, int) else r[0]])
+                for r in sources + consumers
+            }
+            colors = {
+                row["color"]
+                for row in spec.get("fluids", [])
+                if tuple(row["at"]) in positions
+            }
+            if len(colors) > 1:
+                raise ValueError("Conflicting declared fluid colors in tree")
+            b.pipe_tree(
+                sources,
+                consumers,
+                layers=route_layers(item),
+                allow_vertical=item.get("allow_vertical", False)
+                and not spec.get("preserve_layer")
+                and spec.get("allow_vertical_pipes", True),
+                allow_fluid_layer_sharing=spec.get("allow_fluid_layer_sharing", True),
+            )
         elif op == "pipe":
             route_pipe(
                 b,
@@ -34,13 +140,8 @@ def build(plan):
                 item.get("in", 0),
             )
         elif op == "route":
-            b.route(
-                names[item["from"]],
-                names[item["to"]],
-                item.get("out", 0),
-                item.get("in", 0),
-                item.get("lifts", False),
-            )
+            src, out, dst, inp = connection(item)
+            b.route(src, dst, out, inp, item.get("lifts", False), item.get("layers"))
         elif op == "reserve":
             b.reserved.update(map(tuple, item["cells"]))
         elif op == "repeat":
@@ -180,6 +281,10 @@ def main():
     p.add_argument(
         "cmd",
         choices=[
+            "modules",
+            "place",
+            "explore",
+            "feasible",
             "build",
             "verify",
             "fluid",
@@ -200,6 +305,8 @@ def main():
     )
     p.add_argument("file")
     p.add_argument("--spec")
+    p.add_argument("--candidate")
+    p.add_argument("--search", help="JSON placement budget or exploration options")
     p.add_argument(
         "--format", choices=["compact", "json", "markdown"], default="compact"
     )
@@ -214,6 +321,7 @@ def main():
     p.add_argument("--out-port", type=int, default=0)
     p.add_argument("--in-port", type=int, default=0)
     p.add_argument("--lifts", action="store_true")
+    p.add_argument("--route-layers", nargs="+", type=int, choices=(0, 1, 2))
     p.add_argument("--before")
     p.add_argument(
         "--mode",
@@ -230,7 +338,58 @@ def main():
     p.add_argument("-o", "--output")
     a = p.parse_args()
     c = a.cmd
-    b = build(read(a.file)) if c == "build" else Board(bp.load_blueprint(a.file))
+    if c == "modules":
+        from cad_modules import library
+
+        spec = read(a.file)
+        data = library(spec["operation"], spec.get("rate", 180))
+        print(json.dumps(data, indent=2 if a.format == "json" else None))
+        return 0
+    if c in ("place", "explore"):
+        from cad_design import explore
+        from cad_place import solve
+
+        options = read(a.search) if a.search else {}
+        if c == "place":
+            if not a.spec:
+                p.error("place requires --spec")
+            result, best = solve(read(a.file), read(a.spec), build, **options)
+        else:
+            if a.spec:
+                p.error("explore takes the acceptance spec as its positional file")
+            result, best = explore(read(a.file), options, build)
+        if best:
+            code = best.pop("code")
+            if a.output:
+                with open(a.output, "x", encoding="utf8") as f:
+                    f.write(code)
+                best["file"] = a.output
+            result["winner"] = best
+        print(json.dumps(result, indent=2 if a.format != "compact" else None))
+        return 0 if best else (2 if result["status"] == "UNKNOWN" else 1)
+    if c == "feasible":
+        from cad_feasible import assess
+
+        spec = read(a.file)
+        result = assess(spec)
+        if a.candidate:
+            if spec.get("planning"):
+                raise ValueError(
+                    "Candidate verification requires a plain acceptance spec"
+                )
+            report = verify(Board(bp.load_blueprint(a.candidate)), spec)
+            result["candidate"] = report["status"]
+            if report["status"] == "PASS" and not result["violations"]:
+                result["status"] = "FEASIBLE"
+        print(json.dumps(result, indent=2 if a.format != "compact" else None))
+        return {"PROVEN_INFEASIBLE": 1, "MACRO_INFEASIBLE": 1, "UNKNOWN": 2}.get(
+            result["status"], 0
+        )
+    b = (
+        build(read(a.file), read(a.spec) if a.spec else None)
+        if c == "build"
+        else Board(bp.load_blueprint(a.file))
+    )
     if (
         c in ("verify", "diff", "view", "fluid")
         or (c == "render" and a.mode in ("throughput", "validation", "fluid"))
@@ -254,7 +413,7 @@ def main():
     if c == "route":
         if a.to is None or not 0 <= a.to < len(b.entries):
             p.error("valid --to required")
-        added = b.route(a.id, a.to, a.out_port, a.in_port, a.lifts)
+        added = b.route(a.id, a.to, a.out_port, a.in_port, a.lifts, a.route_layers)
     if c == "repair":
         added = b.repair()
     if c in ("build", "route", "repair"):
@@ -358,6 +517,6 @@ def main():
 if __name__ == "__main__":
     try:
         sys.exit(main())
-    except (ValueError, KeyError, IndexError, TypeError, OSError) as exc:
+    except (ValueError, KeyError, IndexError, TypeError, OSError, RuntimeError) as exc:
         print(json.dumps({"error": str(exc)}), file=sys.stderr)
         sys.exit(2)

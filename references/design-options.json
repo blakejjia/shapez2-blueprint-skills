@@ -1,0 +1,25 @@
+{
+  "budget": {
+    "nodes": 1000,
+    "routes": 4,
+    "solutions": 2
+  },
+  "priority": [
+    "lifts",
+    "occupied",
+    "turns"
+  ],
+  "layer_sets": [
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "styles": [
+    "rail",
+    "balanced"
+  ]
+}

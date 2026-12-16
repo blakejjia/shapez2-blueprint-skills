@@ -1,0 +1,119 @@
+{
+  "platform": "Foundation_1x1",
+  "modules": {
+    "turn": {
+      "contract": {
+        "operation": "cw",
+        "input_shape": "CrRgSbWy",
+        "capacity": 90
+      },
+      "parts": [
+        {
+          "type": "cw",
+          "at": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "ports": {
+        "i": {
+          "kind": "in",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "face": 2
+        },
+        "o": {
+          "kind": "out",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "face": 0
+        }
+      }
+    }
+  },
+  "items": [
+    {
+      "op": "place",
+      "type": "input",
+      "id": "a",
+      "at": [
+        2,
+        8,
+        0
+      ]
+    },
+    {
+      "op": "place",
+      "type": "output",
+      "id": "z",
+      "at": [
+        17,
+        8,
+        0
+      ]
+    }
+  ],
+  "nets": [
+    {
+      "op": "bundle",
+      "nets": [
+        {
+          "from": "a",
+          "to": "m.i"
+        },
+        {
+          "from": "m.o",
+          "to": "z",
+          "rate": 90,
+          "shape": "RgSbWyCr"
+        }
+      ]
+    }
+  ],
+  "variables": [
+    {
+      "id": "m",
+      "module": "turn",
+      "transforms": [
+        {
+          "mirror": false
+        },
+        {
+          "mirror": true
+        }
+      ],
+      "offsets": [
+        [
+          7,
+          8,
+          0
+        ],
+        [
+          9,
+          8,
+          0
+        ]
+      ]
+    }
+  ],
+  "window": [
+    [
+      3,
+      8,
+      0
+    ],
+    [
+      16,
+      8,
+      0
+    ]
+  ]
+}

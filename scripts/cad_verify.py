@@ -2,7 +2,7 @@
 
 from collections import Counter, defaultdict, deque
 
-from cad import IN, OUT, Graph, agent, bp, ports, pos, step, walk
+from cad import IN, OUT, Graph, agent, bp, ports, pos, step, tiles, walk
 from cad_flow import MACHINES, capacity, solve
 from cad_fluid import analyze, sockets, summarize
 from cad_shapes import PROBE, process, transform
@@ -19,6 +19,17 @@ def verify(board, spec):
             row.update(id=i, pos=pos(es[i]), type=es[i]["T"])
         issues.append(row)
 
+    layer_flags = {
+        "preserve_layer",
+        "preserve_io_layer",
+        "allow_internal_lifts",
+        "allow_vertical_pipes",
+        "allow_fluid_layer_sharing",
+    }
+    for key in layer_flags.intersection(spec):
+        if not isinstance(spec[key], bool):
+            raise TypeError(f"{key} must be boolean")
+    strict = spec.get("preserve_layer", False)
     allowed = {
         "platform",
         "layers",
@@ -26,7 +37,7 @@ def verify(board, spec):
         "outputs",
         "rate",
         "operation",
-        "preserve_layer",
+        *layer_flags,
         "allow_trash",
         "color",
         "fluids",
@@ -49,7 +60,11 @@ def verify(board, spec):
         issue("PLATFORM")
     if board.platform and len(board.root["BP"]["Entries"]) != 1:
         issue("INTER_PLATFORM", unknown=True)
+    unused_swaps = set()
     for i, k, n, p, d in g.missing:
+        if k and es[i]["T"].startswith("HalvesSwapper"):
+            unused_swaps.add((i, n))
+            continue
         issue(
             "DEAD_END" if k else "NO_FEED",
             i,
@@ -60,18 +75,34 @@ def verify(board, spec):
             hint="Inspect opposing port or run repair for a single-cell gap",
         )
     fluid = analyze(board, spec, issue)
+    if not spec.get("allow_fluid_layer_sharing", True):
+        for net in fluid["nets"]:
+            endpoints = [i for i, k in net["members"] if k != "pipe"]
+            levels = sorted({pos(es[i])[2] for i in endpoints})
+            if len(levels) > 1:
+                issue(
+                    "FLUID_LAYER_SHARING",
+                    endpoints[0],
+                    network=net["id"],
+                    layers=levels,
+                )
+    if spec.get("preserve_io_layer"):
+        # Check every reachable source, even when a merger hides a cross-feed.
+        for sink in g.outputs:
+            if es[sink]["T"] != OUT:
+                continue
+            upstream = walk(g.rev, [sink])
+            for source in g.inputs:
+                if source in upstream and pos(es[source])[2] != pos(es[sink])[2]:
+                    issue("IO_LAYER", sink, source=source, source_pos=pos(es[source]))
     active = {i for i in g.ids if any(ports(es[i]))}
     for i in g.ids:
         t = es[i]["T"]
         if t.startswith("Trash") and not spec.get("allow_trash"):
             issue("TRASH", i)
-        if i in fluid["ids"]:
-            if spec.get("preserve_layer") and any(
-                p[2] != pos(es[i])[2] for _, p, d in sockets(es[i])
-            ):
-                issue("CROSS_LAYER", i)
-        elif (
-            t not in (IN, OUT)
+        if (
+            i not in fluid["ids"]
+            and t not in (IN, OUT)
             and not t.startswith(("Label", "Trash"))
             and (
                 i not in active
@@ -90,11 +121,20 @@ def verify(board, spec):
             )
         ):
             issue("UNMODELED", i, True)
-        if pos(es[i])[2] not in layers:
-            issue("LAYER", i)
-        if spec.get("preserve_layer") and any(
-            p[2] != pos(es[i])[2] for group in ports(es[i]) for p, d in group
-        ):
+        occupied = {p[2] for p in tiles(es[i])}
+        forbidden = occupied.difference(layers)
+        if forbidden:
+            issue("LAYER", i, forbidden=sorted(forbidden))
+        z = pos(es[i])[2]
+        vertical_belt = any(p[2] != z for group in ports(es[i]) for p, d in group)
+        vertical_pipe = any(p[2] != z for _, p, d in sockets(es[i]))
+        if (
+            vertical_belt
+            and (
+                strict
+                or (t.startswith("Lift") and not spec.get("allow_internal_lifts", True))
+            )
+        ) or (vertical_pipe and (strict or not spec.get("allow_vertical_pipes", True))):
             issue("CROSS_LAYER", i)
     for i in sorted(active - walk(g.adj, g.inputs)):
         issue("UNREACHABLE", i)
@@ -176,7 +216,7 @@ def verify(board, spec):
     ):
         issue("NO_BELT_TARGET", unknown=True)
     try:
-        flows = solve(g, rate, fluid)
+        flows = solve(g, rate, fluid, unused_swaps=unused_swaps)
     except ArithmeticError:
         issue("SOLVER_LIMIT", unknown=True)
         flows = {}
@@ -184,7 +224,7 @@ def verify(board, spec):
     total = round(sum(flows.get(i, 0) for i in sinks), 5)
     if fluid["nets"] and total < nout * rate - 1e-5 and flows:
         try:
-            dry = solve(g, rate)
+            dry = solve(g, rate, unused_swaps=unused_swaps)
             upper = sum(dry.get(i, 0) for i in sinks)
             fluid_report["belt_only_upper_bound"] = upper
             if upper > total + 1e-5:
@@ -221,8 +261,11 @@ def verify(board, spec):
             )
     # Propagate asymmetric samples in physical port order.
     incoming = defaultdict(dict)
+    discarded = set()
     for i, a, j, b in g.edges:
         incoming[j][b] = (i, a)
+        if spec.get("allow_trash") and es[j]["T"].startswith("Trash"):
+            discarded.add((i, a))
     values = {}
     shapes = {}
     probes = {s or PROBE for s in sources.values()}
@@ -248,9 +291,11 @@ def verify(board, spec):
                         raise NotImplementedError(
                             "Set explicit output shapes for multiple probes"
                         )
-                    expected = transform(
-                        spec["operation"], next(iter(probes)), color=spec.get("color")
-                    )
+                    op = spec["operation"]
+                    if op == "cut":
+                        side = agent._side_of(*pos(es[i])[:2], board.bounds)
+                        op = {"W":"west","E":"west","S":"east"}.get(side, op)
+                    expected = transform(op, next(iter(probes)), color=spec.get("color"))
                 if expected != args[0]:
                     issue("SHAPE", i, expected=expected, actual=args[0])
             elif t.startswith("Merger") and len(set(args)) > 1:
@@ -258,11 +303,18 @@ def verify(board, spec):
             else:
                 for n in range(len(outs)):
                     v = process(t, args, n, fluid["colors"].get(i, spec.get("color")))
-                    if v == "--------":
+                    # An unused swapper face must be empty for this probe.
+                    if v == "--------" and not (
+                        t.startswith("HalvesSwapper")
+                        and ((i, n) in discarded or (i, n) in unused_swaps)
+                    ):
                         issue("EMPTY_SHAPE", i, port=n)
                     values[i, n] = v
         except NotImplementedError as exc:
             issue("SHAPE_UNKNOWN", i, True, reason=str(exc))
+    for i, n in sorted(unused_swaps):
+        if values.get((i, n)) != "--------":
+            issue("DEAD_END", i, port=n)
     for i in sinks.keys() - shapes.keys():
         issue("SHAPE_UNRESOLVED", i, True)
     status = (
